@@ -1,0 +1,3080 @@
+{
+ "_about": "Plain-English definitions used by `python3 play.py explain` and the web UI. Add your own: copy any entry and change it.",
+ "terms": {
+  "variable": {
+   "term": "variable",
+   "chapter": 1,
+   "simple": "A name that holds a value so you can use it later.",
+   "picture": "A labelled jar in a kitchen: the label is the name, the contents are the value.",
+   "example": "price = 2.5\nprint(price * 2)   # 5.0",
+   "trap": "= puts a value INTO a name. It is not maths 'equals'; that is ==.",
+   "related": [
+    "type"
+   ],
+   "aliases": [
+    "variables",
+    "assignment"
+   ]
+  },
+  "type": {
+   "term": "type",
+   "chapter": 1,
+   "simple": "What KIND of value something is: text, a whole number, a decimal or True/False. The type decides what operations mean.",
+   "picture": "A recipe card and a receipt both hold writing, but you cannot add up a recipe card.",
+   "example": "type(\"7\")   # str\ntype(7)     # int\n\"7\" + \"1\"   # \"71\" (joins text)\n7 + 1       # 8",
+   "trap": "Text that LOOKS like a number is still text: int(\"7\") converts it.",
+   "related": [
+    "str",
+    "int",
+    "float",
+    "bool"
+   ],
+   "aliases": [
+    "types",
+    "data type"
+   ]
+  },
+  "str": {
+   "term": "str (string)",
+   "chapter": 1,
+   "simple": "Text. Always written inside quotes.",
+   "example": "name = \"Rao\"\nname.upper()   # \"RAO\"",
+   "related": [
+    "f-string"
+   ],
+   "aliases": [
+    "string",
+    "text"
+   ]
+  },
+  "int": {
+   "term": "int (integer)",
+   "chapter": 1,
+   "simple": "A whole number with no decimal point: 3, -12, 0.",
+   "example": "items = 3",
+   "related": [
+    "float"
+   ],
+   "aliases": [
+    "integer"
+   ]
+  },
+  "float": {
+   "term": "float",
+   "chapter": 1,
+   "simple": "A number with a decimal point: 2.5, 0.1, -3.0.",
+   "example": "price = 2.5",
+   "trap": "Floats are stored in binary, so 0.1 + 0.2 is 0.30000000000000004. Round before comparing.",
+   "related": [
+    "int"
+   ],
+   "aliases": [
+    "decimal"
+   ]
+  },
+  "bool": {
+   "term": "bool (boolean)",
+   "chapter": 1,
+   "simple": "True or False. Comparisons produce them; if-statements use them.",
+   "example": "is_open = 5 > 3   # True",
+   "trap": "True and False have capital letters and no quotes.",
+   "related": [
+    "boolean logic"
+   ],
+   "aliases": [
+    "boolean",
+    "true",
+    "false"
+   ]
+  },
+  "f-string": {
+   "term": "f-string",
+   "chapter": 1,
+   "simple": "A string with an f in front where anything in {curly braces} is replaced by its value.",
+   "picture": "A form letter: 'Dear {name}' with the name filled in.",
+   "example": "name = \"Mia\"\nf\"Hello {name}\"   # \"Hello Mia\"",
+   "related": [
+    "str"
+   ],
+   "aliases": [
+    "f-strings",
+    "string formatting",
+    "format"
+   ]
+  },
+  "operator": {
+   "term": "operator",
+   "chapter": 1,
+   "simple": "A symbol that does something to values: + - * / ** // % == < and so on.",
+   "example": "7 // 2   # 3 (whole-number divide)\n7 % 2    # 1 (remainder)",
+   "trap": "The same operator can mean different things for different types: \"ab\" * 3 repeats text.",
+   "related": [
+    "type"
+   ],
+   "aliases": [
+    "arithmetic",
+    "operators"
+   ]
+  },
+  "comparison": {
+   "term": "comparison",
+   "chapter": 1,
+   "simple": "Asking a True/False question about two values: == != < > <= >=.",
+   "example": "hour >= 22   # True or False",
+   "trap": "= stores a value; == compares. Mixing them up is the commonest beginner bug.",
+   "related": [
+    "if statement"
+   ],
+   "aliases": [
+    "comparisons",
+    "comparison operators"
+   ]
+  },
+  "if statement": {
+   "term": "if / elif / else",
+   "chapter": 1,
+   "simple": "Run different code depending on a condition. Python takes the FIRST branch that is True.",
+   "picture": "A fork in the road: if it is raining take the umbrella, otherwise the sunglasses.",
+   "example": "if x > 10:\n    print(\"big\")\nelif x > 5:\n    print(\"medium\")\nelse:\n    print(\"small\")",
+   "trap": "The indentation decides what is inside the branch. The colon is required.",
+   "related": [
+    "comparison",
+    "bool"
+   ],
+   "aliases": [
+    "if",
+    "elif",
+    "else",
+    "conditionals",
+    "decisions"
+   ]
+  },
+  "loop": {
+   "term": "for loop",
+   "chapter": 1,
+   "simple": "Repeat a block of code once for every item in a collection.",
+   "picture": "A cashier scanning items on a conveyor belt, one at a time.",
+   "example": "for p in prices:\n    print(p)",
+   "trap": "Code indented under the for runs every time; code after it runs once, at the end.",
+   "related": [
+    "accumulator",
+    "while loop"
+   ],
+   "aliases": [
+    "for loops",
+    "for",
+    "loops",
+    "iteration"
+   ]
+  },
+  "while loop": {
+   "term": "while loop",
+   "chapter": 1,
+   "simple": "Repeat a block for as long as a condition stays True.",
+   "example": "i = 0\nwhile i < 3:\n    i = i + 1",
+   "trap": "If nothing inside the loop ever makes the condition False, it runs forever.",
+   "related": [
+    "loop"
+   ],
+   "aliases": [
+    "while"
+   ]
+  },
+  "accumulator": {
+   "term": "accumulator pattern",
+   "chapter": 1,
+   "simple": "Start with an empty total BEFORE a loop, add to it inside, use it after.",
+   "picture": "An empty jar you drop each coin into, then count at the end.",
+   "example": "total = 0\nfor p in prices:\n    total = total + p",
+   "trap": "Putting the return INSIDE the loop quits after the first item.",
+   "related": [
+    "loop"
+   ],
+   "aliases": [
+    "running total"
+   ]
+  },
+  "function": {
+   "term": "function",
+   "chapter": 1,
+   "simple": "A named, reusable piece of code. It takes inputs (parameters) and can give back an output (return).",
+   "picture": "A recipe: ingredients in, a dish out. Write it once, cook it many times.",
+   "example": "def double(n):\n    return n * 2\n\ndouble(4)   # 8",
+   "trap": "A function with no return gives back None.",
+   "related": [
+    "return",
+    "parameter"
+   ],
+   "aliases": [
+    "functions",
+    "def"
+   ]
+  },
+  "return": {
+   "term": "return",
+   "chapter": 1,
+   "simple": "Hands a value back to whoever called the function, and ends the function.",
+   "example": "def area(w, h):\n    return w * h",
+   "trap": "print shows a value on screen and throws it away; return hands it back so code can use it.",
+   "related": [
+    "function"
+   ],
+   "aliases": [
+    "returns"
+   ]
+  },
+  "index": {
+   "term": "index (position)",
+   "chapter": 1,
+   "simple": "The position of an item in a list or string. Counting starts at 0.",
+   "example": "bags = [\"a\", \"b\", \"c\"]\nbags[0]    # \"a\"\nbags[-1]   # \"c\" (the last)",
+   "trap": "The last position is len(x) - 1. x[len(x)] is an IndexError.",
+   "related": [
+    "off-by-one",
+    "list"
+   ],
+   "aliases": [
+    "indexing",
+    "position"
+   ]
+  },
+  "off-by-one": {
+   "term": "off-by-one error",
+   "chapter": 1,
+   "simple": "A bug where a loop or index starts or stops one step too early or too late.",
+   "example": "range(1, len(x))   # skips position 0, the FIRST item!",
+   "related": [
+    "index"
+   ],
+   "aliases": [
+    "off by one"
+   ]
+  },
+  "debugging": {
+   "term": "debugging",
+   "chapter": 1,
+   "simple": "Finding and fixing what is wrong. Reproduce it small, trace the values, find the first line that surprises you, fix one thing.",
+   "picture": "A mechanic listening for the one loose part, not replacing the engine.",
+   "trap": "Read the LAST line of an error message first: it says what went wrong.",
+   "related": [
+    "traceback",
+    "tracing"
+   ],
+   "aliases": [
+    "bug",
+    "bugs"
+   ]
+  },
+  "traceback": {
+   "term": "traceback (error message)",
+   "chapter": 1,
+   "simple": "Python's report of an error: which file, which line, and what kind of error. Read it bottom up.",
+   "example": "NameError: name 'totl' is not defined   <- a typo",
+   "related": [
+    "debugging",
+    "exception"
+   ],
+   "aliases": [
+    "error message"
+   ]
+  },
+  "tracing": {
+   "term": "tracing code",
+   "chapter": 1,
+   "simple": "Walking through code by hand, writing down every variable's value after each line.",
+   "example": "total=0 -> n=1: total=1 -> n=2: total=3 -> n=3: total=6",
+   "trap": "Do it on paper. Doing it in your head is where mistakes hide.",
+   "related": [
+    "debugging"
+   ],
+   "aliases": [
+    "trace"
+   ]
+  },
+  "range": {
+   "term": "range",
+   "chapter": 1,
+   "simple": "A sequence of whole numbers, often used to repeat something a set number of times.",
+   "example": "list(range(1, 4))   # [1, 2, 3]: the stop value is NOT included",
+   "related": [
+    "loop"
+   ]
+  },
+  "list": {
+   "term": "list",
+   "chapter": 2,
+   "simple": "An ordered, changeable collection of items, in square brackets.",
+   "picture": "A shelf of numbered evidence bags, left to right.",
+   "example": "bags = [\"knife\", \"glove\"]\nbags.append(\"note\")",
+   "trap": "sorted(x) returns a NEW list; x.sort() changes x and returns None.",
+   "related": [
+    "index",
+    "slicing",
+    "tuple"
+   ],
+   "aliases": [
+    "lists",
+    "append"
+   ]
+  },
+  "slicing": {
+   "term": "slicing",
+   "chapter": 2,
+   "simple": "Taking a stretch of a list or string: x[start:stop]. The stop position is not included.",
+   "example": "x = [10, 20, 30, 40]\nx[1:3]   # [20, 30]\nx[:2]    # [10, 20]",
+   "trap": "x[cut:-cut] is EMPTY when cut is 0, because -0 is 0.",
+   "related": [
+    "index"
+   ],
+   "aliases": [
+    "slice"
+   ]
+  },
+  "dictionary": {
+   "term": "dictionary (dict)",
+   "chapter": 2,
+   "simple": "A collection of key -> value pairs. You look things up by key, not by position.",
+   "picture": "A phone book: look up the name (key), get the number (value).",
+   "example": "ages = {\"rao\": 40}\nages[\"rao\"]          # 40\nages.get(\"kim\", 0)   # 0 when missing",
+   "trap": "dict[key] crashes if the key is missing; .get(key, default) does not.",
+   "related": [
+    "counting"
+   ],
+   "aliases": [
+    "dict",
+    "dictionaries",
+    "key lookup",
+    "dicts",
+    "hash map",
+    "hash maps",
+    "mapping"
+   ]
+  },
+  "counting": {
+   "term": "counting (the tally pattern)",
+   "chapter": 2,
+   "simple": "Counting how many times each value appears, using a dictionary.",
+   "example": "counts = {}\nfor x in items:\n    counts[x] = counts.get(x, 0) + 1",
+   "related": [
+    "dictionary",
+    "group by"
+   ],
+   "aliases": [
+    "tally",
+    "counter",
+    "value counts"
+   ]
+  },
+  "set": {
+   "term": "set",
+   "chapter": 2,
+   "simple": "An unordered collection with NO duplicates. Very fast at answering 'is x in here?'.",
+   "picture": "A guest list at a door: someone trying to enter twice is already in.",
+   "example": "set([1, 2, 2, 3])   # {1, 2, 3}\na & b   # in both\na - b   # in a but not b",
+   "trap": "Sets have no order, so no positions: s[0] is an error.",
+   "related": [
+    "dictionary"
+   ],
+   "aliases": [
+    "sets",
+    "uniqueness",
+    "intersection",
+    "difference",
+    "union",
+    "unique"
+   ]
+  },
+  "tuple": {
+   "term": "tuple",
+   "chapter": 2,
+   "simple": "Like a list, but it cannot be changed after it is made. Good for fixed records.",
+   "picture": "A sealed, stamped evidence label.",
+   "example": "witness = (\"rao\", 22)\nname, hour = witness   # unpacking",
+   "related": [
+    "unpacking",
+    "list"
+   ],
+   "aliases": [
+    "tuples"
+   ]
+  },
+  "unpacking": {
+   "term": "unpacking",
+   "chapter": 2,
+   "simple": "Splitting a tuple or list into separate named variables in one line.",
+   "example": "name, hour = (\"rao\", 22)\na, b = b, a   # swap",
+   "trap": "The number of names must match the number of items.",
+   "related": [
+    "tuple"
+   ],
+   "aliases": [
+    "destructuring"
+   ]
+  },
+  "zip": {
+   "term": "zip",
+   "chapter": 2,
+   "simple": "Walks two or more lists side by side, pairing their items.",
+   "picture": "The two rows of teeth on a jacket zip, joining one by one.",
+   "example": "list(zip([\"a\", \"b\"], [1, 2]))   # [(\"a\", 1), (\"b\", 2)]",
+   "trap": "zip stops silently at the SHORTER list. Check the lengths when they should match.",
+   "related": [
+    "enumerate"
+   ]
+  },
+  "enumerate": {
+   "term": "enumerate",
+   "chapter": 2,
+   "simple": "Gives you each item AND its position as you loop.",
+   "example": "for i, name in enumerate(names, start=1):\n    print(i, name)",
+   "related": [
+    "zip",
+    "index"
+   ]
+  },
+  "comprehension": {
+   "term": "comprehension",
+   "chapter": 2,
+   "simple": "A loop, an optional filter and a transform folded into one line that builds a list (or dict, or set).",
+   "picture": "An assembly line: items go in, an inspector throws some out, a machine stamps the rest.",
+   "example": "[n * 2 for n in nums if n > 0]\n{name: len(name) for name in names}",
+   "trap": "Read it in the order: the for part, then the if, then the expression at the front.",
+   "related": [
+    "loop",
+    "filtering"
+   ],
+   "aliases": [
+    "list comprehensions",
+    "dict comprehensions",
+    "list comprehension",
+    "comprehensions"
+   ]
+  },
+  "filtering": {
+   "term": "filtering",
+   "chapter": 2,
+   "simple": "Keeping only the items that meet a condition.",
+   "example": "[x for x in xs if x > 0]\ndf[df[\"total\"] > 20]",
+   "related": [
+    "comprehension",
+    "boolean mask"
+   ],
+   "aliases": [
+    "filter",
+    "transforming"
+   ]
+  },
+  "mutation": {
+   "term": "mutation (changing in place)",
+   "chapter": 2,
+   "simple": "Changing an object itself, rather than making a new one. Everyone holding that object sees the change.",
+   "example": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)   # [1, 2, 3]: a and b are the SAME list",
+   "trap": "A function that changes the list it was given surprises its caller. Copy first: list(x) or x.copy().",
+   "related": [
+    "mutable default"
+   ],
+   "aliases": [
+    "mutable",
+    "in place",
+    "copy"
+   ]
+  },
+  "sorting": {
+   "term": "sorting",
+   "chapter": 2,
+   "simple": "Putting items in order. sorted() returns a new list; .sort() rearranges the original.",
+   "example": "sorted([3, 1, 2])   # [1, 2, 3]",
+   "related": [
+    "key function"
+   ],
+   "aliases": [
+    "sort",
+    "sorted"
+   ]
+  },
+  "parameter": {
+   "term": "parameter / argument",
+   "chapter": 3,
+   "simple": "A parameter is a name in a function's definition; an argument is the value you pass in when calling it.",
+   "example": "def greet(name, title=\"Detective\"):   # parameters (title has a DEFAULT)\n    ...\ngreet(\"Rao\", title=\"Dr.\")            # arguments (title passed by KEYWORD)",
+   "related": [
+    "function",
+    "mutable default"
+   ],
+   "aliases": [
+    "parameters",
+    "arguments",
+    "argument",
+    "default arguments",
+    "keyword arguments"
+   ]
+  },
+  "lambda": {
+   "term": "lambda",
+   "chapter": 3,
+   "simple": "A tiny function with no name, written in one expression. Handy as a sort key.",
+   "example": "sorted(cases, key=lambda c: c[\"motive\"])",
+   "trap": "If it needs more than one simple expression, use def instead.",
+   "related": [
+    "key function"
+   ],
+   "aliases": [
+    "lambdas"
+   ]
+  },
+  "key function": {
+   "term": "key function",
+   "chapter": 3,
+   "simple": "A function that tells sorted, min or max WHAT to compare each item by.",
+   "example": "sorted(suspects, key=lambda s: (-s[\"motive\"], s[\"name\"]))   # motive high->low, then name A->Z",
+   "trap": "Capitals sort before lower case. Use key=str.lower for human order.",
+   "related": [
+    "sorting",
+    "lambda"
+   ],
+   "aliases": [
+    "key functions",
+    "max with key",
+    "multi-key sort",
+    "key="
+   ]
+  },
+  "boolean logic": {
+   "term": "boolean logic (and / or / not)",
+   "chapter": 3,
+   "simple": "Combining True/False conditions. 'and' needs both, 'or' needs either, 'not' flips.",
+   "example": "motive >= 7 and not alibi and (near or has_key)",
+   "trap": "and binds tighter than or: a and b or c means (a and b) or c. Use brackets.",
+   "related": [
+    "bool",
+    "truthiness"
+   ],
+   "aliases": [
+    "and/or/not",
+    "and",
+    "or",
+    "not",
+    "any",
+    "all"
+   ]
+  },
+  "truthiness": {
+   "term": "truthiness",
+   "chapter": 3,
+   "simple": "Every value behaves as True or False in an if. 0, 0.0, '', None and empty containers act as False.",
+   "example": "if names:   # True if the list is not empty",
+   "trap": "if value: drops real zeros. When you mean 'missing', write value is not None.",
+   "related": [
+    "none",
+    "boolean logic"
+   ],
+   "aliases": [
+    "truthy",
+    "falsy"
+   ]
+  },
+  "none": {
+   "term": "None",
+   "chapter": 3,
+   "simple": "Python's value for 'nothing here'. Functions without a return give back None.",
+   "example": "result = print(\"hi\")   # result is None",
+   "trap": "Test with 'is None', not '== None' and not 'if not x'.",
+   "related": [
+    "truthiness",
+    "nan"
+   ],
+   "aliases": [
+    "null value"
+   ]
+  },
+  "mutable default": {
+   "term": "mutable default argument",
+   "chapter": 3,
+   "simple": "The famous bug: a default list or dict is created ONCE and shared by every call.",
+   "example": "def add(x, items=[]):    # BUG\ndef add(x, items=None):  # fix: create the list inside",
+   "related": [
+    "parameter",
+    "mutation"
+   ],
+   "aliases": [
+    "mutable defaults"
+   ]
+  },
+  "pure function": {
+   "term": "pure function",
+   "chapter": 3,
+   "simple": "A function whose output depends only on its inputs, and which changes nothing outside itself. Trivial to test.",
+   "related": [
+    "function",
+    "testing"
+   ],
+   "aliases": [
+    "pure functions"
+   ]
+  },
+  "type conversion": {
+   "term": "type conversion (parsing)",
+   "chapter": 3,
+   "simple": "Turning a value from one type into another, such as the text '120.5' into the number 120.5.",
+   "example": "float(\"120.5\")   # 120.5\nint(\"7\")         # 7\n\"YES\".lower() == \"yes\"   # True",
+   "trap": "Everything read from a file starts as text.",
+   "related": [
+    "type"
+   ],
+   "aliases": [
+    "parsing",
+    "casting",
+    "convert"
+   ]
+  },
+  "edge case": {
+   "term": "edge case",
+   "chapter": 3,
+   "simple": "An unusual input at the limits: an empty list, zero, one item, a tie, a missing value.",
+   "example": "solve_rate([])   # must not crash",
+   "trap": "Most real bugs live here. Test them on purpose.",
+   "related": [
+    "testing"
+   ],
+   "aliases": [
+    "edge cases",
+    "boundary"
+   ]
+  },
+  "group by": {
+   "term": "group by",
+   "chapter": 3,
+   "simple": "Split rows into groups by a key, calculate something for each group, combine the answers.",
+   "example": "totals[key] = totals.get(key, 0) + value   # plain Python\ndf.groupby(\"district\")[\"value\"].sum()   # pandas",
+   "related": [
+    "counting",
+    "groupby"
+   ],
+   "aliases": [
+    "aggregation",
+    "grouping",
+    "aggregate"
+   ]
+  },
+  "data pipeline": {
+   "term": "data pipeline",
+   "chapter": 3,
+   "simple": "A chain of steps that turns raw data into an answer: load, clean, transform, aggregate, report.",
+   "trap": "Count what each step removes, so the final number can be trusted.",
+   "related": [
+    "data cleaning",
+    "pipeline"
+   ],
+   "aliases": [
+    "function composition",
+    "analysis pipeline"
+   ]
+  },
+  "file": {
+   "term": "file",
+   "chapter": 4,
+   "simple": "Data saved on disk, so it survives after your program ends.",
+   "example": "with open(\"ledger.txt\", \"a\") as f:\n    f.write(\"new line\\n\")",
+   "trap": "Mode \"w\" EMPTIES the file first. Use \"a\" to add to the end.",
+   "related": [
+    "with"
+   ],
+   "aliases": [
+    "files",
+    "open",
+    "read",
+    "write",
+    "file modes"
+   ]
+  },
+  "with": {
+   "term": "with (context manager)",
+   "chapter": 4,
+   "simple": "Opens something (like a file) and guarantees it is closed when the block ends, even if an error happens.",
+   "example": "with open(path) as f:\n    text = f.read()",
+   "related": [
+    "file"
+   ],
+   "aliases": [
+    "context manager"
+   ]
+  },
+  "csv": {
+   "term": "CSV",
+   "chapter": 4,
+   "simple": "Comma-separated values: a plain-text table, one row per line. The most common data format there is.",
+   "example": "import csv\nrows = list(csv.DictReader(open(path, newline=\"\")))",
+   "trap": "Never split CSV lines on commas yourself: a value can contain a comma inside quotes.",
+   "related": [
+    "read_csv"
+   ],
+   "aliases": [
+    "csv files",
+    "dictreader",
+    "csv.writer",
+    "quoted fields",
+    "first real dataset"
+   ]
+  },
+  "json": {
+   "term": "JSON",
+   "chapter": 4,
+   "simple": "A text format for nested data (objects, lists, numbers, text, true/false/null). What most web APIs send.",
+   "example": "json.dumps({\"ok\": True})   # '{\"ok\": true}'\njson.loads(text)           # back to Python",
+   "trap": "json.dump/load work with FILES; dumps/loads (with an s) work with STRINGS.",
+   "related": [
+    "api"
+   ],
+   "aliases": [
+    "nested data",
+    "serialisation",
+    "serialization"
+   ]
+  },
+  "exception": {
+   "term": "exception",
+   "chapter": 4,
+   "simple": "An error that stops the program unless you catch it.",
+   "example": "try:\n    age = int(text)\nexcept ValueError:\n    age = None",
+   "trap": "Never write a bare except: it hides real bugs. Name the error you expect.",
+   "related": [
+    "raise",
+    "quarantine pattern"
+   ],
+   "aliases": [
+    "exceptions",
+    "try/except",
+    "try",
+    "except",
+    "error handling",
+    "errors"
+   ]
+  },
+  "raise": {
+   "term": "raise",
+   "chapter": 4,
+   "simple": "Deliberately signal an error when your function is given input it cannot handle.",
+   "example": "if not 0 <= age <= 120:\n    raise ValueError(\"age out of range\")",
+   "related": [
+    "exception",
+    "validation"
+   ]
+  },
+  "validation": {
+   "term": "validation",
+   "chapter": 4,
+   "simple": "Checking inputs are sensible BEFORE using them, and refusing loudly when they are not.",
+   "trap": "A clear error now beats a quiet wrong answer three steps later.",
+   "related": [
+    "raise",
+    "input validation"
+   ],
+   "aliases": [
+    "validate"
+   ]
+  },
+  "quarantine pattern": {
+   "term": "quarantine pattern",
+   "chapter": 4,
+   "simple": "In a pipeline, set bad records aside (with their original values) instead of crashing or silently dropping them.",
+   "example": "good, bad = [], []\nfor t in texts:\n    try: good.append(parse(t))\n    except ValueError: bad.append(t)",
+   "related": [
+    "exception"
+   ]
+  },
+  "module": {
+   "term": "module / import",
+   "chapter": 4,
+   "simple": "Any .py file is a module. import lets one file use the functions defined in another.",
+   "example": "import cleaning\ncleaning.clean(raw)\n\nfrom stats_tools import mean\nimport pandas as pd",
+   "trap": "Do not name your own file after a library (random.py, csv.py): it hides the real one.",
+   "related": [
+    "__name__"
+   ],
+   "aliases": [
+    "modules",
+    "import",
+    "from ... import",
+    "multi-file projects",
+    "package"
+   ]
+  },
+  "__name__": {
+   "term": "__name__ and __main__",
+   "chapter": 4,
+   "simple": "A hidden variable in every file: '__main__' in the file you RUN, the module's own name in a file that is IMPORTED.",
+   "example": "if __name__ == \"__main__\":\n    print(\"only when run directly\")",
+   "related": [
+    "module"
+   ],
+   "aliases": [
+    "__main__",
+    "name main"
+   ]
+  },
+  "class": {
+   "term": "class",
+   "chapter": 5,
+   "simple": "A blueprint for creating objects that bundle data with the actions that belong to it.",
+   "picture": "An architect's blueprint. The blueprint is not a house; you build many houses from it.",
+   "example": "class Case:\n    def __init__(self, case_id):\n        self.case_id = case_id",
+   "trap": "Lists or dicts written at CLASS level are shared by every object. Per-object data goes on self, in __init__.",
+   "related": [
+    "object",
+    "__init__",
+    "self"
+   ],
+   "aliases": [
+    "classes",
+    "blueprint"
+   ]
+  },
+  "object": {
+   "term": "object (instance)",
+   "chapter": 5,
+   "simple": "One thing built from a class, with its own data.",
+   "example": "a = Case(\"C-1\")\nb = Case(\"C-2\")   # two separate objects",
+   "related": [
+    "class"
+   ],
+   "aliases": [
+    "objects",
+    "instance",
+    "instances",
+    "instance state",
+    "attributes",
+    "attribute"
+   ]
+  },
+  "method": {
+   "term": "method",
+   "chapter": 5,
+   "simple": "A function that belongs to an object and works on its data through self.",
+   "example": "case.add_evidence(\"knife\", 20)",
+   "related": [
+    "class",
+    "self"
+   ],
+   "aliases": [
+    "methods"
+   ]
+  },
+  "self": {
+   "term": "self",
+   "chapter": 5,
+   "simple": "Inside a class, 'this particular object'. self.title means this object's own title.",
+   "example": "def total(self):\n    return sum(v for _, v in self.evidence)",
+   "related": [
+    "class",
+    "method"
+   ]
+  },
+  "__init__": {
+   "term": "__init__",
+   "chapter": 5,
+   "simple": "The method that runs automatically when an object is created. It sets up the starting data.",
+   "example": "def __init__(self, name):\n    self.name = name\n    self.cases = []",
+   "related": [
+    "class"
+   ],
+   "aliases": [
+    "init",
+    "constructor"
+   ]
+  },
+  "inheritance": {
+   "term": "inheritance",
+   "chapter": 5,
+   "simple": "A child class that IS A KIND OF its parent: it gets everything the parent has and can override parts.",
+   "example": "class FraudCase(Case):\n    def __init__(self, cid, title, amount):\n        super().__init__(cid, title)\n        self.amount = amount",
+   "trap": "Only for a genuine 'is a kind of'. If one thing just HAS another, use composition.",
+   "related": [
+    "polymorphism",
+    "composition"
+   ],
+   "aliases": [
+    "overriding",
+    "super()",
+    "super",
+    "subclass"
+   ]
+  },
+  "polymorphism": {
+   "term": "polymorphism",
+   "chapter": 5,
+   "simple": "Different classes answering the same method call in their own way, so code does not need to know which kind it has.",
+   "example": "for c in cases:\n    c.priority()   # each kind of case answers differently",
+   "related": [
+    "inheritance"
+   ]
+  },
+  "dunder method": {
+   "term": "magic (dunder) methods",
+   "chapter": 5,
+   "simple": "Methods with double underscores that teach Python how your objects print, compare and hash.",
+   "example": "__repr__  how it prints\n__eq__    what == means\n__hash__  lets it live in a set\n__lt__    what < means (for sorting)",
+   "trap": "Defining __eq__ removes the default __hash__: add one, or your objects cannot go in a set.",
+   "related": [
+    "class"
+   ],
+   "aliases": [
+    "__repr__",
+    "__eq__",
+    "__hash__",
+    "__lt__",
+    "dunder",
+    "magic methods"
+   ]
+  },
+  "composition": {
+   "term": "composition",
+   "chapter": 5,
+   "simple": "Building an object out of other objects: a Board HAS detectives and HAS cases.",
+   "example": "self.cases = {}       # case_id -> Case\nself.detectives = {}  # name -> Detective",
+   "related": [
+    "inheritance"
+   ],
+   "aliases": [
+    "objects holding objects"
+   ]
+  },
+  "invariant": {
+   "term": "invariant",
+   "chapter": 5,
+   "simple": "A rule that must ALWAYS hold, such as 'a case has at most one detective'. Every method that changes state must protect it.",
+   "trap": "Validate everything first, then change state, so a failure never leaves things half updated.",
+   "related": [
+    "validation"
+   ],
+   "aliases": [
+    "invariants",
+    "system design"
+   ]
+  },
+  "greedy algorithm": {
+   "term": "greedy algorithm",
+   "chapter": 5,
+   "simple": "Making the best-looking choice at each step with no look-ahead, such as giving each case to the least-busy detective.",
+   "aliases": [
+    "greedy"
+   ]
+  },
+  "mean": {
+   "term": "mean (average)",
+   "chapter": 6,
+   "simple": "Add everything up and divide by how many there are.",
+   "picture": "If everyone poured their money into one pot and shared it equally.",
+   "example": "sum(v) / len(v)",
+   "trap": "One huge value drags it far from typical. Check the median too.",
+   "related": [
+    "median",
+    "skew"
+   ],
+   "aliases": [
+    "average",
+    "arithmetic mean"
+   ]
+  },
+  "median": {
+   "term": "median",
+   "chapter": 6,
+   "simple": "The middle value once sorted (the average of the two middle ones for an even count). Resistant to outliers.",
+   "picture": "Line everyone up by height and pick the person in the middle.",
+   "example": "median([9, 11, 12, 14, 15, 4000])   # 13",
+   "related": [
+    "mean",
+    "outlier"
+   ]
+  },
+  "mode": {
+   "term": "mode",
+   "chapter": 6,
+   "simple": "The most common value. The only 'average' that works for categories.",
+   "example": "mode([\"theft\", \"fraud\", \"theft\"])   # \"theft\"",
+   "related": [
+    "mean"
+   ]
+  },
+  "trimmed mean": {
+   "term": "trimmed mean",
+   "chapter": 6,
+   "simple": "The mean after dropping a fixed number of the smallest and largest values.",
+   "picture": "Olympic judging: drop the highest and lowest score.",
+   "related": [
+    "mean",
+    "outlier"
+   ]
+  },
+  "skew": {
+   "term": "skew",
+   "chapter": 6,
+   "simple": "When data has a long tail on one side. Mean well above median means a tail of big values.",
+   "related": [
+    "mean",
+    "median"
+   ],
+   "aliases": [
+    "skewed",
+    "skewness"
+   ]
+  },
+  "outlier": {
+   "term": "outlier",
+   "chapter": 6,
+   "simple": "A value far from the rest. It could be an error, a rare event, or the most important row you have.",
+   "example": "below Q1 - 1.5 x IQR or above Q3 + 1.5 x IQR",
+   "trap": "Never delete outliers silently. Say which rows you set aside and why.",
+   "related": [
+    "iqr"
+   ],
+   "aliases": [
+    "outliers",
+    "outlier detection"
+   ]
+  },
+  "variance": {
+   "term": "variance",
+   "chapter": 6,
+   "simple": "The average SQUARED distance from the mean: a measure of spread.",
+   "example": "sum((x - m) ** 2 for x in v) / n",
+   "related": [
+    "standard deviation"
+   ]
+  },
+  "standard deviation": {
+   "term": "standard deviation (std)",
+   "chapter": 6,
+   "simple": "The square root of the variance: spread, back in the data's own units.",
+   "example": "np.std(v)          # population (divide by n)\nnp.std(v, ddof=1)  # sample (divide by n - 1)",
+   "trap": "NumPy defaults to ddof=0; pandas .std() defaults to ddof=1. They give different answers.",
+   "related": [
+    "variance",
+    "ddof",
+    "sample vs population"
+   ],
+   "aliases": [
+    "std",
+    "spread",
+    "stdev"
+   ]
+  },
+  "sample vs population": {
+   "term": "sample vs population",
+   "chapter": 6,
+   "simple": "The population is everything; a sample is the part you measured. Sample statistics estimate population ones.",
+   "trap": "When estimating a population's spread from a sample, divide by n - 1.",
+   "related": [
+    "standard deviation",
+    "standard error"
+   ],
+   "aliases": [
+    "population",
+    "sample",
+    "samples"
+   ]
+  },
+  "iqr": {
+   "term": "quartiles and IQR",
+   "chapter": 6,
+   "simple": "Q1 and Q3 cut the sorted data at 25% and 75%. IQR = Q3 - Q1, the spread of the middle half.",
+   "trap": "Different libraries compute quartiles slightly differently on small data. Neither is wrong.",
+   "related": [
+    "outlier",
+    "percentile"
+   ],
+   "aliases": [
+    "quartiles",
+    "quartile",
+    "interquartile range"
+   ]
+  },
+  "z-score": {
+   "term": "z-score",
+   "chapter": 6,
+   "simple": "How many standard deviations a value is from the mean. Lets you compare things measured in different units.",
+   "example": "z = (x - mean) / std",
+   "related": [
+    "standard deviation"
+   ],
+   "aliases": [
+    "z-scores",
+    "standardise"
+   ]
+  },
+  "correlation": {
+   "term": "correlation",
+   "chapter": 6,
+   "simple": "How strongly two numbers move together in a straight line, from -1 (opposite) through 0 (none) to +1 (together).",
+   "example": "np.corrcoef(xs, ys)[0, 1]",
+   "trap": "Correlation is not causation, and r near 0 can still hide a curved relationship. Always plot it.",
+   "related": [
+    "covariance",
+    "spearman",
+    "correlation vs causation"
+   ],
+   "aliases": [
+    "pearson correlation",
+    "pearson",
+    "r",
+    "corrcoef"
+   ]
+  },
+  "covariance": {
+   "term": "covariance",
+   "chapter": 6,
+   "simple": "The average product of two variables' distances from their means. Its sign shows direction; its size depends on the units.",
+   "related": [
+    "correlation"
+   ]
+  },
+  "spearman": {
+   "term": "Spearman correlation",
+   "chapter": 6,
+   "simple": "Correlation computed on RANKS. Measures 'do they move in the same order?' and resists outliers.",
+   "related": [
+    "correlation"
+   ],
+   "aliases": [
+    "spearman correlation",
+    "ranks",
+    "rank correlation"
+   ]
+  },
+  "correlation vs causation": {
+   "term": "correlation vs causation",
+   "chapter": 6,
+   "simple": "Two things moving together does not mean one causes the other. A hidden third factor (a confounder) may drive both.",
+   "picture": "Ice-cream sales and drownings both rise in summer. Ice cream is not the cause.",
+   "related": [
+    "correlation",
+    "simpson's paradox"
+   ],
+   "aliases": [
+    "confounder",
+    "causation"
+   ]
+  },
+  "simpson's paradox": {
+   "term": "Simpson's paradox",
+   "chapter": 6,
+   "simple": "A trend inside every group reverses, or vanishes, when the groups are pooled, because the grouping drives both variables.",
+   "trap": "Before trusting a pooled number, look inside the groups.",
+   "related": [
+    "correlation vs causation"
+   ],
+   "aliases": [
+    "simpsons paradox"
+   ]
+  },
+  "probability": {
+   "term": "probability",
+   "chapter": 6,
+   "simple": "How likely something is, from 0 (never) to 1 (certain): favourable outcomes divided by all equally likely outcomes.",
+   "example": "P(two dice sum to 7) = 6 / 36",
+   "related": [
+    "simulation"
+   ]
+  },
+  "simulation": {
+   "term": "simulation (Monte Carlo)",
+   "chapter": 6,
+   "simple": "Estimating a probability by letting the computer play the situation out many times and counting.",
+   "related": [
+    "law of large numbers",
+    "random seed"
+   ],
+   "aliases": [
+    "monte carlo"
+   ]
+  },
+  "law of large numbers": {
+   "term": "law of large numbers",
+   "chapter": 6,
+   "simple": "The more times you repeat a random experiment, the closer the observed frequency gets to the true probability.",
+   "trap": "Small samples are noisy. 'It worked on 20 customers' proves little.",
+   "related": [
+    "simulation"
+   ]
+  },
+  "random seed": {
+   "term": "random seed",
+   "chapter": 6,
+   "simple": "The starting point for a random number generator. The same seed always gives the same 'random' sequence: reproducible results.",
+   "example": "rng = np.random.default_rng(42)",
+   "related": [
+    "reproducibility"
+   ],
+   "aliases": [
+    "random seeds",
+    "seed",
+    "random generator"
+   ]
+  },
+  "reproducibility": {
+   "term": "reproducibility",
+   "chapter": 6,
+   "simple": "Anyone re-running your analysis gets exactly your numbers: fixed seeds, code from raw data, recorded versions, no manual steps.",
+   "related": [
+    "random seed",
+    "model card"
+   ],
+   "aliases": [
+    "reproducible"
+   ]
+  },
+  "chi-square": {
+   "term": "chi-square statistic",
+   "chapter": 6,
+   "simple": "Measures how far observed counts are from expected ones: sum of (observed - expected) squared / expected.",
+   "related": [
+    "hypothesis test"
+   ],
+   "aliases": [
+    "chi square",
+    "chi2"
+   ]
+  },
+  "linear regression": {
+   "term": "linear regression",
+   "chapter": 6,
+   "simple": "Fitting the straight line (or plane) that best predicts y from x, by least squares.",
+   "picture": "A taxi fare: a fixed charge (intercept) plus a price per mile (slope).",
+   "example": "y = slope * x + intercept",
+   "trap": "Predicting far outside the range of your data (extrapolation) is guesswork.",
+   "related": [
+    "residual",
+    "r squared",
+    "least squares"
+   ],
+   "aliases": [
+    "linearregression",
+    "regression line",
+    "trend line",
+    "prediction"
+   ]
+  },
+  "least squares": {
+   "term": "least squares",
+   "chapter": 6,
+   "simple": "Choosing the line that makes the sum of SQUARED residuals as small as possible.",
+   "related": [
+    "linear regression",
+    "residual"
+   ]
+  },
+  "residual": {
+   "term": "residual",
+   "chapter": 6,
+   "simple": "The gap between a real value and the model's prediction: actual minus predicted.",
+   "related": [
+    "linear regression"
+   ],
+   "aliases": [
+    "residuals",
+    "error"
+   ]
+  },
+  "r squared": {
+   "term": "R squared",
+   "chapter": 6,
+   "simple": "The share of the target's variation a model explains: 1 is perfect, 0 is no better than predicting the mean.",
+   "related": [
+    "linear regression"
+   ],
+   "aliases": [
+    "r2",
+    "r^2",
+    "coefficient of determination"
+   ]
+  },
+  "rmse": {
+   "term": "RMSE",
+   "chapter": 6,
+   "simple": "Root mean squared error: the typical size of a prediction error, in the target's units, punishing big misses more.",
+   "example": "np.sqrt(np.mean((y - pred) ** 2))",
+   "related": [
+    "mae"
+   ],
+   "aliases": [
+    "root mean squared error"
+   ]
+  },
+  "gradient descent": {
+   "term": "gradient descent",
+   "chapter": 6,
+   "simple": "Learning parameters by repeatedly nudging them a small step in the direction that reduces the error. How neural networks learn.",
+   "picture": "Walking downhill in fog by always stepping the steepest way down.",
+   "trap": "Too big a step (learning rate) and it overshoots and diverges.",
+   "related": [
+    "linear regression"
+   ],
+   "aliases": [
+    "learning rate"
+   ]
+  },
+  "sql": {
+   "term": "SQL",
+   "chapter": 7,
+   "simple": "The language for asking a database questions. Asked in nearly every data interview.",
+   "example": "SELECT district, SUM(value) FROM incidents GROUP BY district",
+   "trap": "SQL runs FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY, LIMIT, not in the order you write it.",
+   "related": [
+    "database"
+   ],
+   "aliases": [
+    "select",
+    "where",
+    "order by",
+    "limit",
+    "query"
+   ]
+  },
+  "database": {
+   "term": "database / table",
+   "chapter": 7,
+   "simple": "A safe, searchable store of tables (rows and columns), shared by many users at once.",
+   "example": "CREATE TABLE suspects (id INTEGER PRIMARY KEY, name TEXT NOT NULL)",
+   "related": [
+    "sql"
+   ],
+   "aliases": [
+    "sqlite3",
+    "sqlite",
+    "table",
+    "create table",
+    "insert",
+    "constraints",
+    "primary key"
+   ]
+  },
+  "commit": {
+   "term": "commit / transaction",
+   "chapter": 7,
+   "simple": "Making a database change permanent. A transaction groups changes so that all happen, or none do.",
+   "example": "conn.commit()\nwith conn:   # commits, or rolls back on error\n    conn.execute(...)",
+   "trap": "Forget to commit and nobody else ever sees your changes.",
+   "related": [
+    "database"
+   ],
+   "aliases": [
+    "transaction",
+    "rollback"
+   ]
+  },
+  "sql injection": {
+   "term": "SQL injection",
+   "chapter": 7,
+   "simple": "An attack where user text glued into SQL becomes part of the query. Prevented by placeholders.",
+   "example": "conn.execute(\"SELECT * FROM s WHERE name = ?\", (name,))   # SAFE",
+   "trap": "Never build SQL with + or f-strings.",
+   "related": [
+    "sql"
+   ],
+   "aliases": [
+    "parameters",
+    "placeholders",
+    "injection"
+   ]
+  },
+  "aggregate": {
+   "term": "aggregate functions",
+   "chapter": 7,
+   "simple": "Functions that turn many rows into one answer: COUNT, SUM, AVG, MIN, MAX.",
+   "example": "SELECT COUNT(*), AVG(value) FROM incidents",
+   "trap": "COUNT(*) counts rows; COUNT(col) skips NULLs; COUNT(DISTINCT col) counts different values.",
+   "related": [
+    "group by sql"
+   ],
+   "aliases": [
+    "count",
+    "sum",
+    "avg",
+    "min",
+    "max",
+    "count(*) vs count(col)",
+    "count(distinct)"
+   ]
+  },
+  "group by sql": {
+   "term": "GROUP BY and HAVING",
+   "chapter": 7,
+   "simple": "GROUP BY makes one result row per group; HAVING filters those groups (WHERE filters rows before grouping).",
+   "example": "SELECT month, COUNT(*) FROM incidents GROUP BY month HAVING COUNT(*) >= 3",
+   "related": [
+    "aggregate",
+    "group by"
+   ],
+   "aliases": [
+    "having",
+    "group by (sql)"
+   ]
+  },
+  "join": {
+   "term": "JOIN",
+   "chapter": 7,
+   "simple": "Combining rows from two tables that match on a condition. INNER keeps only matches; LEFT keeps every left row.",
+   "example": "SELECT c.title, d.name FROM cases c\nLEFT JOIN detectives d ON d.id = c.detective_id",
+   "trap": "A duplicated key on one side multiplies rows.",
+   "related": [
+    "null",
+    "anti-join",
+    "merge"
+   ],
+   "aliases": [
+    "joins",
+    "inner join",
+    "left join"
+   ]
+  },
+  "null": {
+   "term": "NULL",
+   "chapter": 7,
+   "simple": "SQL's 'unknown or missing'. Any comparison with NULL is unknown, not true.",
+   "example": "WHERE x IS NULL      -- right\nWHERE x = NULL       -- matches nothing",
+   "trap": "x NOT IN (subquery) silently skips rows where x is NULL.",
+   "related": [
+    "join",
+    "nan"
+   ],
+   "aliases": [
+    "coalesce",
+    "is null"
+   ]
+  },
+  "anti-join": {
+   "term": "anti-join",
+   "chapter": 7,
+   "simple": "Finding rows with NO match in another table: a LEFT JOIN where the right side IS NULL, or NOT EXISTS.",
+   "related": [
+    "join"
+   ],
+   "aliases": [
+    "orphaned records",
+    "orphan",
+    "not exists"
+   ]
+  },
+  "cte": {
+   "term": "CTE (WITH ...)",
+   "chapter": 7,
+   "simple": "A named, temporary result inside a query, so a big query reads as steps.",
+   "example": "WITH monthly AS (SELECT month, SUM(amount) AS total FROM orders GROUP BY month)\nSELECT * FROM monthly",
+   "related": [
+    "window function"
+   ],
+   "aliases": [
+    "ctes (with)",
+    "common table expression",
+    "with clause"
+   ]
+  },
+  "window function": {
+   "term": "window function",
+   "chapter": 7,
+   "simple": "A calculation across related rows that keeps every row: running totals, ranks, previous values.",
+   "example": "SUM(total) OVER (ORDER BY month)\nROW_NUMBER() OVER (PARTITION BY district ORDER BY total DESC)\nLAG(total) OVER (ORDER BY month)",
+   "trap": "ROW_NUMBER breaks ties arbitrarily; RANK gives ties the same number and skips; DENSE_RANK does not skip.",
+   "related": [
+    "cte",
+    "transform"
+   ],
+   "aliases": [
+    "window functions",
+    "over",
+    "row_number",
+    "rank",
+    "lag",
+    "partition by",
+    "running totals"
+   ]
+  },
+  "conditional aggregation": {
+   "term": "conditional aggregation",
+   "chapter": 7,
+   "simple": "Counting or summing only some rows inside an aggregate, so one query answers several questions.",
+   "example": "SUM(CASE WHEN solved = 0 THEN 1 ELSE 0 END)",
+   "related": [
+    "aggregate"
+   ],
+   "aliases": [
+    "case when"
+   ]
+  },
+  "numpy": {
+   "term": "NumPy / array",
+   "chapter": 8,
+   "simple": "Python's library for fast maths on whole arrays of numbers at once.",
+   "picture": "A spreadsheet column: type one formula and it fills all the way down.",
+   "example": "import numpy as np\nnp.array([1, 2, 3]) * 2   # [2 4 6]",
+   "trap": "[1, 2] * 2 repeats a list; np.array([1, 2]) * 2 doubles each element.",
+   "related": [
+    "vectorisation",
+    "dtype"
+   ],
+   "aliases": [
+    "array",
+    "arrays",
+    "ndarray",
+    "np"
+   ]
+  },
+  "vectorisation": {
+   "term": "vectorisation",
+   "chapter": 8,
+   "simple": "Applying one operation to a whole array without writing a loop. Shorter, and typically 50-100x faster.",
+   "example": "readings * 9 / 5 + 32",
+   "related": [
+    "numpy",
+    "broadcasting"
+   ],
+   "aliases": [
+    "vectorization",
+    "vectorised",
+    "vectorized"
+   ]
+  },
+  "dtype": {
+   "term": "dtype",
+   "chapter": 8,
+   "simple": "The single type every element of an array shares (int64, float64, bool...). It is why arrays are fast.",
+   "example": "np.array([1, 2.5]).dtype   # float64",
+   "related": [
+    "numpy",
+    "type"
+   ]
+  },
+  "shape": {
+   "term": "shape / reshape",
+   "chapter": 8,
+   "simple": "An array's size along each dimension: (rows, columns). reshape rearranges the same values into a new shape.",
+   "example": "np.arange(8).reshape(-1, 4)   # 2 rows of 4; -1 means 'work it out'",
+   "related": [
+    "axis"
+   ],
+   "aliases": [
+    "reshape",
+    "2d array",
+    "dimensions"
+   ]
+  },
+  "axis": {
+   "term": "axis",
+   "chapter": 8,
+   "simple": "Which direction a calculation runs in a 2D array. The axis you name is the one that collapses.",
+   "example": "grid.sum(axis=0)   # down each column: one total per column\ngrid.sum(axis=1)   # across each row: one total per row",
+   "related": [
+    "shape",
+    "broadcasting"
+   ],
+   "aliases": [
+    "axes (numpy)"
+   ]
+  },
+  "broadcasting": {
+   "term": "broadcasting",
+   "chapter": 8,
+   "simple": "NumPy stretching a smaller array to match a bigger one, lining up shapes from the right; size-1 dimensions stretch.",
+   "example": "grid - grid.mean(axis=1, keepdims=True)   # each row minus its own mean",
+   "related": [
+    "axis"
+   ],
+   "aliases": [
+    "keepdims",
+    "newaxis"
+   ]
+  },
+  "boolean mask": {
+   "term": "boolean mask",
+   "chapter": 8,
+   "simple": "An array of True/False from a comparison, used to count or select.",
+   "example": "mask = r > 10\nmask.sum()   # how many\nr[mask]      # which ones",
+   "trap": "Combine masks with & | ~ and brackets, never 'and' / 'or'.",
+   "related": [
+    "filtering"
+   ],
+   "aliases": [
+    "mask",
+    "boolean indexing",
+    "np.where"
+   ]
+  },
+  "nan": {
+   "term": "NaN",
+   "chapter": 8,
+   "simple": "'Not a number': the marker for a missing numeric value. Any maths touching NaN gives NaN.",
+   "example": "np.isnan(x)      # find them\nnp.nanmean(x)    # average ignoring them",
+   "trap": "NaN is not equal to anything, not even itself: x == np.nan is always False.",
+   "related": [
+    "missing data",
+    "none",
+    "null"
+   ],
+   "aliases": [
+    "missing values",
+    "not a number"
+   ]
+  },
+  "missing data": {
+   "term": "missing data",
+   "chapter": 8,
+   "simple": "Values that were not recorded. Count them honestly, then drop or fill them, and say which you did.",
+   "trap": "Missing values often hide as sentinels (-999, 0) or text ('n/a', '') until you convert.",
+   "related": [
+    "nan",
+    "data cleaning"
+   ],
+   "aliases": [
+    "sentinel values",
+    "sentinel",
+    "fillna",
+    "dropna"
+   ]
+  },
+  "argsort": {
+   "term": "argmax / argsort",
+   "chapter": 8,
+   "simple": "Return POSITIONS rather than values: argmax is where the biggest is; argsort is the order that would sort the array.",
+   "example": "np.argsort(-x)[:3]   # positions of the 3 largest",
+   "related": [
+    "index"
+   ],
+   "aliases": [
+    "argmax",
+    "argmin"
+   ]
+  },
+  "percentile": {
+   "term": "percentile",
+   "chapter": 8,
+   "simple": "The value below which a given percentage of the data falls. The 50th percentile is the median.",
+   "example": "np.percentile(v, [25, 75])",
+   "related": [
+    "iqr",
+    "median"
+   ],
+   "aliases": [
+    "percentiles",
+    "quantile"
+   ]
+  },
+  "ddof": {
+   "term": "ddof",
+   "chapter": 8,
+   "simple": "'Delta degrees of freedom': ddof=0 divides by n (population), ddof=1 by n - 1 (sample).",
+   "trap": "NumPy defaults to 0, pandas to 1.",
+   "related": [
+    "standard deviation"
+   ]
+  },
+  "pandas": {
+   "term": "pandas",
+   "chapter": 9,
+   "simple": "Python's table library: load, clean, reshape and summarise data. The most used tool in data science.",
+   "example": "import pandas as pd\ndf = pd.read_csv(\"orders.csv\")",
+   "related": [
+    "dataframe",
+    "series"
+   ],
+   "aliases": [
+    "pd"
+   ]
+  },
+  "dataframe": {
+   "term": "DataFrame",
+   "chapter": 9,
+   "simple": "A pandas table: named columns, one type each, sharing a row index.",
+   "picture": "A spreadsheet, with superpowers.",
+   "example": "df[[\"customer\", \"qty\"]]   # several columns -> DataFrame",
+   "related": [
+    "series",
+    "pandas"
+   ],
+   "aliases": [
+    "data frame",
+    "df"
+   ]
+  },
+  "series": {
+   "term": "Series",
+   "chapter": 9,
+   "simple": "One labelled column of a DataFrame.",
+   "example": "df[\"qty\"]   # a Series",
+   "related": [
+    "dataframe"
+   ]
+  },
+  "pandas index": {
+   "term": "index, loc and iloc",
+   "chapter": 9,
+   "simple": "The index labels each row. .loc selects by LABEL; .iloc selects by POSITION.",
+   "example": "east = df[df.district == \"east\"]\neast.iloc[0]   # first row by position (correct)\neast.loc[0]    # row LABELLED 0 (may not exist!)",
+   "trap": "Filtering keeps the original labels. reset_index(drop=True) renumbers 0, 1, 2...",
+   "related": [
+    "dataframe"
+   ],
+   "aliases": [
+    "loc",
+    "iloc",
+    "index",
+    "reset_index"
+   ]
+  },
+  "boolean filtering": {
+   "term": "boolean filtering (pandas)",
+   "chapter": 9,
+   "simple": "Selecting rows with a True/False condition on a column.",
+   "example": "df[(df[\"district\"] == \"north\") & (df[\"month\"].isin([1, 3]))]",
+   "trap": "Use & | ~ with brackets, not and/or.",
+   "related": [
+    "boolean mask"
+   ],
+   "aliases": [
+    "isin",
+    "between",
+    "query"
+   ]
+  },
+  "data cleaning": {
+   "term": "data cleaning",
+   "chapter": 9,
+   "simple": "Fixing raw data so it can be trusted: types, spacing and capitals, duplicates, missing values, impossible values.",
+   "example": "df[\"name\"].str.strip().str.title()\npd.to_numeric(s, errors=\"coerce\")\ndf.drop_duplicates()",
+   "trap": "Count every row you remove and why. That report is what makes your final number believable.",
+   "related": [
+    "missing data",
+    "data quality report"
+   ],
+   "aliases": [
+    "cleaning",
+    "str accessor",
+    "to_numeric",
+    "drop_duplicates",
+    "coerce"
+   ]
+  },
+  "copy-on-write": {
+   "term": "Copy-on-Write (chained assignment)",
+   "chapter": 9,
+   "simple": "In modern pandas, df['col'] behaves as a copy, so df['col'][0] = x silently does nothing.",
+   "example": "df[\"district\"][1] = \"west\"        # does NOTHING\ndf.loc[1, \"district\"] = \"west\"   # correct",
+   "related": [
+    "pandas index"
+   ],
+   "aliases": [
+    "chained assignment",
+    "settingwithcopywarning"
+   ]
+  },
+  "groupby": {
+   "term": "groupby",
+   "chapter": 9,
+   "simple": "pandas' split-apply-combine: group rows by a key, calculate per group, combine the answers.",
+   "example": "df.groupby(\"district\").agg(revenue=(\"total\", \"sum\"), orders=(\"order_id\", \"count\"))",
+   "related": [
+    "group by",
+    "transform"
+   ],
+   "aliases": [
+    "split-apply-combine",
+    "agg",
+    "named aggregation",
+    "value_counts"
+   ]
+  },
+  "transform": {
+   "term": "transform",
+   "chapter": 9,
+   "simple": "Like a groupby aggregate, but writes each group's answer back onto EVERY original row.",
+   "example": "df[\"total\"] / df.groupby(\"district\")[\"total\"].transform(\"sum\")   # share within the district",
+   "related": [
+    "groupby",
+    "window function"
+   ]
+  },
+  "merge": {
+   "term": "merge",
+   "chapter": 9,
+   "simple": "pandas' JOIN: combine two tables on matching key columns.",
+   "example": "orders.merge(products, on=\"product_id\", how=\"left\", validate=\"many_to_one\")",
+   "trap": "A duplicated key in the lookup table silently multiplies rows. validate= turns that into an error.",
+   "related": [
+    "join"
+   ],
+   "aliases": [
+    "validate",
+    "indicator",
+    "left join (pandas)"
+   ]
+  },
+  "wide vs long": {
+   "term": "wide vs long format",
+   "chapter": 9,
+   "simple": "Long: one row per fact (good for analysis). Wide: one column per category (good for people). pivot_table and melt convert between them.",
+   "example": "df.pivot_table(index=\"district\", columns=\"month\", values=\"total\", aggfunc=\"sum\", fill_value=0)\nwide.reset_index().melt(id_vars=\"district\")",
+   "related": [
+    "groupby"
+   ],
+   "aliases": [
+    "pivot_table",
+    "pivot",
+    "melt",
+    "reshape (pandas)"
+   ]
+  },
+  "datetime": {
+   "term": "datetime",
+   "chapter": 9,
+   "simple": "A real date/time value rather than text, so pandas knows the calendar.",
+   "example": "df[\"date\"] = pd.to_datetime(df[\"date\"])\ndf[\"date\"].dt.day_name()",
+   "trap": "Convert dates FIRST. As text they sort as characters and know nothing about months.",
+   "related": [
+    "resample"
+   ],
+   "aliases": [
+    "to_datetime",
+    "dt accessor",
+    "dates",
+    "dt"
+   ]
+  },
+  "resample": {
+   "term": "resample",
+   "chapter": 9,
+   "simple": "Group a date-indexed series into calendar periods (days, weeks, months).",
+   "example": "df.set_index(\"date\")[\"incidents\"].resample(\"MS\").sum()   # MS = month start",
+   "related": [
+    "datetime"
+   ]
+  },
+  "rolling window": {
+   "term": "rolling window",
+   "chapter": 9,
+   "simple": "A calculation over a sliding window of recent rows, such as a 7-day average.",
+   "example": "df[\"incidents\"].rolling(7).mean()",
+   "trap": "The first values are NaN until the window is full. Do not fill them with zeros.",
+   "related": [
+    "shift",
+    "moving average"
+   ],
+   "aliases": [
+    "rolling",
+    "rolling mean"
+   ]
+  },
+  "shift": {
+   "term": "shift",
+   "chapter": 9,
+   "simple": "Move a column's values down (or up) by n rows: yesterday's value on today's row.",
+   "example": "df[\"incidents\"].shift(7)   # the same weekday last week",
+   "related": [
+    "lag features",
+    "rolling window"
+   ],
+   "aliases": [
+    "lag"
+   ]
+  },
+  "read_csv": {
+   "term": "read_csv",
+   "chapter": 9,
+   "simple": "Load a CSV into a DataFrame. One bad value can turn a whole column into text, or ints into floats.",
+   "example": "pd.read_csv(io.StringIO(text))",
+   "related": [
+    "csv"
+   ]
+  },
+  "data quality report": {
+   "term": "data quality report",
+   "chapter": 9,
+   "simple": "The counts of what cleaning changed or removed, and why: rows in, duplicates, bad values, rows out.",
+   "trap": "Check the counts reconcile: every removed row accounted for exactly once.",
+   "related": [
+    "data cleaning"
+   ],
+   "aliases": [
+    "quality report"
+   ]
+  },
+  "matplotlib": {
+   "term": "matplotlib",
+   "chapter": 10,
+   "simple": "Python's core plotting library. pandas and most other plotting tools are built on it.",
+   "example": "import matplotlib.pyplot as plt\nfig, ax = plt.subplots()\nax.plot(x, y)",
+   "related": [
+    "figure",
+    "axes"
+   ],
+   "aliases": [
+    "plt",
+    "pyplot"
+   ]
+  },
+  "figure": {
+   "term": "figure",
+   "chapter": 10,
+   "simple": "The whole canvas or image you save. It can hold several charts (axes).",
+   "picture": "The sheet of paper.",
+   "example": "fig.savefig(\"chart.png\", dpi=150, bbox_inches=\"tight\")",
+   "related": [
+    "axes"
+   ],
+   "aliases": [
+    "savefig",
+    "fig"
+   ]
+  },
+  "axes": {
+   "term": "axes (a chart)",
+   "chapter": 10,
+   "simple": "One plot area inside a figure, with its own x and y axes, title and labels.",
+   "picture": "One graph drawn in a box on the sheet.",
+   "example": "fig, axes = plt.subplots(2, 2)\naxes[0, 1].set_title(\"Sales by region\")",
+   "related": [
+    "figure"
+   ],
+   "aliases": [
+    "ax",
+    "subplots",
+    "subplot"
+   ]
+  },
+  "chart choice": {
+   "term": "choosing a chart",
+   "chapter": 10,
+   "simple": "Change over time: line. Compare categories: bar (sorted). Distribution: histogram. Relationship: scatter.",
+   "trap": "People judge lengths far better than angles, so prefer a sorted bar chart to a pie.",
+   "related": [
+    "line chart",
+    "bar chart",
+    "histogram",
+    "scatter plot"
+   ],
+   "aliases": [
+    "which chart",
+    "pie chart"
+   ]
+  },
+  "line chart": {
+   "term": "line chart",
+   "chapter": 10,
+   "simple": "Points joined by a line, for showing change over time.",
+   "example": "ax.plot(months, counts)",
+   "related": [
+    "chart choice"
+   ],
+   "aliases": [
+    "line"
+   ]
+  },
+  "bar chart": {
+   "term": "bar chart",
+   "chapter": 10,
+   "simple": "Bars whose LENGTH shows a value, for comparing categories. Sort them.",
+   "example": "ax.bar(categories, values)",
+   "trap": "The value axis must start at zero, or the bars lie.",
+   "related": [
+    "chart choice",
+    "truncated axis"
+   ],
+   "aliases": [
+    "bars",
+    "bar"
+   ]
+  },
+  "histogram": {
+   "term": "histogram",
+   "chapter": 10,
+   "simple": "The shape of ONE numeric variable: values grouped into equal-width bins, with a bar for each count.",
+   "example": "ax.hist(times, bins=10)",
+   "related": [
+    "chart choice",
+    "skew"
+   ],
+   "aliases": [
+    "distribution",
+    "bins"
+   ]
+  },
+  "scatter plot": {
+   "term": "scatter plot",
+   "chapter": 10,
+   "simple": "One dot per row, for seeing whether two numbers move together.",
+   "example": "ax.scatter(hours, incidents)",
+   "trap": "Always look at the scatter before quoting a correlation.",
+   "related": [
+    "correlation",
+    "chart choice"
+   ],
+   "aliases": [
+    "scatter",
+    "relationship"
+   ]
+  },
+  "legend": {
+   "term": "legend and labels",
+   "chapter": 10,
+   "simple": "The key that says which line is which, plus axis labels (with units) and a title. Every chart needs them.",
+   "example": "ax.plot(x, y, label=\"north\")\nax.legend()\nax.set_ylabel(\"Cost (£)\")",
+   "related": [
+    "axes"
+   ],
+   "aliases": [
+    "labels",
+    "title",
+    "units"
+   ]
+  },
+  "truncated axis": {
+   "term": "truncated axis",
+   "chapter": 10,
+   "simple": "A value axis that does not start at zero, making small differences look huge in a bar chart.",
+   "example": "ax.set_ylim(bottom=0)",
+   "related": [
+    "bar chart"
+   ],
+   "aliases": [
+    "misleading charts",
+    "misleading chart"
+   ]
+  },
+  "annotation": {
+   "term": "annotation",
+   "chapter": 10,
+   "simple": "Text with an arrow pointing at the part of the chart that matters.",
+   "example": "ax.annotate(\"Peak: 45\", xy=(6, 45), xytext=(6, 36), arrowprops={\"arrowstyle\": \"->\"})",
+   "related": [
+    "highlighting"
+   ],
+   "aliases": [
+    "annotate",
+    "data labels",
+    "bar_label"
+   ]
+  },
+  "highlighting": {
+   "term": "highlighting",
+   "chapter": 10,
+   "simple": "Grey out everything except the one bar or line that makes your point, so the eye goes straight to it.",
+   "related": [
+    "annotation",
+    "storytelling"
+   ],
+   "aliases": [
+    "highlight"
+   ]
+  },
+  "storytelling": {
+   "term": "data storytelling",
+   "chapter": 10,
+   "simple": "Charts and titles that state the FINDING, not just the topic: 'North drove the drop', not 'Sales by region'.",
+   "trap": "Compute the headline numbers in code, so they can never go stale.",
+   "related": [
+    "dashboard"
+   ],
+   "aliases": [
+    "communication",
+    "findings",
+    "headline"
+   ]
+  },
+  "dashboard": {
+   "term": "dashboard",
+   "chapter": 10,
+   "simple": "Several charts on one figure, ordered from overview (what happened) to explanation (why).",
+   "example": "fig, axes = plt.subplots(2, 2, figsize=(12, 8))\nfig.suptitle(headline)",
+   "related": [
+    "storytelling",
+    "axes"
+   ],
+   "aliases": [
+    "subplot_mosaic"
+   ]
+  },
+  "sampling distribution": {
+   "term": "sampling distribution",
+   "chapter": 11,
+   "simple": "The spread of answers (such as averages) you would get from many different samples of the same size.",
+   "related": [
+    "standard error",
+    "central limit theorem"
+   ]
+  },
+  "standard error": {
+   "term": "standard error",
+   "chapter": 11,
+   "simple": "How much a sample's average typically wanders from the true average: std / sqrt(n).",
+   "example": "np.std(sample, ddof=1) / np.sqrt(len(sample))",
+   "trap": "Four times the data only HALVES the error (the square-root law).",
+   "related": [
+    "sampling distribution",
+    "confidence interval"
+   ],
+   "aliases": [
+    "se",
+    "sem"
+   ]
+  },
+  "central limit theorem": {
+   "term": "central limit theorem",
+   "chapter": 11,
+   "simple": "Averages of reasonably large samples are roughly bell-shaped around the true mean, even when the raw data is skewed.",
+   "related": [
+    "sampling distribution"
+   ],
+   "aliases": [
+    "clt"
+   ]
+  },
+  "confidence interval": {
+   "term": "confidence interval",
+   "chapter": 11,
+   "simple": "A range of plausible values for something you estimated: estimate +/- critical value x standard error.",
+   "example": "stats.t.interval(0.95, df=n - 1, loc=mean, scale=se)",
+   "trap": "If the interval contains the value you care about, the honest answer is 'inconclusive'.",
+   "related": [
+    "standard error",
+    "bootstrap"
+   ],
+   "aliases": [
+    "confidence intervals",
+    "margin of error",
+    "t distribution",
+    "ci"
+   ]
+  },
+  "bootstrap": {
+   "term": "bootstrap",
+   "chapter": 11,
+   "simple": "Resample your own data with replacement thousands of times and recompute a statistic, to see how much it wobbles.",
+   "example": "rng.choice(v, size=(5000, len(v)), replace=True).mean(axis=1)",
+   "related": [
+    "confidence interval"
+   ],
+   "aliases": [
+    "bootstrapping",
+    "resampling"
+   ]
+  },
+  "hypothesis test": {
+   "term": "hypothesis test",
+   "chapter": 11,
+   "simple": "Assume there is no real effect (the null hypothesis), then ask how surprising your data would be if that were true.",
+   "related": [
+    "p-value",
+    "t-test",
+    "permutation test"
+   ],
+   "aliases": [
+    "null hypothesis",
+    "hypothesis testing",
+    "significance test"
+   ]
+  },
+  "p-value": {
+   "term": "p-value",
+   "chapter": 11,
+   "simple": "The probability of a result at least this extreme IF there were really no effect. Small means surprising under 'no effect'.",
+   "trap": "It is NOT the probability the hypothesis is true. And 'significant' does not mean big: report the effect size too.",
+   "related": [
+    "hypothesis test",
+    "effect size"
+   ],
+   "aliases": [
+    "p value",
+    "significance",
+    "statistically significant",
+    "alpha"
+   ]
+  },
+  "t-test": {
+   "term": "t-test",
+   "chapter": 11,
+   "simple": "Tests whether two group means differ by more than luck allows. Use Welch's version (equal_var=False) by default.",
+   "example": "stats.ttest_ind(a, b, equal_var=False)",
+   "related": [
+    "hypothesis test"
+   ],
+   "aliases": [
+    "welch",
+    "welch's t-test",
+    "ttest"
+   ]
+  },
+  "permutation test": {
+   "term": "permutation test",
+   "chapter": 11,
+   "simple": "Shuffle the group labels many times to see how big a difference chance alone produces, then compare the real difference.",
+   "related": [
+    "hypothesis test"
+   ],
+   "aliases": [
+    "shuffle test"
+   ]
+  },
+  "effect size": {
+   "term": "effect size",
+   "chapter": 11,
+   "simple": "How BIG a difference is, separate from whether it is real. Cohen's d: the difference divided by the pooled std.",
+   "related": [
+    "p-value"
+   ],
+   "aliases": [
+    "cohen's d",
+    "cohens d"
+   ]
+  },
+  "a/b test": {
+   "term": "A/B test",
+   "chapter": 11,
+   "simple": "A randomised experiment: users are split at random between version A and version B, and the outcomes compared.",
+   "trap": "Decide the sample size BEFORE starting, and do not stop the moment it looks good.",
+   "related": [
+    "conversion rate",
+    "statistical power",
+    "peeking"
+   ],
+   "aliases": [
+    "a/b testing",
+    "ab test",
+    "experiment",
+    "experiment analysis"
+   ]
+  },
+  "conversion rate": {
+   "term": "conversion rate and lift",
+   "chapter": 11,
+   "simple": "Conversion rate: the share of visitors who do the thing. Lift: B's change relative to A.",
+   "example": "lift = (rate_b - rate_a) / rate_a * 100",
+   "trap": "Say whether you mean relative lift (+17%) or absolute (+1.6 points).",
+   "related": [
+    "a/b test"
+   ],
+   "aliases": [
+    "lift",
+    "conversion"
+   ]
+  },
+  "two-proportion z-test": {
+   "term": "two-proportion z-test",
+   "chapter": 11,
+   "simple": "Tests whether two conversion rates differ, using the pooled rate to build the standard error.",
+   "example": "z = (rb - ra) / sqrt(p * (1 - p) * (1/na + 1/nb))",
+   "related": [
+    "a/b test"
+   ],
+   "aliases": [
+    "z-test",
+    "z test"
+   ]
+  },
+  "statistical power": {
+   "term": "statistical power",
+   "chapter": 11,
+   "simple": "The chance a test detects a real effect of a given size. 80% is the usual target.",
+   "trap": "Halving the effect you want to detect needs about four times the sample.",
+   "related": [
+    "a/b test"
+   ],
+   "aliases": [
+    "power",
+    "sample size"
+   ]
+  },
+  "multiple comparisons": {
+   "term": "multiple comparisons",
+   "chapter": 11,
+   "simple": "Test many things and some will 'win' by luck. Bonferroni: require p < alpha / number of tests.",
+   "related": [
+    "p-value"
+   ],
+   "aliases": [
+    "bonferroni",
+    "multiple testing"
+   ]
+  },
+  "peeking": {
+   "term": "peeking",
+   "chapter": 11,
+   "simple": "Checking an experiment repeatedly and stopping when it looks good. It inflates false positives from 5% towards 20% or more.",
+   "related": [
+    "a/b test"
+   ],
+   "aliases": [
+    "early stopping"
+   ]
+  },
+  "sample ratio mismatch": {
+   "term": "sample ratio mismatch (SRM)",
+   "chapter": 11,
+   "simple": "Group sizes that differ from the planned split by more than chance allows: a sign the experiment is broken.",
+   "example": "stats.chisquare(counts, expected).pvalue < 0.001   # investigate",
+   "related": [
+    "a/b test"
+   ],
+   "aliases": [
+    "srm"
+   ]
+  },
+  "guardrail metric": {
+   "term": "guardrail metric",
+   "chapter": 11,
+   "simple": "A metric you are not trying to move but must not damage, such as revenue or speed.",
+   "related": [
+    "a/b test"
+   ],
+   "aliases": [
+    "guardrail"
+   ]
+  },
+  "machine learning": {
+   "term": "machine learning",
+   "chapter": 12,
+   "simple": "Learning a rule from examples with known answers, so you can predict answers for new examples.",
+   "example": "model.fit(X_train, y_train)\nmodel.predict(X_new)",
+   "related": [
+    "features",
+    "target",
+    "overfitting"
+   ],
+   "aliases": [
+    "ml",
+    "supervised learning",
+    "model"
+   ]
+  },
+  "features": {
+   "term": "features and target",
+   "chapter": 12,
+   "simple": "Features (X) are what you know; the target (y) is what you want to predict.",
+   "related": [
+    "machine learning"
+   ],
+   "aliases": [
+    "feature",
+    "target",
+    "x and y",
+    "label",
+    "labels"
+   ]
+  },
+  "train/test split": {
+   "term": "train/test split",
+   "chapter": 12,
+   "simple": "Hold some data back. Train on the rest; judge the model ONLY on the held-back rows it never saw.",
+   "picture": "Marking a student on the exact questions they revised from tells you nothing.",
+   "example": "train_test_split(X, y, test_size=0.25, random_state=0)",
+   "trap": "For time series, split by time: train on the past, test on what came after.",
+   "related": [
+    "overfitting",
+    "cross-validation"
+   ],
+   "aliases": [
+    "train test split",
+    "holdout",
+    "test set",
+    "time-based split"
+   ]
+  },
+  "baseline": {
+   "term": "baseline",
+   "chapter": 12,
+   "simple": "The simplest sensible prediction (the average, the majority class, 'same as last week'). A model must beat it to be worth anything.",
+   "related": [
+    "machine learning"
+   ],
+   "aliases": [
+    "baselines",
+    "naive baseline",
+    "dummy model"
+   ]
+  },
+  "overfitting": {
+   "term": "overfitting / underfitting",
+   "chapter": 12,
+   "simple": "Overfitting: memorising the training data, noise included, and doing worse on new data. Underfitting: too simple to capture the pattern.",
+   "trap": "Sign of overfitting: a big gap between training and test scores. Be suspicious of a perfect training score.",
+   "related": [
+    "train/test split",
+    "cross-validation"
+   ],
+   "aliases": [
+    "overfit",
+    "underfitting",
+    "underfit",
+    "bias-variance"
+   ]
+  },
+  "classification": {
+   "term": "classification vs regression",
+   "chapter": 12,
+   "simple": "Regression predicts a number; classification predicts a category (yes/no, which type).",
+   "related": [
+    "logistic regression",
+    "linear regression"
+   ],
+   "aliases": [
+    "regression",
+    "classifier"
+   ]
+  },
+  "logistic regression": {
+   "term": "logistic regression",
+   "chapter": 12,
+   "simple": "A classification model that outputs a probability between 0 and 1. Despite the name, it classifies.",
+   "example": "LogisticRegression(max_iter=1000).fit(X, y).predict_proba(X)[:, 1]",
+   "related": [
+    "classification"
+   ],
+   "aliases": [
+    "logisticregression"
+   ]
+  },
+  "mae": {
+   "term": "MAE",
+   "chapter": 12,
+   "simple": "Mean absolute error: the average size of a miss, in the target's units.",
+   "related": [
+    "rmse"
+   ],
+   "aliases": [
+    "mean absolute error"
+   ]
+  },
+  "confusion matrix": {
+   "term": "confusion matrix",
+   "chapter": 12,
+   "simple": "The four counts for a yes/no model: true negatives, false positives (false alarms), false negatives (misses), true positives.",
+   "example": "tn, fp, fn, tp = confusion_matrix(y, pred).ravel()",
+   "related": [
+    "precision",
+    "recall"
+   ],
+   "aliases": [
+    "false positive",
+    "false negative"
+   ]
+  },
+  "precision": {
+   "term": "precision",
+   "chapter": 12,
+   "simple": "Of everything flagged YES, the share that really was: TP / (TP + FP).",
+   "related": [
+    "recall",
+    "f1"
+   ]
+  },
+  "recall": {
+   "term": "recall",
+   "chapter": 12,
+   "simple": "Of all the real YESes, the share the model caught: TP / (TP + FN).",
+   "trap": "A screening test or fraud model usually needs high recall.",
+   "related": [
+    "precision",
+    "f1"
+   ],
+   "aliases": [
+    "sensitivity"
+   ]
+  },
+  "f1": {
+   "term": "F1 score",
+   "chapter": 12,
+   "simple": "One number balancing precision and recall: 2PR / (P + R).",
+   "related": [
+    "precision",
+    "recall"
+   ],
+   "aliases": [
+    "f1 score"
+   ]
+  },
+  "threshold": {
+   "term": "decision threshold",
+   "chapter": 12,
+   "simple": "The probability cut-off above which a classifier says YES. 0.5 by default; choose it from the real costs of each mistake.",
+   "example": "(model.predict_proba(X)[:, 1] >= 0.3).astype(int)",
+   "related": [
+    "precision",
+    "recall"
+   ],
+   "aliases": [
+    "decision threshold",
+    "cut-off",
+    "cost-sensitive decisions"
+   ]
+  },
+  "roc auc": {
+   "term": "ROC AUC",
+   "chapter": 12,
+   "simple": "The chance the model ranks a random positive above a random negative. 0.5 is guessing, 1.0 perfect. Threshold-free.",
+   "example": "roc_auc_score(y, model.predict_proba(X)[:, 1])",
+   "trap": "Pass PROBABILITIES, not 0/1 predictions.",
+   "related": [
+    "threshold"
+   ],
+   "aliases": [
+    "auc",
+    "roc"
+   ]
+  },
+  "imbalanced data": {
+   "term": "imbalanced data",
+   "chapter": 12,
+   "simple": "When one class is rare (fraud, churn). Accuracy then rewards ignoring the rare class.",
+   "example": "LogisticRegression(class_weight=\"balanced\")",
+   "related": [
+    "recall",
+    "roc auc"
+   ],
+   "aliases": [
+    "class imbalance",
+    "class_weight"
+   ]
+  },
+  "decision tree": {
+   "term": "decision tree",
+   "chapter": 12,
+   "simple": "A flowchart of yes/no questions learned from data. max_depth limits how many questions deep it goes.",
+   "example": "DecisionTreeClassifier(max_depth=4)",
+   "trap": "Unlimited depth memorises the training data.",
+   "related": [
+    "random forest",
+    "overfitting"
+   ],
+   "aliases": [
+    "tree",
+    "max_depth"
+   ]
+  },
+  "random forest": {
+   "term": "random forest / ensemble",
+   "chapter": 12,
+   "simple": "Hundreds of trees, each trained on random rows and features, voting together. Their mistakes cancel out.",
+   "example": "RandomForestClassifier(n_estimators=200, random_state=0)",
+   "related": [
+    "decision tree",
+    "gradient boosting"
+   ],
+   "aliases": [
+    "ensemble",
+    "forest"
+   ]
+  },
+  "gradient boosting": {
+   "term": "gradient boosting",
+   "chapter": 12,
+   "simple": "Small trees built one after another, each fixing the previous ones' mistakes. Often the strongest model for tables.",
+   "example": "HistGradientBoostingClassifier(random_state=0)",
+   "trap": "Not automatically better: on small or nearly linear data a simple model can win.",
+   "related": [
+    "random forest"
+   ],
+   "aliases": [
+    "boosting",
+    "xgboost"
+   ]
+  },
+  "feature importance": {
+   "term": "feature importance",
+   "chapter": 12,
+   "simple": "How much each feature helped a model's predictions. A clue for explaining and debugging, not proof of cause.",
+   "example": "model.feature_importances_",
+   "trap": "If an ID column is the most important feature, something has leaked.",
+   "related": [
+    "random forest"
+   ],
+   "aliases": [
+    "importances"
+   ]
+  },
+  "cross-validation": {
+   "term": "cross-validation",
+   "chapter": 12,
+   "simple": "Split the data into k folds; train on k-1 and test on the last, k times; average the scores. Every row is tested once.",
+   "example": "cross_val_score(model, X, y, cv=KFold(5, shuffle=True, random_state=0))",
+   "related": [
+    "train/test split",
+    "hyperparameter"
+   ],
+   "aliases": [
+    "cv",
+    "kfold",
+    "k-fold",
+    "stratifiedkfold"
+   ]
+  },
+  "hyperparameter": {
+   "term": "hyperparameter tuning",
+   "chapter": 12,
+   "simple": "Settings you choose rather than the model learning them (max_depth, C, n_estimators), picked by cross-validated score.",
+   "example": "GridSearchCV(model, {\"max_depth\": [2, 4, 6]}, cv=cv).fit(X, y)",
+   "related": [
+    "cross-validation"
+   ],
+   "aliases": [
+    "gridsearchcv",
+    "grid search",
+    "tuning",
+    "hyperparameters"
+   ]
+  },
+  "data leakage": {
+   "term": "data leakage",
+   "chapter": 12,
+   "simple": "Information from the test data, or from the future, sneaking into training. Scores look too good to be true; the model fails in real use.",
+   "trap": "Anything that learns from data (scaling, imputing, feature selection, encoding) belongs INSIDE the pipeline.",
+   "related": [
+    "pipeline",
+    "cross-validation"
+   ],
+   "aliases": [
+    "leakage",
+    "leak",
+    "target leakage"
+   ]
+  },
+  "pipeline": {
+   "term": "Pipeline",
+   "chapter": 12,
+   "simple": "Preprocessing steps and a model chained into ONE object, so exactly the same steps run in training, CV and production.",
+   "example": "make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000))",
+   "related": [
+    "data leakage",
+    "one-hot encoding"
+   ],
+   "aliases": [
+    "pipelines",
+    "make_pipeline",
+    "sklearn pipeline"
+   ]
+  },
+  "scaling": {
+   "term": "feature scaling (StandardScaler)",
+   "chapter": 12,
+   "simple": "Putting features on comparable scales (mean 0, std 1) so none dominates just because of its units.",
+   "example": "StandardScaler().fit_transform(X)",
+   "trap": "Fit the scaler on TRAINING data only, which a pipeline does for you.",
+   "related": [
+    "pipeline",
+    "k-means"
+   ],
+   "aliases": [
+    "standardscaler",
+    "standardisation",
+    "normalisation",
+    "feature scaling"
+   ]
+  },
+  "one-hot encoding": {
+   "term": "one-hot encoding",
+   "chapter": 12,
+   "simple": "Turning a category into one 0/1 column per value, so the model sees no false order or size.",
+   "example": "OneHotEncoder(handle_unknown=\"ignore\")",
+   "trap": "Without handle_unknown=\"ignore\", a new category in production crashes the model.",
+   "related": [
+    "pipeline"
+   ],
+   "aliases": [
+    "onehotencoder",
+    "categorical features",
+    "dummies",
+    "unseen categories",
+    "columntransformer"
+   ]
+  },
+  "lag features": {
+   "term": "lag features",
+   "chapter": 12,
+   "simple": "Past values of the target used as inputs, like last week's demand. Build them per series (groupby, then shift).",
+   "example": "df.groupby(\"store\")[\"demand\"].shift(1)",
+   "trap": "A rolling average that includes the CURRENT value is a leak.",
+   "related": [
+    "shift",
+    "data leakage"
+   ],
+   "aliases": [
+    "lags"
+   ]
+  },
+  "forecasting": {
+   "term": "forecasting",
+   "chapter": 12,
+   "simple": "Predicting future values of a time series from its past.",
+   "trap": "Always beat 'same as last time' before claiming a forecast is good.",
+   "related": [
+    "time series",
+    "baseline"
+   ],
+   "aliases": [
+    "forecast"
+   ]
+  },
+  "unsupervised learning": {
+   "term": "unsupervised learning",
+   "chapter": 13,
+   "simple": "Finding structure in data with NO answer key: groups, directions, unusual points.",
+   "related": [
+    "clustering",
+    "pca"
+   ],
+   "aliases": [
+    "unsupervised"
+   ]
+  },
+  "k-means": {
+   "term": "k-means clustering",
+   "chapter": 13,
+   "simple": "Assign each point to its nearest centroid, move each centroid to the middle of its points, repeat until nothing changes.",
+   "picture": "Ice-cream vans on a beach: customers walk to the nearest van, the vans move to the middle of their crowds.",
+   "example": "KMeans(n_clusters=4, n_init=10, random_state=0).fit(X)",
+   "trap": "Scale the features first, and restart several times (n_init): one bad start can get stuck.",
+   "related": [
+    "centroid",
+    "inertia",
+    "silhouette score"
+   ],
+   "aliases": [
+    "kmeans",
+    "clustering",
+    "cluster",
+    "clusters"
+   ]
+  },
+  "centroid": {
+   "term": "centroid",
+   "chapter": 13,
+   "simple": "The centre of a cluster: the average position of its points.",
+   "related": [
+    "k-means"
+   ],
+   "aliases": [
+    "centroids"
+   ]
+  },
+  "inertia": {
+   "term": "inertia and the elbow",
+   "chapter": 13,
+   "simple": "Inertia: the total squared distance from points to their centroids. It always falls as k grows; look for the 'elbow' where it stops falling fast.",
+   "related": [
+    "k-means",
+    "silhouette score"
+   ],
+   "aliases": [
+    "elbow method",
+    "elbow"
+   ]
+  },
+  "silhouette score": {
+   "term": "silhouette score",
+   "chapter": 13,
+   "simple": "How much closer each point is to its own cluster than to the next nearest, averaged. Near 1 is clear clusters.",
+   "example": "silhouette_score(X, labels)",
+   "related": [
+    "k-means"
+   ],
+   "aliases": [
+    "silhouette",
+    "choosing k"
+   ]
+  },
+  "segmentation": {
+   "term": "segmentation",
+   "chapter": 13,
+   "simple": "Grouping customers (or stores, or products) into segments that behave alike, then describing each in plain words.",
+   "example": "df.assign(segment=labels).groupby(\"segment\").mean()",
+   "trap": "Describe behaviour, not size: scale-free features such as growth / own mean.",
+   "related": [
+    "k-means"
+   ],
+   "aliases": [
+    "segments",
+    "cluster profiles",
+    "behavioural features",
+    "scale-free features"
+   ]
+  },
+  "pca": {
+   "term": "PCA",
+   "chapter": 13,
+   "simple": "Principal component analysis: new axes ordered by how much of the data's variation they capture, so you can keep a few and drop the rest.",
+   "picture": "Height, arm span and leg length mostly say one thing: 'how big'.",
+   "example": "PCA(n_components=2).fit_transform(X)",
+   "related": [
+    "explained variance",
+    "svd"
+   ],
+   "aliases": [
+    "dimensionality reduction",
+    "principal component analysis",
+    "projection",
+    "reconstruction"
+   ]
+  },
+  "explained variance": {
+   "term": "explained variance ratio",
+   "chapter": 13,
+   "simple": "The share of the data's total variation each PCA component captures. Add them up to see how much k components keep.",
+   "example": "np.cumsum(PCA().fit(X).explained_variance_ratio_)",
+   "related": [
+    "pca"
+   ]
+  },
+  "svd": {
+   "term": "SVD",
+   "chapter": 13,
+   "simple": "Singular value decomposition: the linear-algebra engine underneath PCA.",
+   "example": "U, S, Vt = np.linalg.svd(X - X.mean(axis=0), full_matrices=False)",
+   "related": [
+    "pca"
+   ],
+   "aliases": [
+    "singular value decomposition"
+   ]
+  },
+  "time series": {
+   "term": "time series",
+   "chapter": 13,
+   "simple": "One measurement per period, in order. You may only forecast the future from the past.",
+   "trap": "Never shuffle a time series.",
+   "related": [
+    "forecasting",
+    "backtesting"
+   ],
+   "aliases": [
+    "timeseries"
+   ]
+  },
+  "naive forecast": {
+   "term": "naive and seasonal naive forecasts",
+   "chapter": 13,
+   "simple": "Naive: tomorrow equals today. Seasonal naive: next Saturday equals last Saturday. The baselines every forecast must beat.",
+   "related": [
+    "baseline",
+    "backtesting"
+   ],
+   "aliases": [
+    "naive",
+    "seasonal naive"
+   ]
+  },
+  "moving average": {
+   "term": "moving average",
+   "chapter": 13,
+   "simple": "The average of the last few values, used to smooth a series or as a simple forecast.",
+   "example": "np.mean(series[-7:])",
+   "related": [
+    "rolling window"
+   ]
+  },
+  "exponential smoothing": {
+   "term": "exponential smoothing",
+   "chapter": 13,
+   "simple": "A running level where newer values count more: level = alpha * x + (1 - alpha) * level.",
+   "trap": "High alpha reacts fast but is jumpy; low alpha is smooth but slow.",
+   "related": [
+    "moving average"
+   ],
+   "aliases": [
+    "ses"
+   ]
+  },
+  "backtesting": {
+   "term": "backtesting",
+   "chapter": 13,
+   "simple": "Pretend to stand at several past dates, forecast forward using only data before each, and average the errors.",
+   "related": [
+    "time series"
+   ],
+   "aliases": [
+    "backtest",
+    "model selection by backtest"
+   ]
+  },
+  "model persistence": {
+   "term": "saving a model (joblib)",
+   "chapter": 14,
+   "simple": "Saving a fitted model to a file so it can be loaded and used elsewhere, later.",
+   "example": "joblib.dump(model, \"churn-1.0.0.joblib\")\nmodel = joblib.load(\"churn-1.0.0.joblib\")",
+   "trap": "Loading a pickle/joblib file can run code. Only load files you trust.",
+   "related": [
+    "model card"
+   ],
+   "aliases": [
+    "joblib",
+    "pickle",
+    "save model"
+   ]
+  },
+  "model card": {
+   "term": "model card",
+   "chapter": 14,
+   "simple": "A small document saved with a model: name, version, training date, exact features, metrics and library versions.",
+   "related": [
+    "model persistence",
+    "versioning"
+   ],
+   "aliases": [
+    "model cards"
+   ]
+  },
+  "versioning": {
+   "term": "versioning",
+   "chapter": 14,
+   "simple": "Giving every saved model a version that always means the same thing. Retrain, then bump the version; never overwrite.",
+   "related": [
+    "model card"
+   ],
+   "aliases": [
+    "version",
+    "versions"
+   ]
+  },
+  "api": {
+   "term": "API",
+   "chapter": 14,
+   "simple": "A way for programs to talk to each other: send a request (often JSON), get a response.",
+   "example": "request:  {\"age\": 41, \"visits\": 3}\nresponse: {\"status\": 200, \"probability\": 0.73}",
+   "related": [
+    "status codes",
+    "input validation"
+   ],
+   "aliases": [
+    "apis",
+    "serving",
+    "service",
+    "endpoint",
+    "batch prediction"
+   ]
+  },
+  "status codes": {
+   "term": "HTTP status codes",
+   "chapter": 14,
+   "simple": "200 OK; 400 the request is malformed; 422 valid but the content is invalid; 500 the server failed.",
+   "related": [
+    "api"
+   ],
+   "aliases": [
+    "http status",
+    "status code"
+   ]
+  },
+  "input validation": {
+   "term": "input validation",
+   "chapter": 14,
+   "simple": "Checking every field of a request (present, right type, sensible range) and reporting ALL problems at once.",
+   "trap": "In Python, True is an int: reject booleans explicitly.",
+   "related": [
+    "api",
+    "validation"
+   ],
+   "aliases": [
+    "schema checks",
+    "schema"
+   ]
+  },
+  "logging": {
+   "term": "logging",
+   "chapter": 14,
+   "simple": "Writing a timestamped record of what a program did, so you can find out what happened later. print() cannot do that in production.",
+   "example": "log = logging.getLogger(\"service\")\nlog.info(\"200 ok\")",
+   "related": [
+    "api"
+   ],
+   "aliases": [
+    "logs",
+    "logger"
+   ]
+  },
+  "testing": {
+   "term": "unit tests",
+   "chapter": 14,
+   "simple": "Small functions that assert what your code must do, run automatically to catch breakage.",
+   "example": "def test_discount(p):\n    assert p.apply_discount(100, 10) == 90.0",
+   "trap": "A test that would pass on plausibly WRONG code proves nothing. Test boundaries and edges.",
+   "related": [
+    "mutation testing",
+    "edge case"
+   ],
+   "aliases": [
+    "unit tests",
+    "tests",
+    "test",
+    "assertions",
+    "assert",
+    "pytest"
+   ]
+  },
+  "mutation testing": {
+   "term": "mutation testing",
+   "chapter": 14,
+   "simple": "Planting small deliberate bugs (mutants) in the code to check that your tests catch each one.",
+   "related": [
+    "testing"
+   ],
+   "aliases": [
+    "mutants",
+    "mutant"
+   ]
+  },
+  "big-o": {
+   "term": "Big-O",
+   "chapter": 14,
+   "simple": "How the work grows as the input grows: O(1) constant, O(n) one pass, O(n log n) sorting, O(n squared) nested loops.",
+   "example": "\"x in a_list\"   # O(n)\n\"x in a_set\"    # O(1)",
+   "related": [
+    "sliding window"
+   ],
+   "aliases": [
+    "big o",
+    "complexity",
+    "time complexity"
+   ]
+  },
+  "sliding window": {
+   "term": "sliding window",
+   "chapter": 14,
+   "simple": "Keep a running total over a window: add what enters, subtract what leaves, instead of re-summing each time.",
+   "example": "window_sum += x\nwindow_sum -= nums[i - window]",
+   "related": [
+    "big-o",
+    "rolling window"
+   ]
+  },
+  "recursion": {
+   "term": "recursion",
+   "chapter": 14,
+   "simple": "A function that solves a problem by calling itself on a smaller piece. It needs a base case that stops it.",
+   "example": "def flatten(x):\n    out = []\n    for item in x:\n        out.extend(flatten(item) if isinstance(item, list) else [item])\n    return out",
+   "related": [
+    "function"
+   ],
+   "aliases": [
+    "recursive"
+   ]
+  },
+  "coding interview": {
+   "term": "coding interviews",
+   "chapter": 14,
+   "simple": "Clarify the question, try a small example, get it correct, then make it fast, then test the edge cases out loud.",
+   "related": [
+    "big-o"
+   ],
+   "aliases": [
+    "coding interviews",
+    "interview"
+   ]
+  },
+  "end-to-end project": {
+   "term": "end-to-end project",
+   "chapter": 14,
+   "simple": "Question to cleaning to pipeline to honest evaluation to saved model to serving to report: everything, reproducibly.",
+   "related": [
+    "reproducibility"
+   ],
+   "aliases": [
+    "capstone",
+    "portfolio"
+   ]
+  }
+ }
+}

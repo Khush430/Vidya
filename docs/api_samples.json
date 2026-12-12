@@ -1,0 +1,5402 @@
+{
+  "_about": "Real responses captured from the Vidya API on 2026-11-30 by tools/make_api_samples.py. Use them as mock data while building a frontend.",
+  "GET /api/state  (brand new player)": {
+    "rank": "Rookie",
+    "next_rank": "Cadet",
+    "xp": 0,
+    "xp_into_rank": 0,
+    "xp_for_next": 150,
+    "streak": 0,
+    "best_streak": 0,
+    "solved": 0,
+    "total": 69,
+    "current_id": "01_crime_scene",
+    "methods_mastered": 0,
+    "badges": 0,
+    "reviews_due": 0,
+    "cases": [
+      {
+        "id": "01_crime_scene",
+        "n": 1,
+        "title": "The Crime Scene Notes",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "variables",
+          "types",
+          "str",
+          "int",
+          "float",
+          "bool"
+        ],
+        "xp_earned": 0,
+        "methods_total": 0,
+        "methods_mastered": 0,
+        "status": "current"
+      },
+      {
+        "id": "02_the_report",
+        "n": 2,
+        "title": "The Loss Report",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "arithmetic",
+          "f-strings",
+          "string formatting"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "03_alibi",
+        "n": 3,
+        "title": "The Alibi Check",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "if",
+          "elif",
+          "else",
+          "comparison",
+          "functions",
+          "return"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "04_receipts",
+        "n": 4,
+        "title": "The Receipt Pile",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "for loops",
+          "accumulator",
+          "counting",
+          "lists"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "05_bug_hunt",
+        "n": 5,
+        "title": "Bug Hunt: The Sloppy Intern",
+        "chapter": 1,
+        "kind": "bughunt",
+        "concepts": [
+          "debugging",
+          "off-by-one",
+          "indexing",
+          "tracing"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "06_evidence_bags",
+        "n": 6,
+        "title": "The Evidence Bags",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "lists",
+          "indexing",
+          "slicing",
+          "sorting",
+          "mutation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "07_suspect_files",
+        "n": 7,
+        "title": "The Suspect Files",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "dictionaries",
+          "key lookup",
+          "counting",
+          "grouping"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "08_fingerprints",
+        "n": 8,
+        "title": "The Fingerprint Match",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "sets",
+          "uniqueness",
+          "intersection",
+          "difference"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "09_witness_pairs",
+        "n": 9,
+        "title": "The Witness Timeline",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "tuples",
+          "unpacking",
+          "zip",
+          "enumerate"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "10_the_shortlist",
+        "n": 10,
+        "title": "The Shortlist",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "list comprehensions",
+          "dict comprehensions",
+          "filtering",
+          "transforming"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "11_interview_room",
+        "n": 11,
+        "title": "The Interview Room",
+        "chapter": 3,
+        "kind": "case",
+        "concepts": [
+          "functions",
+          "default arguments",
+          "keyword arguments",
+          "returning tuples",
+          "mutable defaults"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "12_ranking_suspects",
+        "n": 12,
+        "title": "Ranking the Suspects",
+        "chapter": 3,
+        "kind": "case",
+        "concepts": [
+          "sorted",
+          "key functions",
+          "lambda",
+          "multi-key sort",
+          "max with key"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "13_the_verdict",
+        "n": 13,
+        "title": "The Verdict",
+        "chapter": 3,
+        "kind": "case",
+        "concepts": [
+          "boolean logic",
+          "and/or/not",
+          "any",
+          "all",
+          "truthiness",
+          "None"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "14_boss_case_file",
+        "n": 14,
+        "title": "BOSS CASE: The Case File Analyser",
+        "chapter": 3,
+        "kind": "boss",
+        "concepts": [
+          "data pipeline",
+          "parsing",
+          "type conversion",
+          "group by",
+          "aggregation",
+          "edge cases",
+          "function composition"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "15_the_ledger",
+        "n": 15,
+        "title": "The Ledger",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "files",
+          "open",
+          "with",
+          "read",
+          "write",
+          "append",
+          "file modes"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "16_csv_evidence",
+        "n": 16,
+        "title": "The CSV Evidence",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "csv",
+          "DictReader",
+          "csv.writer",
+          "quoted fields",
+          "columns",
+          "first real dataset"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "17_json_dossier",
+        "n": 17,
+        "title": "The JSON Dossier",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "json",
+          "nested data",
+          "serialisation",
+          "safe navigation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "18_when_things_break",
+        "n": 18,
+        "title": "When Things Break",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "exceptions",
+          "try/except",
+          "raise",
+          "validation",
+          "quarantine pattern"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "19_the_department",
+        "n": 19,
+        "title": "The Department (How Files Connect)",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "modules",
+          "import",
+          "from ... import",
+          "__name__",
+          "__main__",
+          "multi-file projects"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "20_the_case_class",
+        "n": 20,
+        "title": "The Case Class",
+        "chapter": 5,
+        "kind": "case",
+        "concepts": [
+          "classes",
+          "__init__",
+          "self",
+          "attributes",
+          "methods",
+          "instance state"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "21_family_of_cases",
+        "n": 21,
+        "title": "A Family of Cases",
+        "chapter": 5,
+        "kind": "case",
+        "concepts": [
+          "inheritance",
+          "super()",
+          "overriding",
+          "polymorphism",
+          "__repr__",
+          "__eq__",
+          "__hash__",
+          "__lt__"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "22_boss_case_board",
+        "n": 22,
+        "title": "BOSS CASE: The Case Board",
+        "chapter": 5,
+        "kind": "boss",
+        "concepts": [
+          "composition",
+          "objects holding objects",
+          "validation",
+          "invariants",
+          "greedy algorithm",
+          "system design"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "23_the_average_lie",
+        "n": 23,
+        "title": "The Average Lie",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "mean",
+          "median",
+          "mode",
+          "trimmed mean",
+          "skew",
+          "outliers"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "24_spread_of_crime",
+        "n": 24,
+        "title": "The Spread of Crime",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "variance",
+          "standard deviation",
+          "sample vs population",
+          "quartiles",
+          "IQR",
+          "outliers",
+          "z-scores"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "25_correlation_clues",
+        "n": 25,
+        "title": "Correlation Clues",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "covariance",
+          "Pearson correlation",
+          "Spearman correlation",
+          "ranks",
+          "correlation vs causation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "26_the_dice_den",
+        "n": 26,
+        "title": "The Dice Den",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "probability",
+          "simulation",
+          "random seeds",
+          "reproducibility",
+          "law of large numbers",
+          "chi-square"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "27_the_trend_line",
+        "n": 27,
+        "title": "The Trend Line",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "linear regression",
+          "least squares",
+          "residuals",
+          "R squared",
+          "RMSE",
+          "prediction",
+          "gradient descent"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "28_boss_analysts_report",
+        "n": 28,
+        "title": "BOSS CASE: The Analyst's Report",
+        "chapter": 6,
+        "kind": "boss",
+        "concepts": [
+          "group by",
+          "summary statistics",
+          "outlier detection",
+          "correlation",
+          "Simpson's paradox",
+          "analysis pipeline"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "29_the_vault_opens",
+        "n": 29,
+        "title": "The Vault Opens",
+        "chapter": 7,
+        "kind": "case",
+        "concepts": [
+          "sqlite3",
+          "CREATE TABLE",
+          "INSERT",
+          "SELECT",
+          "parameters",
+          "SQL injection",
+          "commit",
+          "constraints"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "30_narrowing_suspects",
+        "n": 30,
+        "title": "Narrowing the Suspects",
+        "chapter": 7,
+        "kind": "case",
+        "concepts": [
+          "WHERE",
+          "ORDER BY",
+          "LIMIT",
+          "COUNT",
+          "SUM",
+          "AVG",
+          "GROUP BY",
+          "HAVING",
+          "conditional aggregation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "31_connecting_records",
+        "n": 31,
+        "title": "Connecting the Records",
+        "chapter": 7,
+        "kind": "case",
+        "concepts": [
+          "JOIN",
+          "INNER JOIN",
+          "LEFT JOIN",
+          "NULL",
+          "anti-join",
+          "COUNT(*) vs COUNT(col)",
+          "COALESCE",
+          "orphaned records"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "32_boss_business_questions",
+        "n": 32,
+        "title": "BOSS CASE: The Business Questions",
+        "chapter": 7,
+        "kind": "boss",
+        "concepts": [
+          "CTEs (WITH)",
+          "window functions",
+          "running totals",
+          "LAG",
+          "ROW_NUMBER",
+          "RANK",
+          "PARTITION BY",
+          "COUNT(DISTINCT)",
+          "share of total"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "33_first_arrays",
+        "n": 33,
+        "title": "The Sensor Log",
+        "chapter": 8,
+        "kind": "case",
+        "concepts": [
+          "numpy",
+          "array",
+          "vectorisation",
+          "dtype",
+          "boolean mask"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "34_shapes_and_axes",
+        "n": 34,
+        "title": "Rows, Columns and Axes",
+        "chapter": 8,
+        "kind": "case",
+        "concepts": [
+          "2D array",
+          "shape",
+          "axis",
+          "broadcasting",
+          "reshape",
+          "argmax"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "35_masks_and_missing",
+        "n": 35,
+        "title": "The Broken Sensors",
+        "chapter": 8,
+        "kind": "case",
+        "concepts": [
+          "NaN",
+          "missing data",
+          "sentinel values",
+          "np.where",
+          "np.clip",
+          "argsort"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "36_boss_speed_rebuild",
+        "n": 36,
+        "title": "BOSS CASE: The Speed Rebuild",
+        "chapter": 8,
+        "kind": "boss",
+        "concepts": [
+          "vectorisation",
+          "percentile",
+          "corrcoef",
+          "polyfit",
+          "random generator",
+          "bincount",
+          "ddof"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "37_first_dataframe",
+        "n": 37,
+        "title": "The Spreadsheet Killer",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "pandas",
+          "DataFrame",
+          "Series",
+          "columns",
+          "shape",
+          "assign"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "38_selecting_rows",
+        "n": 38,
+        "title": "Narrowing the Rows",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "boolean filtering",
+          "loc",
+          "iloc",
+          "index",
+          "sort_values",
+          "nlargest",
+          "isin"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "39_messy_spreadsheet",
+        "n": 39,
+        "title": "The Messy Spreadsheet",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "data cleaning",
+          "missing data",
+          "str accessor",
+          "to_numeric",
+          "drop_duplicates",
+          "fillna",
+          "Copy-on-Write"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "40_group_detectives",
+        "n": 40,
+        "title": "The Group Detectives",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "groupby",
+          "split-apply-combine",
+          "agg",
+          "named aggregation",
+          "transform",
+          "share of total"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "41_joining_tables",
+        "n": 41,
+        "title": "Joining the Tables",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "merge",
+          "left join",
+          "anti-join",
+          "validate",
+          "pivot_table",
+          "melt",
+          "wide vs long"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "42_time_detectives",
+        "n": 42,
+        "title": "The Time Detectives",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "datetime",
+          "to_datetime",
+          "dt accessor",
+          "resample",
+          "rolling window",
+          "shift",
+          "seasonality"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "43_boss_grocery_cleanup",
+        "n": 43,
+        "title": "BOSS CASE: The Grocery Clean-up",
+        "chapter": 9,
+        "kind": "boss",
+        "concepts": [
+          "read_csv",
+          "data cleaning",
+          "data quality report",
+          "merge",
+          "groupby",
+          "datetime",
+          "analysis pipeline"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "44_first_chart",
+        "n": 44,
+        "title": "The First Chart",
+        "chapter": 10,
+        "kind": "case",
+        "concepts": [
+          "matplotlib",
+          "figure",
+          "axes",
+          "line chart",
+          "labels",
+          "legend",
+          "savefig"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "45_right_chart",
+        "n": 45,
+        "title": "The Right Chart for the Question",
+        "chapter": 10,
+        "kind": "case",
+        "concepts": [
+          "chart choice",
+          "bar chart",
+          "histogram",
+          "scatter plot",
+          "distribution",
+          "relationship"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "46_honest_charts",
+        "n": 46,
+        "title": "Honest Charts",
+        "chapter": 10,
+        "kind": "case",
+        "concepts": [
+          "misleading charts",
+          "truncated axis",
+          "data labels",
+          "highlighting",
+          "annotation",
+          "units"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "47_boss_visual_report",
+        "n": 47,
+        "title": "BOSS CASE: Why Did Sales Drop?",
+        "chapter": 10,
+        "kind": "boss",
+        "concepts": [
+          "subplots",
+          "dashboard",
+          "storytelling",
+          "findings",
+          "decomposing a change",
+          "communication"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "48_sampling_machine",
+        "n": 48,
+        "title": "The Sampling Machine",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "population",
+          "sample",
+          "sampling distribution",
+          "standard error",
+          "central limit theorem"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "49_how_sure",
+        "n": 49,
+        "title": "How Sure Are We?",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "confidence interval",
+          "t distribution",
+          "margin of error",
+          "bootstrap",
+          "sample size"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "50_is_it_real",
+        "n": 50,
+        "title": "Is It Real, or Just Luck?",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "hypothesis test",
+          "null hypothesis",
+          "p-value",
+          "t-test",
+          "permutation test",
+          "effect size",
+          "significance"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "51_ab_test",
+        "n": 51,
+        "title": "The A/B Test",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "A/B testing",
+          "conversion rate",
+          "lift",
+          "two-proportion z-test",
+          "statistical power",
+          "sample size"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "52_boss_experiment_memo",
+        "n": 52,
+        "title": "BOSS CASE: The Experiment Memo",
+        "chapter": 11,
+        "kind": "boss",
+        "concepts": [
+          "experiment analysis",
+          "sample ratio mismatch",
+          "guardrail metric",
+          "multiple comparisons",
+          "Bonferroni",
+          "peeking",
+          "decision memo"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "53_first_model",
+        "n": 53,
+        "title": "The First Model",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "machine learning",
+          "features",
+          "target",
+          "train/test split",
+          "baseline",
+          "LinearRegression",
+          "MAE",
+          "RMSE",
+          "R squared"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "54_yes_or_no",
+        "n": 54,
+        "title": "Yes or No: Classification",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "classification",
+          "LogisticRegression",
+          "Pipeline",
+          "StandardScaler",
+          "confusion matrix",
+          "precision",
+          "recall",
+          "F1",
+          "threshold"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "55_trees_and_forests",
+        "n": 55,
+        "title": "Trees, Forests and Overfitting",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "decision tree",
+          "overfitting",
+          "underfitting",
+          "max_depth",
+          "random forest",
+          "ensemble",
+          "feature importance"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "56_the_leak",
+        "n": 56,
+        "title": "Cross-Validation and the Leak",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "cross-validation",
+          "KFold",
+          "GridSearchCV",
+          "hyperparameter tuning",
+          "data leakage",
+          "pipelines"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "57_features_pipelines",
+        "n": 57,
+        "title": "Features and Pipelines",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "feature engineering",
+          "categorical features",
+          "one-hot encoding",
+          "ColumnTransformer",
+          "Pipeline",
+          "unseen categories"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "58_accuracy_lies",
+        "n": 58,
+        "title": "When Accuracy Lies",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "imbalanced data",
+          "class_weight",
+          "recall",
+          "ROC AUC",
+          "decision threshold",
+          "cost-sensitive decisions"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "59_boss_demand_forecast",
+        "n": 59,
+        "title": "BOSS CASE: The Demand Forecast",
+        "chapter": 12,
+        "kind": "boss",
+        "concepts": [
+          "forecasting",
+          "lag features",
+          "time-based split",
+          "naive baseline",
+          "random forest",
+          "target leakage",
+          "error analysis"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "60_kmeans_by_hand",
+        "n": 60,
+        "title": "K-Means, By Hand",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "unsupervised learning",
+          "clustering",
+          "k-means",
+          "centroid",
+          "inertia",
+          "elbow method"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "61_customer_segments",
+        "n": 61,
+        "title": "The Customer Segments",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "segmentation",
+          "feature scaling",
+          "silhouette score",
+          "choosing k",
+          "cluster profiles"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "62_squeezing_dimensions",
+        "n": 62,
+        "title": "Squeezing the Dimensions (PCA)",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "PCA",
+          "dimensionality reduction",
+          "explained variance",
+          "projection",
+          "reconstruction",
+          "SVD"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "63_forecasting_basics",
+        "n": 63,
+        "title": "Forecasting Without Fooling Yourself",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "time series",
+          "naive forecast",
+          "seasonal naive",
+          "moving average",
+          "exponential smoothing",
+          "backtesting"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "64_boss_segment_forecast",
+        "n": 64,
+        "title": "BOSS CASE: Segment, Then Forecast",
+        "chapter": 13,
+        "kind": "boss",
+        "concepts": [
+          "behavioural features",
+          "segmentation",
+          "scale-free features",
+          "per-segment forecasting",
+          "model selection by backtest"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "65_save_and_ship",
+        "n": 65,
+        "title": "Save It, Version It, Ship It",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "model persistence",
+          "joblib",
+          "model card",
+          "versioning",
+          "reproducibility",
+          "schema checks"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "66_prediction_service",
+        "n": 66,
+        "title": "The Prediction Service",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "APIs",
+          "JSON",
+          "input validation",
+          "status codes",
+          "batch prediction",
+          "error handling",
+          "logging"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "67_test_your_code",
+        "n": 67,
+        "title": "Test Your Code (Mutation Testing)",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "testing",
+          "unit tests",
+          "assertions",
+          "edge cases",
+          "mutation testing",
+          "regression"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "68_interview_drills",
+        "n": 68,
+        "title": "The Interview Drills",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "coding interviews",
+          "Big-O",
+          "hash maps",
+          "sliding window",
+          "sorting",
+          "recursion",
+          "edge cases"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "69_boss_capstone",
+        "n": 69,
+        "title": "THE FINAL CASE: The Capstone",
+        "chapter": 14,
+        "kind": "boss",
+        "concepts": [
+          "end-to-end project",
+          "data cleaning",
+          "pipelines",
+          "cross-validation",
+          "baselines",
+          "model card",
+          "serving",
+          "reproducibility"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      }
+    ]
+  },
+  "GET /api/case/current  (case 1, before the predict round)": {
+    "id": "01_crime_scene",
+    "n": 1,
+    "title": "The Crime Scene Notes",
+    "chapter": 1,
+    "kind": "case",
+    "concepts": [
+      "variables",
+      "types",
+      "str",
+      "int",
+      "float",
+      "bool"
+    ],
+    "story": "Rao's corner shop was robbed last night. You arrive with a notebook. Before you can solve anything you have to write the facts down neatly, and in Python, facts live in variables.",
+    "lesson": "LESSON 1 - Variables are labelled boxes\n=======================================\n\nReal life: a kitchen has jars labelled \"sugar\", \"salt\", \"rice\". You do not\ncarry rice around in your hands. You reach for the jar with that label.\n\nA variable is a labelled jar holding a value:\n\n    shop_name = \"Rao Mart\"      # text            -> str\n    items     = 3               # whole number    -> int\n    price     = 2.5             # decimal number  -> float\n    is_open   = False           # yes or no       -> bool\n\nThe = sign does NOT mean \"equals\" the way it does in maths.\nIt means: put the thing on the right INTO the box on the left.\n\nThe four types you must know\n----------------------------\n    str     \"hello\"       always in quotes\n    int     42            no quotes, no dot\n    float   3.14          has a dot\n    bool    True / False  capital letter, no quotes\n\nAsk Python what something is:\n\n    print(type(price))      ->   <class 'float'>\n\nWhy the type matters\n--------------------\n    3 + 4        -> 7        (numbers add)\n    \"3\" + \"4\"    -> \"34\"     (text joins)\n    \"3\" + 4      -> ERROR    (Python refuses to guess)\n\nMost beginner bugs are really type bugs. Get into the habit of asking\n\"what type is this?\" before you ask anything else.\n\nYOUR CASE\n---------\nThe witness statement reads:\n\n    \"Mr. Rao says THREE items were taken, each worth 2.50.\n     The shop door WAS locked when he left.\"\n\nOpen mission.py and replace each None with the right value and the right type.",
+    "code": "# CASE 1: The Crime Scene Notes\n# Replace every None with the correct value. Read lesson: python3 play.py learn\n\nsuspect_name = None      # the shop owner's surname as TEXT: \"Rao\"\nitems_missing = None     # how many items were taken (whole number)\nprice_each = None        # price of one item (decimal number)\nshop_was_locked = None   # was the door locked? True or False\n",
+    "starter_file": "missions/01_crime_scene/mission.py",
+    "files": {
+      "mission.py": "# CASE 1: The Crime Scene Notes\n# Replace every None with the correct value. Read lesson: python3 play.py learn\n\nsuspect_name = None      # the shop owner's surname as TEXT: \"Rao\"\nitems_missing = None     # how many items were taken (whole number)\nprice_each = None        # price of one item (decimal number)\nshop_was_locked = None   # was the door locked? True or False\n"
+    },
+    "readonly_files": {},
+    "hints_used": 0,
+    "hints_total": 3,
+    "attempts": 0,
+    "status": "current",
+    "variants": [],
+    "note": "",
+    "needs": [],
+    "needs_missing": [],
+    "last_fail": null,
+    "chapter_briefing_needed": true,
+    "glossary": [
+      {
+        "term": "variable",
+        "simple": "A name that holds a value so you can use it later."
+      },
+      {
+        "term": "type",
+        "simple": "What KIND of value something is: text, a whole number, a decimal or True/False. The type decides what operations mean."
+      },
+      {
+        "term": "str (string)",
+        "simple": "Text. Always written inside quotes."
+      },
+      {
+        "term": "int (integer)",
+        "simple": "A whole number with no decimal point: 3, -12, 0."
+      },
+      {
+        "term": "float",
+        "simple": "A number with a decimal point: 2.5, 0.1, -3.0."
+      },
+      {
+        "term": "bool (boolean)",
+        "simple": "True or False. Comparisons produce them; if-statements use them."
+      }
+    ],
+    "predict": {
+      "code": "a = 7\nb = \"7\"\nprint(b + \"1\")",
+      "settled": false,
+      "correct": false,
+      "tries": 0,
+      "tries_left": 3
+    }
+  },
+  "POST /api/predict  wrong answer": {
+    "correct": false,
+    "xp_gained": 0,
+    "settled": false,
+    "tries": 1,
+    "tries_left": 2,
+    "xp": 0,
+    "rank": "Rookie",
+    "achievements": []
+  },
+  "POST /api/predict  right answer (now settled: answer + explain included)": {
+    "correct": true,
+    "xp_gained": 4,
+    "settled": true,
+    "tries": 2,
+    "tries_left": 1,
+    "xp": 4,
+    "rank": "Rookie",
+    "achievements": [],
+    "answer": "71",
+    "explain": "b is the TEXT \"7\", not the number 7. Adding text to text glues it together, so \"7\" + \"1\" becomes \"71\". If it had been a + 1 you would get 8. The type decides what + means."
+  },
+  "POST /api/check  failing code": {
+    "id": "01_crime_scene",
+    "title": "The Crime Scene Notes",
+    "xp": 4,
+    "rank": "Rookie",
+    "achievements": [],
+    "rank_up": null,
+    "passed": false,
+    "message": "suspect_name should be text containing Rao. Put the name in quotes, like \"Rao\".",
+    "xp_gained": 0,
+    "xp_solve": 0,
+    "xp_methods": 0,
+    "xp_badges": 0,
+    "first_solve": false,
+    "variants_earned": [],
+    "variants_remaining": [],
+    "next_case_id": null,
+    "attempts": 1
+  },
+  "POST /api/hint  level 1": {
+    "level": 1,
+    "total": 3,
+    "text": "Text goes in quotes: suspect_name = \"Rao\". Whole numbers have no quotes and no dot: 3. Decimals have a dot: 2.5.",
+    "is_solution": false,
+    "xp_cost": 5,
+    "already_solved": false
+  },
+  "POST /api/check  first solve (earns a badge)": {
+    "id": "01_crime_scene",
+    "title": "The Crime Scene Notes",
+    "xp": 39,
+    "rank": "Rookie",
+    "achievements": [
+      {
+        "id": "first_case",
+        "title": "First Case Closed",
+        "icon": "badge",
+        "xp": 10,
+        "desc": "Solve your first case."
+      },
+      {
+        "id": "night_owl",
+        "title": "Night Owl",
+        "icon": "moon",
+        "xp": 10,
+        "desc": "Close a case after 11pm."
+      }
+    ],
+    "rank_up": null,
+    "passed": true,
+    "message": "All checks passed.",
+    "xp_gained": 35,
+    "xp_solve": 15,
+    "xp_methods": 0,
+    "xp_badges": 20,
+    "first_solve": true,
+    "variants_earned": [],
+    "variants_remaining": [],
+    "next_case_id": "02_the_report",
+    "attempts": 2
+  },
+  "POST /api/check  solve, with alternative methods still to try": {
+    "id": "02_the_report",
+    "title": "The Loss Report",
+    "xp": 69,
+    "rank": "Rookie",
+    "achievements": [
+      {
+        "id": "clean_hands",
+        "title": "Clean Hands",
+        "icon": "glove",
+        "xp": 10,
+        "desc": "Solve a case without using a single hint."
+      }
+    ],
+    "rank_up": null,
+    "passed": true,
+    "message": "All checks passed.",
+    "xp_gained": 30,
+    "xp_solve": 20,
+    "xp_methods": 0,
+    "xp_badges": 10,
+    "first_solve": true,
+    "variants_earned": [],
+    "variants_remaining": [
+      {
+        "id": "format",
+        "label": "Build the sentence with .format() instead of an f-string",
+        "bonus": 10,
+        "hint": "Older style: \"Suspect {}: {} items...\".format(suspect, items, total)",
+        "mastered": false
+      },
+      {
+        "id": "concat",
+        "label": "Build it by joining pieces with + and str()",
+        "bonus": 15,
+        "hint": "Numbers must become text first: \"Suspect \" + suspect + \": \" + str(items) + ...",
+        "mastered": false
+      }
+    ],
+    "next_case_id": "03_alibi",
+    "attempts": 1
+  },
+  "POST /api/check  REMIX of a solved case (method mastered)": {
+    "id": "02_the_report",
+    "title": "The Loss Report",
+    "xp": 79,
+    "rank": "Rookie",
+    "achievements": [],
+    "rank_up": null,
+    "passed": true,
+    "message": "All checks passed.",
+    "xp_gained": 10,
+    "xp_solve": 0,
+    "xp_methods": 10,
+    "xp_badges": 0,
+    "first_solve": false,
+    "variants_earned": [
+      {
+        "id": "format",
+        "label": "Build the sentence with .format() instead of an f-string",
+        "bonus": 10,
+        "hint": "Older style: \"Suspect {}: {} items...\".format(suspect, items, total)",
+        "mastered": true
+      }
+    ],
+    "variants_remaining": [
+      {
+        "id": "concat",
+        "label": "Build it by joining pieces with + and str()",
+        "bonus": 15,
+        "hint": "Numbers must become text first: \"Suspect \" + suspect + \": \" + str(items) + ...",
+        "mastered": false
+      }
+    ],
+    "next_case_id": "03_alibi",
+    "attempts": 2
+  },
+  "POST /api/hint  final level (the full solution)": {
+    "level": 3,
+    "total": 3,
+    "text": "def alibi_check(hour):\n    if 22 <= hour <= 23:\n        return \"suspect\"\n    else:\n        return \"innocent\"",
+    "is_solution": true,
+    "xp_cost": 5,
+    "already_solved": false
+  },
+  "GET /api/case/19_the_department  (multi-file case)": {
+    "id": "19_the_department",
+    "n": 19,
+    "title": "The Department (How Files Connect)",
+    "chapter": 4,
+    "kind": "case",
+    "concepts": [
+      "modules",
+      "import",
+      "from ... import",
+      "__name__",
+      "__main__",
+      "multi-file projects"
+    ],
+    "story": "The agency has grown. One giant file is chaos: three detectives editing the same 2,000 lines. So the department splits the work. Cleaning lives in its own file, statistics in another, and one main file wires them together. Your job is to build the cleaning unit and connect the whole department.",
+    "lesson": "LESSON 19 - How Python files connect\n====================================\n\nSo far every case was one file. Real projects are many files that use each\nother. This is the skill that lets you read ANY codebase, including pandas\nitself.\n\nA module is just a .py file\n---------------------------\nAny file is a module. If cleaning.py sits in the same folder as mission.py,\nthen mission.py can use what cleaning.py defines:\n\n    folder/\n        mission.py        <- the main program\n        cleaning.py       <- defines clean()\n        stats_tools.py    <- defines mean() and spread()\n\nThree ways to import\n--------------------\n    import cleaning\n    cleaning.clean(raw)                  # the prefix says where it came from\n\n    from cleaning import clean\n    clean(raw)                           # pulled in directly, no prefix\n\n    import stats_tools as st\n    st.mean(values)                      # a short nickname\n\nThat last one is why every data scientist on earth types:\n\n    import pandas as pd\n    import numpy as np\n\nTracing a call across files (do this in your head)\n--------------------------------------------------\nWhen mission.py runs  summarise(raw):\n\n    mission.py      summarise(raw)\n                      calls clean(raw)  ----->   cleaning.py    clean() runs,\n                                                                returns floats\n                      calls mean(values) ---->   stats_tools.py mean() runs,\n                                                                returns a number\n                    builds the dict and returns it\n\nPython jumps into the other file, runs the function there, and comes back with\nthe answer. When you read unfamiliar code and see a name you do not recognise,\nlook at the imports at the top: they tell you which file to open next.\n\nWhat actually happens on import\n-------------------------------\nPython RUNS the imported file once, top to bottom, which creates its functions.\nThat means any loose print() in it runs too. Which is why you need...\n\n    if __name__ == \"__main__\":\n        print(\"demo\")\n\nEvery file has a hidden variable called __name__:\n\n    the file you RUN directly        __name__ == \"__main__\"\n    a file that gets IMPORTED        __name__ == its own module name\n\nSo that if-block means: \"only do this when I am the program being run, not\nwhen I am being used as a toolbox by someone else.\" Open stats_tools.py and\nlook at the bottom. You will see exactly that.\n\nRules of a healthy multi-file project\n-------------------------------------\n  * Each file has ONE job. cleaning cleans. stats_tools computes.\n  * Never copy a function into another file. Import it. One function, one home.\n  * Do not give your file the same name as a library. A file called random.py\n    or csv.py will shadow the real one and break your imports in confusing ways.\n\nYOUR CASE\n---------\nThis case uses THREE files in its folder.\n\n  STEP 1  cleaning.py     write clean(values): turn messy raw values into\n                          floats, skipping None, blanks and junk like \"n/a\"\n  STEP 2  mission.py      import clean from cleaning, and mean and spread\n                          from stats_tools (READ that file first: it is given)\n  STEP 3  mission.py      write summarise(raw) using ONLY the imported functions,\n                          and fill in IMPORTED_NAME and RUN_NAME\n\nThe tests check that you imported the functions rather than copying them.",
+    "code": "# CASE 19: The Department  (this case uses THREE files in this folder)\n#\n#   mission.py      <- THIS file: the main program that wires everything together\n#   cleaning.py     <- STEP 1: write clean() in there\n#   stats_tools.py  <- GIVEN to you. Open it and read it. Do not change it.\n#\n# STEP 2: import what you need at the top of this file.\n# STEP 3: write summarise() using ONLY imported functions. Do not copy\n#         clean(), mean() or spread() into this file.\n\n# your imports go here\n\n\ndef summarise(raw):\n    # Clean the raw values, then return:\n    #   {\"count\": how many clean values,\n    #    \"mean\": their mean rounded to 2 dp,\n    #    \"spread\": their spread}\n    # If nothing survives cleaning: {\"count\": 0, \"mean\": None, \"spread\": None}\n    pass   # YOUR CODE HERE\n\n\n# What is the value of __name__ INSIDE stats_tools.py ...\nIMPORTED_NAME = None   # ...when another file IMPORTS it?\nRUN_NAME = None        # ...when you RUN it directly:  python3 stats_tools.py\n",
+    "starter_file": "missions/19_the_department/mission.py",
+    "files": {
+      "mission.py": "# CASE 19: The Department  (this case uses THREE files in this folder)\n#\n#   mission.py      <- THIS file: the main program that wires everything together\n#   cleaning.py     <- STEP 1: write clean() in there\n#   stats_tools.py  <- GIVEN to you. Open it and read it. Do not change it.\n#\n# STEP 2: import what you need at the top of this file.\n# STEP 3: write summarise() using ONLY imported functions. Do not copy\n#         clean(), mean() or spread() into this file.\n\n# your imports go here\n\n\ndef summarise(raw):\n    # Clean the raw values, then return:\n    #   {\"count\": how many clean values,\n    #    \"mean\": their mean rounded to 2 dp,\n    #    \"spread\": their spread}\n    # If nothing survives cleaning: {\"count\": 0, \"mean\": None, \"spread\": None}\n    pass   # YOUR CODE HERE\n\n\n# What is the value of __name__ INSIDE stats_tools.py ...\nIMPORTED_NAME = None   # ...when another file IMPORTS it?\nRUN_NAME = None        # ...when you RUN it directly:  python3 stats_tools.py\n",
+      "cleaning.py": "\"\"\"Cleaning helpers for the department.\n\nOther files use this with:   from cleaning import clean\n\"\"\"\n\n\ndef clean(values):\n    # Turn messy raw values into a list of floats:\n    #   - skip None\n    #   - text: strip the spaces; skip it if it is then blank\n    #   - convert to float; skip anything that will not convert (\"n/a\", \"?\")\n    #   - keep 0: it is a real value, not missing\n    #\n    #   [\" 4 \", \"\", \"5.5\", None, \"n/a\", 3]  ->  [4.0, 5.5, 3.0]\n    pass   # YOUR CODE HERE\n"
+    },
+    "readonly_files": {
+      "stats_tools.py": "\"\"\"Statistics helpers used across the department.\n\nThis file is GIVEN to you. Read it. You do not need to change it.\nOther files use it with:   from stats_tools import mean, spread\n\"\"\"\n\n\ndef mean(values):\n    \"\"\"The average of a non-empty list of numbers.\"\"\"\n    return sum(values) / len(values)\n\n\ndef spread(values):\n    \"\"\"The largest value minus the smallest value.\"\"\"\n    return max(values) - min(values)\n\n\n# Everything above this line runs when another file imports stats_tools:\n# it simply creates the two functions.\n#\n# The block below is different. It runs ONLY when you run this file directly:\n#     python3 stats_tools.py\n# When mission.py imports this file, __name__ is \"stats_tools\", not \"__main__\",\n# so this demo is skipped. Try running this file yourself and see.\nif __name__ == \"__main__\":\n    sample = [4.0, 5.5, 3.0]\n    print(\"stats_tools demo\")\n    print(\"  values:\", sample)\n    print(\"  mean:  \", round(mean(sample), 2))\n    print(\"  spread:\", spread(sample))\n    print(\"  __name__ is:\", __name__)\n"
+    },
+    "hints_used": 0,
+    "hints_total": 3,
+    "attempts": 0,
+    "status": "locked",
+    "variants": [
+      {
+        "id": "module_style",
+        "label": "Import the module itself and call cleaning.clean(...)",
+        "bonus": 10,
+        "hint": "import cleaning, then cleaning.clean(raw). The prefix tells every reader exactly which file the function lives in.",
+        "mastered": false
+      },
+      {
+        "id": "alias",
+        "label": "Import stats_tools under a short alias with `as`",
+        "bonus": 10,
+        "hint": "import stats_tools as st, then st.mean(...). This is exactly why everyone writes import pandas as pd and import numpy as np.",
+        "mastered": false
+      }
+    ],
+    "note": "",
+    "needs": [],
+    "needs_missing": [],
+    "last_fail": null,
+    "chapter_briefing_needed": true,
+    "glossary": [
+      {
+        "term": "module / import",
+        "simple": "Any .py file is a module. import lets one file use the functions defined in another."
+      },
+      {
+        "term": "__name__ and __main__",
+        "simple": "A hidden variable in every file: '__main__' in the file you RUN, the module's own name in a file that is IMPORTED."
+      }
+    ],
+    "predict": {
+      "code": "# stats_tools.py contains:  print(__name__)\n# main.py contains:         import stats_tools\n#\n# You run:  python3 main.py\n# What does stats_tools.py print?",
+      "settled": false,
+      "correct": false,
+      "tries": 0,
+      "tries_left": 3
+    }
+  },
+  "POST /api/note": {
+    "ok": true,
+    "path": "/private/var/folders/8n/5cyh32j57j37qlq_y83xfn7h0000gp/T/vidya_samples_47fo9ab1/repo/notes/01_crime_scene.md",
+    "achievements": []
+  },
+  "GET /api/reviews  (questions due)": {
+    "due": [
+      {
+        "key": "01_crime_scene:0",
+        "question": "What are the four basic Python types, and an example of each?",
+        "mission_id": "01_crime_scene",
+        "mission_title": "The Crime Scene Notes",
+        "chapter": 1,
+        "concepts": [
+          "variables",
+          "types",
+          "str",
+          "int",
+          "float",
+          "bool"
+        ],
+        "step": 0,
+        "due": "2026-11-30"
+      },
+      {
+        "key": "01_crime_scene:1",
+        "question": "What does the = sign actually do in Python?",
+        "mission_id": "01_crime_scene",
+        "mission_title": "The Crime Scene Notes",
+        "chapter": 1,
+        "concepts": [
+          "variables",
+          "types",
+          "str",
+          "int",
+          "float",
+          "bool"
+        ],
+        "step": 0,
+        "due": "2026-11-30"
+      },
+      {
+        "key": "01_crime_scene:2",
+        "question": "Why is \"7\" + \"1\" equal to \"71\" and not 8?",
+        "mission_id": "01_crime_scene",
+        "mission_title": "The Crime Scene Notes",
+        "chapter": 1,
+        "concepts": [
+          "variables",
+          "types",
+          "str",
+          "int",
+          "float",
+          "bool"
+        ],
+        "step": 0,
+        "due": "2026-11-30"
+      },
+      {
+        "key": "02_the_report:0",
+        "question": "What does the f do in f\"Total: {x}\"?",
+        "mission_id": "02_the_report",
+        "mission_title": "The Loss Report",
+        "chapter": 1,
+        "concepts": [
+          "arithmetic",
+          "f-strings",
+          "string formatting"
+        ],
+        "step": 0,
+        "due": "2026-11-30"
+      },
+      {
+        "key": "02_the_report:1",
+        "question": "Why build a sentence from variables instead of typing it out?",
+        "mission_id": "02_the_report",
+        "mission_title": "The Loss Report",
+        "chapter": 1,
+        "concepts": [
+          "arithmetic",
+          "f-strings",
+          "string formatting"
+        ],
+        "step": 0,
+        "due": "2026-11-30"
+      },
+      {
+        "key": "02_the_report:2",
+        "question": "Name three ways to put a variable inside a string in Python.",
+        "mission_id": "02_the_report",
+        "mission_title": "The Loss Report",
+        "chapter": 1,
+        "concepts": [
+          "arithmetic",
+          "f-strings",
+          "string formatting"
+        ],
+        "step": 0,
+        "due": "2026-11-30"
+      }
+    ]
+  },
+  "POST /api/review/reveal": {
+    "key": "01_crime_scene:0",
+    "answer": "str (text, in quotes), int (whole number), float (decimal), bool (True/False)."
+  },
+  "POST /api/review/answer": {
+    "key": "01_crime_scene:0",
+    "correct": true,
+    "next_due": "2026-12-03",
+    "step": 1,
+    "gap_days": 3,
+    "xp_gained": 3,
+    "xp": 82,
+    "achievements": []
+  },
+  "GET /api/glossary  (first 5 of 223 terms shown)": {
+    "terms": [
+      {
+        "key": "__init__",
+        "term": "__init__",
+        "chapter": 5,
+        "simple": "The method that runs automatically when an object is created. It sets up the starting data.",
+        "example": "def __init__(self, name):\n    self.name = name\n    self.cases = []",
+        "related": [
+          "class"
+        ],
+        "aliases": [
+          "init",
+          "constructor"
+        ]
+      },
+      {
+        "key": "__name__",
+        "term": "__name__ and __main__",
+        "chapter": 4,
+        "simple": "A hidden variable in every file: '__main__' in the file you RUN, the module's own name in a file that is IMPORTED.",
+        "example": "if __name__ == \"__main__\":\n    print(\"only when run directly\")",
+        "related": [
+          "module"
+        ],
+        "aliases": [
+          "__main__",
+          "name main"
+        ]
+      },
+      {
+        "key": "a/b test",
+        "term": "A/B test",
+        "chapter": 11,
+        "simple": "A randomised experiment: users are split at random between version A and version B, and the outcomes compared.",
+        "trap": "Decide the sample size BEFORE starting, and do not stop the moment it looks good.",
+        "related": [
+          "conversion rate",
+          "statistical power",
+          "peeking"
+        ],
+        "aliases": [
+          "a/b testing",
+          "ab test",
+          "experiment",
+          "experiment analysis"
+        ]
+      },
+      {
+        "key": "accumulator",
+        "term": "accumulator pattern",
+        "chapter": 1,
+        "simple": "Start with an empty total BEFORE a loop, add to it inside, use it after.",
+        "picture": "An empty jar you drop each coin into, then count at the end.",
+        "example": "total = 0\nfor p in prices:\n    total = total + p",
+        "trap": "Putting the return INSIDE the loop quits after the first item.",
+        "related": [
+          "loop"
+        ],
+        "aliases": [
+          "running total"
+        ]
+      },
+      {
+        "key": "aggregate",
+        "term": "aggregate functions",
+        "chapter": 7,
+        "simple": "Functions that turn many rows into one answer: COUNT, SUM, AVG, MIN, MAX.",
+        "example": "SELECT COUNT(*), AVG(value) FROM incidents",
+        "trap": "COUNT(*) counts rows; COUNT(col) skips NULLs; COUNT(DISTINCT col) counts different values.",
+        "related": [
+          "group by sql"
+        ],
+        "aliases": [
+          "count",
+          "sum",
+          "avg",
+          "min",
+          "max",
+          "count(*) vs count(col)",
+          "count(distinct)"
+        ]
+      }
+    ]
+  },
+  "POST /api/explain  found": {
+    "found": true,
+    "entry": {
+      "key": "p-value",
+      "term": "p-value",
+      "chapter": 11,
+      "simple": "The probability of a result at least this extreme IF there were really no effect. Small means surprising under 'no effect'.",
+      "trap": "It is NOT the probability the hypothesis is true. And 'significant' does not mean big: report the effect size too.",
+      "related": [
+        "hypothesis test",
+        "effect size"
+      ],
+      "aliases": [
+        "p value",
+        "significance",
+        "statistically significant",
+        "alpha"
+      ]
+    },
+    "suggestions": []
+  },
+  "POST /api/explain  not found (suggestions)": {
+    "found": false,
+    "entry": null,
+    "suggestions": [
+      "classification vs regression",
+      "linear regression",
+      "recursion",
+      "versioning"
+    ]
+  },
+  "POST /api/briefed": {
+    "ok": true,
+    "briefed": [
+      1
+    ]
+  },
+  "GET /api/state  (after a few cases)": {
+    "rank": "Rookie",
+    "next_rank": "Cadet",
+    "xp": 82,
+    "xp_into_rank": 82,
+    "xp_for_next": 150,
+    "streak": 1,
+    "best_streak": 1,
+    "solved": 2,
+    "total": 69,
+    "current_id": "03_alibi",
+    "methods_mastered": 1,
+    "badges": 3,
+    "reviews_due": 5,
+    "cases": [
+      {
+        "id": "01_crime_scene",
+        "n": 1,
+        "title": "The Crime Scene Notes",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "variables",
+          "types",
+          "str",
+          "int",
+          "float",
+          "bool"
+        ],
+        "xp_earned": 15,
+        "methods_total": 0,
+        "methods_mastered": 0,
+        "status": "done"
+      },
+      {
+        "id": "02_the_report",
+        "n": 2,
+        "title": "The Loss Report",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "arithmetic",
+          "f-strings",
+          "string formatting"
+        ],
+        "xp_earned": 20,
+        "methods_total": 2,
+        "methods_mastered": 1,
+        "status": "done"
+      },
+      {
+        "id": "03_alibi",
+        "n": 3,
+        "title": "The Alibi Check",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "if",
+          "elif",
+          "else",
+          "comparison",
+          "functions",
+          "return"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "current"
+      },
+      {
+        "id": "04_receipts",
+        "n": 4,
+        "title": "The Receipt Pile",
+        "chapter": 1,
+        "kind": "case",
+        "concepts": [
+          "for loops",
+          "accumulator",
+          "counting",
+          "lists"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "05_bug_hunt",
+        "n": 5,
+        "title": "Bug Hunt: The Sloppy Intern",
+        "chapter": 1,
+        "kind": "bughunt",
+        "concepts": [
+          "debugging",
+          "off-by-one",
+          "indexing",
+          "tracing"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "06_evidence_bags",
+        "n": 6,
+        "title": "The Evidence Bags",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "lists",
+          "indexing",
+          "slicing",
+          "sorting",
+          "mutation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "07_suspect_files",
+        "n": 7,
+        "title": "The Suspect Files",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "dictionaries",
+          "key lookup",
+          "counting",
+          "grouping"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "08_fingerprints",
+        "n": 8,
+        "title": "The Fingerprint Match",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "sets",
+          "uniqueness",
+          "intersection",
+          "difference"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "09_witness_pairs",
+        "n": 9,
+        "title": "The Witness Timeline",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "tuples",
+          "unpacking",
+          "zip",
+          "enumerate"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "10_the_shortlist",
+        "n": 10,
+        "title": "The Shortlist",
+        "chapter": 2,
+        "kind": "case",
+        "concepts": [
+          "list comprehensions",
+          "dict comprehensions",
+          "filtering",
+          "transforming"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "11_interview_room",
+        "n": 11,
+        "title": "The Interview Room",
+        "chapter": 3,
+        "kind": "case",
+        "concepts": [
+          "functions",
+          "default arguments",
+          "keyword arguments",
+          "returning tuples",
+          "mutable defaults"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "12_ranking_suspects",
+        "n": 12,
+        "title": "Ranking the Suspects",
+        "chapter": 3,
+        "kind": "case",
+        "concepts": [
+          "sorted",
+          "key functions",
+          "lambda",
+          "multi-key sort",
+          "max with key"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "13_the_verdict",
+        "n": 13,
+        "title": "The Verdict",
+        "chapter": 3,
+        "kind": "case",
+        "concepts": [
+          "boolean logic",
+          "and/or/not",
+          "any",
+          "all",
+          "truthiness",
+          "None"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "14_boss_case_file",
+        "n": 14,
+        "title": "BOSS CASE: The Case File Analyser",
+        "chapter": 3,
+        "kind": "boss",
+        "concepts": [
+          "data pipeline",
+          "parsing",
+          "type conversion",
+          "group by",
+          "aggregation",
+          "edge cases",
+          "function composition"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "15_the_ledger",
+        "n": 15,
+        "title": "The Ledger",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "files",
+          "open",
+          "with",
+          "read",
+          "write",
+          "append",
+          "file modes"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "16_csv_evidence",
+        "n": 16,
+        "title": "The CSV Evidence",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "csv",
+          "DictReader",
+          "csv.writer",
+          "quoted fields",
+          "columns",
+          "first real dataset"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "17_json_dossier",
+        "n": 17,
+        "title": "The JSON Dossier",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "json",
+          "nested data",
+          "serialisation",
+          "safe navigation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "18_when_things_break",
+        "n": 18,
+        "title": "When Things Break",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "exceptions",
+          "try/except",
+          "raise",
+          "validation",
+          "quarantine pattern"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "19_the_department",
+        "n": 19,
+        "title": "The Department (How Files Connect)",
+        "chapter": 4,
+        "kind": "case",
+        "concepts": [
+          "modules",
+          "import",
+          "from ... import",
+          "__name__",
+          "__main__",
+          "multi-file projects"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "20_the_case_class",
+        "n": 20,
+        "title": "The Case Class",
+        "chapter": 5,
+        "kind": "case",
+        "concepts": [
+          "classes",
+          "__init__",
+          "self",
+          "attributes",
+          "methods",
+          "instance state"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "21_family_of_cases",
+        "n": 21,
+        "title": "A Family of Cases",
+        "chapter": 5,
+        "kind": "case",
+        "concepts": [
+          "inheritance",
+          "super()",
+          "overriding",
+          "polymorphism",
+          "__repr__",
+          "__eq__",
+          "__hash__",
+          "__lt__"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "22_boss_case_board",
+        "n": 22,
+        "title": "BOSS CASE: The Case Board",
+        "chapter": 5,
+        "kind": "boss",
+        "concepts": [
+          "composition",
+          "objects holding objects",
+          "validation",
+          "invariants",
+          "greedy algorithm",
+          "system design"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "23_the_average_lie",
+        "n": 23,
+        "title": "The Average Lie",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "mean",
+          "median",
+          "mode",
+          "trimmed mean",
+          "skew",
+          "outliers"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "24_spread_of_crime",
+        "n": 24,
+        "title": "The Spread of Crime",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "variance",
+          "standard deviation",
+          "sample vs population",
+          "quartiles",
+          "IQR",
+          "outliers",
+          "z-scores"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "25_correlation_clues",
+        "n": 25,
+        "title": "Correlation Clues",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "covariance",
+          "Pearson correlation",
+          "Spearman correlation",
+          "ranks",
+          "correlation vs causation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "26_the_dice_den",
+        "n": 26,
+        "title": "The Dice Den",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "probability",
+          "simulation",
+          "random seeds",
+          "reproducibility",
+          "law of large numbers",
+          "chi-square"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "27_the_trend_line",
+        "n": 27,
+        "title": "The Trend Line",
+        "chapter": 6,
+        "kind": "case",
+        "concepts": [
+          "linear regression",
+          "least squares",
+          "residuals",
+          "R squared",
+          "RMSE",
+          "prediction",
+          "gradient descent"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "28_boss_analysts_report",
+        "n": 28,
+        "title": "BOSS CASE: The Analyst's Report",
+        "chapter": 6,
+        "kind": "boss",
+        "concepts": [
+          "group by",
+          "summary statistics",
+          "outlier detection",
+          "correlation",
+          "Simpson's paradox",
+          "analysis pipeline"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "29_the_vault_opens",
+        "n": 29,
+        "title": "The Vault Opens",
+        "chapter": 7,
+        "kind": "case",
+        "concepts": [
+          "sqlite3",
+          "CREATE TABLE",
+          "INSERT",
+          "SELECT",
+          "parameters",
+          "SQL injection",
+          "commit",
+          "constraints"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "30_narrowing_suspects",
+        "n": 30,
+        "title": "Narrowing the Suspects",
+        "chapter": 7,
+        "kind": "case",
+        "concepts": [
+          "WHERE",
+          "ORDER BY",
+          "LIMIT",
+          "COUNT",
+          "SUM",
+          "AVG",
+          "GROUP BY",
+          "HAVING",
+          "conditional aggregation"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "31_connecting_records",
+        "n": 31,
+        "title": "Connecting the Records",
+        "chapter": 7,
+        "kind": "case",
+        "concepts": [
+          "JOIN",
+          "INNER JOIN",
+          "LEFT JOIN",
+          "NULL",
+          "anti-join",
+          "COUNT(*) vs COUNT(col)",
+          "COALESCE",
+          "orphaned records"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "32_boss_business_questions",
+        "n": 32,
+        "title": "BOSS CASE: The Business Questions",
+        "chapter": 7,
+        "kind": "boss",
+        "concepts": [
+          "CTEs (WITH)",
+          "window functions",
+          "running totals",
+          "LAG",
+          "ROW_NUMBER",
+          "RANK",
+          "PARTITION BY",
+          "COUNT(DISTINCT)",
+          "share of total"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "33_first_arrays",
+        "n": 33,
+        "title": "The Sensor Log",
+        "chapter": 8,
+        "kind": "case",
+        "concepts": [
+          "numpy",
+          "array",
+          "vectorisation",
+          "dtype",
+          "boolean mask"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "34_shapes_and_axes",
+        "n": 34,
+        "title": "Rows, Columns and Axes",
+        "chapter": 8,
+        "kind": "case",
+        "concepts": [
+          "2D array",
+          "shape",
+          "axis",
+          "broadcasting",
+          "reshape",
+          "argmax"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "35_masks_and_missing",
+        "n": 35,
+        "title": "The Broken Sensors",
+        "chapter": 8,
+        "kind": "case",
+        "concepts": [
+          "NaN",
+          "missing data",
+          "sentinel values",
+          "np.where",
+          "np.clip",
+          "argsort"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "36_boss_speed_rebuild",
+        "n": 36,
+        "title": "BOSS CASE: The Speed Rebuild",
+        "chapter": 8,
+        "kind": "boss",
+        "concepts": [
+          "vectorisation",
+          "percentile",
+          "corrcoef",
+          "polyfit",
+          "random generator",
+          "bincount",
+          "ddof"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "37_first_dataframe",
+        "n": 37,
+        "title": "The Spreadsheet Killer",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "pandas",
+          "DataFrame",
+          "Series",
+          "columns",
+          "shape",
+          "assign"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "38_selecting_rows",
+        "n": 38,
+        "title": "Narrowing the Rows",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "boolean filtering",
+          "loc",
+          "iloc",
+          "index",
+          "sort_values",
+          "nlargest",
+          "isin"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "39_messy_spreadsheet",
+        "n": 39,
+        "title": "The Messy Spreadsheet",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "data cleaning",
+          "missing data",
+          "str accessor",
+          "to_numeric",
+          "drop_duplicates",
+          "fillna",
+          "Copy-on-Write"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "40_group_detectives",
+        "n": 40,
+        "title": "The Group Detectives",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "groupby",
+          "split-apply-combine",
+          "agg",
+          "named aggregation",
+          "transform",
+          "share of total"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "41_joining_tables",
+        "n": 41,
+        "title": "Joining the Tables",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "merge",
+          "left join",
+          "anti-join",
+          "validate",
+          "pivot_table",
+          "melt",
+          "wide vs long"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "42_time_detectives",
+        "n": 42,
+        "title": "The Time Detectives",
+        "chapter": 9,
+        "kind": "case",
+        "concepts": [
+          "datetime",
+          "to_datetime",
+          "dt accessor",
+          "resample",
+          "rolling window",
+          "shift",
+          "seasonality"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "43_boss_grocery_cleanup",
+        "n": 43,
+        "title": "BOSS CASE: The Grocery Clean-up",
+        "chapter": 9,
+        "kind": "boss",
+        "concepts": [
+          "read_csv",
+          "data cleaning",
+          "data quality report",
+          "merge",
+          "groupby",
+          "datetime",
+          "analysis pipeline"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "44_first_chart",
+        "n": 44,
+        "title": "The First Chart",
+        "chapter": 10,
+        "kind": "case",
+        "concepts": [
+          "matplotlib",
+          "figure",
+          "axes",
+          "line chart",
+          "labels",
+          "legend",
+          "savefig"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "45_right_chart",
+        "n": 45,
+        "title": "The Right Chart for the Question",
+        "chapter": 10,
+        "kind": "case",
+        "concepts": [
+          "chart choice",
+          "bar chart",
+          "histogram",
+          "scatter plot",
+          "distribution",
+          "relationship"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "46_honest_charts",
+        "n": 46,
+        "title": "Honest Charts",
+        "chapter": 10,
+        "kind": "case",
+        "concepts": [
+          "misleading charts",
+          "truncated axis",
+          "data labels",
+          "highlighting",
+          "annotation",
+          "units"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "47_boss_visual_report",
+        "n": 47,
+        "title": "BOSS CASE: Why Did Sales Drop?",
+        "chapter": 10,
+        "kind": "boss",
+        "concepts": [
+          "subplots",
+          "dashboard",
+          "storytelling",
+          "findings",
+          "decomposing a change",
+          "communication"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "48_sampling_machine",
+        "n": 48,
+        "title": "The Sampling Machine",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "population",
+          "sample",
+          "sampling distribution",
+          "standard error",
+          "central limit theorem"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "49_how_sure",
+        "n": 49,
+        "title": "How Sure Are We?",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "confidence interval",
+          "t distribution",
+          "margin of error",
+          "bootstrap",
+          "sample size"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "50_is_it_real",
+        "n": 50,
+        "title": "Is It Real, or Just Luck?",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "hypothesis test",
+          "null hypothesis",
+          "p-value",
+          "t-test",
+          "permutation test",
+          "effect size",
+          "significance"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "51_ab_test",
+        "n": 51,
+        "title": "The A/B Test",
+        "chapter": 11,
+        "kind": "case",
+        "concepts": [
+          "A/B testing",
+          "conversion rate",
+          "lift",
+          "two-proportion z-test",
+          "statistical power",
+          "sample size"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "52_boss_experiment_memo",
+        "n": 52,
+        "title": "BOSS CASE: The Experiment Memo",
+        "chapter": 11,
+        "kind": "boss",
+        "concepts": [
+          "experiment analysis",
+          "sample ratio mismatch",
+          "guardrail metric",
+          "multiple comparisons",
+          "Bonferroni",
+          "peeking",
+          "decision memo"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "53_first_model",
+        "n": 53,
+        "title": "The First Model",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "machine learning",
+          "features",
+          "target",
+          "train/test split",
+          "baseline",
+          "LinearRegression",
+          "MAE",
+          "RMSE",
+          "R squared"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "54_yes_or_no",
+        "n": 54,
+        "title": "Yes or No: Classification",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "classification",
+          "LogisticRegression",
+          "Pipeline",
+          "StandardScaler",
+          "confusion matrix",
+          "precision",
+          "recall",
+          "F1",
+          "threshold"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "55_trees_and_forests",
+        "n": 55,
+        "title": "Trees, Forests and Overfitting",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "decision tree",
+          "overfitting",
+          "underfitting",
+          "max_depth",
+          "random forest",
+          "ensemble",
+          "feature importance"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "56_the_leak",
+        "n": 56,
+        "title": "Cross-Validation and the Leak",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "cross-validation",
+          "KFold",
+          "GridSearchCV",
+          "hyperparameter tuning",
+          "data leakage",
+          "pipelines"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "57_features_pipelines",
+        "n": 57,
+        "title": "Features and Pipelines",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "feature engineering",
+          "categorical features",
+          "one-hot encoding",
+          "ColumnTransformer",
+          "Pipeline",
+          "unseen categories"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "58_accuracy_lies",
+        "n": 58,
+        "title": "When Accuracy Lies",
+        "chapter": 12,
+        "kind": "case",
+        "concepts": [
+          "imbalanced data",
+          "class_weight",
+          "recall",
+          "ROC AUC",
+          "decision threshold",
+          "cost-sensitive decisions"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "59_boss_demand_forecast",
+        "n": 59,
+        "title": "BOSS CASE: The Demand Forecast",
+        "chapter": 12,
+        "kind": "boss",
+        "concepts": [
+          "forecasting",
+          "lag features",
+          "time-based split",
+          "naive baseline",
+          "random forest",
+          "target leakage",
+          "error analysis"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "60_kmeans_by_hand",
+        "n": 60,
+        "title": "K-Means, By Hand",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "unsupervised learning",
+          "clustering",
+          "k-means",
+          "centroid",
+          "inertia",
+          "elbow method"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "61_customer_segments",
+        "n": 61,
+        "title": "The Customer Segments",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "segmentation",
+          "feature scaling",
+          "silhouette score",
+          "choosing k",
+          "cluster profiles"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "62_squeezing_dimensions",
+        "n": 62,
+        "title": "Squeezing the Dimensions (PCA)",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "PCA",
+          "dimensionality reduction",
+          "explained variance",
+          "projection",
+          "reconstruction",
+          "SVD"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "63_forecasting_basics",
+        "n": 63,
+        "title": "Forecasting Without Fooling Yourself",
+        "chapter": 13,
+        "kind": "case",
+        "concepts": [
+          "time series",
+          "naive forecast",
+          "seasonal naive",
+          "moving average",
+          "exponential smoothing",
+          "backtesting"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "64_boss_segment_forecast",
+        "n": 64,
+        "title": "BOSS CASE: Segment, Then Forecast",
+        "chapter": 13,
+        "kind": "boss",
+        "concepts": [
+          "behavioural features",
+          "segmentation",
+          "scale-free features",
+          "per-segment forecasting",
+          "model selection by backtest"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "65_save_and_ship",
+        "n": 65,
+        "title": "Save It, Version It, Ship It",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "model persistence",
+          "joblib",
+          "model card",
+          "versioning",
+          "reproducibility",
+          "schema checks"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "66_prediction_service",
+        "n": 66,
+        "title": "The Prediction Service",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "APIs",
+          "JSON",
+          "input validation",
+          "status codes",
+          "batch prediction",
+          "error handling",
+          "logging"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "67_test_your_code",
+        "n": 67,
+        "title": "Test Your Code (Mutation Testing)",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "testing",
+          "unit tests",
+          "assertions",
+          "edge cases",
+          "mutation testing",
+          "regression"
+        ],
+        "xp_earned": 0,
+        "methods_total": 2,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "68_interview_drills",
+        "n": 68,
+        "title": "The Interview Drills",
+        "chapter": 14,
+        "kind": "case",
+        "concepts": [
+          "coding interviews",
+          "Big-O",
+          "hash maps",
+          "sliding window",
+          "sorting",
+          "recursion",
+          "edge cases"
+        ],
+        "xp_earned": 0,
+        "methods_total": 3,
+        "methods_mastered": 0,
+        "status": "locked"
+      },
+      {
+        "id": "69_boss_capstone",
+        "n": 69,
+        "title": "THE FINAL CASE: The Capstone",
+        "chapter": 14,
+        "kind": "boss",
+        "concepts": [
+          "end-to-end project",
+          "data cleaning",
+          "pipelines",
+          "cross-validation",
+          "baselines",
+          "model card",
+          "serving",
+          "reproducibility"
+        ],
+        "xp_earned": 0,
+        "methods_total": 1,
+        "methods_mastered": 0,
+        "status": "locked"
+      }
+    ]
+  },
+  "GET /api/stats": {
+    "xp": 82,
+    "rank": "Rookie",
+    "solved": 2,
+    "built": 69,
+    "streak": 1,
+    "best_streak": 1,
+    "days_active": 1,
+    "avg_hints_per_case": 0.5,
+    "avg_attempts_per_case": 1.5,
+    "solved_without_hints": 1,
+    "predict_rounds": 1,
+    "predict_first_try": 0,
+    "predict_accuracy": 0,
+    "methods_mastered": 1,
+    "methods_available": 128,
+    "badges_earned": 3,
+    "badges_total": 20,
+    "notes_written": 1,
+    "reviews_due": 5,
+    "concepts_learned": [
+      "arithmetic",
+      "bool",
+      "f-strings",
+      "float",
+      "int",
+      "str",
+      "string formatting",
+      "types",
+      "variables"
+    ]
+  },
+  "GET /api/badges": {
+    "badges": [
+      {
+        "id": "first_case",
+        "title": "First Case Closed",
+        "icon": "badge",
+        "xp": 10,
+        "desc": "Solve your first case.",
+        "earned": true,
+        "earned_at": "2026-11-30T23:09:10"
+      },
+      {
+        "id": "clean_hands",
+        "title": "Clean Hands",
+        "icon": "glove",
+        "xp": 10,
+        "desc": "Solve a case without using a single hint.",
+        "earned": true,
+        "earned_at": "2026-11-30T23:09:10"
+      },
+      {
+        "id": "sharp_eye",
+        "title": "Sharp Eye",
+        "icon": "eye",
+        "xp": 25,
+        "desc": "Solve 5 cases with no hints at all.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "oracle",
+        "title": "The Oracle",
+        "icon": "crystal",
+        "xp": 25,
+        "desc": "Get 10 Predict rounds right on the first try.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "method_actor",
+        "title": "Method Actor",
+        "icon": "masks",
+        "xp": 15,
+        "desc": "Solve one case two different ways.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "polymath",
+        "title": "Polymath",
+        "icon": "owl",
+        "xp": 30,
+        "desc": "Master every alternative method on a single case.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "many_minds",
+        "title": "Many Minds",
+        "icon": "brain",
+        "xp": 40,
+        "desc": "Master 10 alternative methods across the game.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "bug_hunter",
+        "title": "Bug Hunter",
+        "icon": "bug",
+        "xp": 30,
+        "desc": "Solve every debugging case in the game.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "boss_slayer",
+        "title": "Boss Slayer",
+        "icon": "crown",
+        "xp": 40,
+        "desc": "Beat your first Boss Case.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "chapter_clear",
+        "title": "Chapter Closed",
+        "icon": "book",
+        "xp": 35,
+        "desc": "Finish every case in a chapter.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "streak_3",
+        "title": "On the Case",
+        "icon": "flame",
+        "xp": 15,
+        "desc": "Three days in a row.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "streak_7",
+        "title": "Relentless",
+        "icon": "flame",
+        "xp": 30,
+        "desc": "Seven days in a row.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "streak_30",
+        "title": "Obsessed",
+        "icon": "flame",
+        "xp": 100,
+        "desc": "Thirty days in a row. This is where it becomes real.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "scholar",
+        "title": "Scholar",
+        "icon": "pen",
+        "xp": 25,
+        "desc": "Write your own notes for 10 cases.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "night_owl",
+        "title": "Night Owl",
+        "icon": "moon",
+        "xp": 10,
+        "desc": "Close a case after 11pm.",
+        "earned": true,
+        "earned_at": "2026-11-30T23:09:10"
+      },
+      {
+        "id": "early_bird",
+        "title": "Early Bird",
+        "icon": "sun",
+        "xp": 10,
+        "desc": "Close a case before 7am.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "persistent",
+        "title": "Persistence",
+        "icon": "anvil",
+        "xp": 15,
+        "desc": "Solve a case that took you 5 or more attempts.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "century",
+        "title": "Century",
+        "icon": "coin",
+        "xp": 0,
+        "desc": "Earn 100 XP.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "half_way",
+        "title": "Halfway There",
+        "icon": "flag",
+        "xp": 50,
+        "desc": "Solve half of every case built so far.",
+        "earned": false,
+        "earned_at": null
+      },
+      {
+        "id": "all_built",
+        "title": "Agency Legend",
+        "icon": "star",
+        "xp": 150,
+        "desc": "Solve every case currently in the game.",
+        "earned": false,
+        "earned_at": null
+      }
+    ]
+  },
+  "GET /api/syllabus": {
+    "phases": [
+      {
+        "id": "foundations",
+        "n": 1,
+        "title": "Phase 1 - Pure Python Foundations",
+        "blurb": "Plain Python with ZERO installs. You build every idea by hand first, so you understand it before a library hides it from you.",
+        "chapters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "id": "stack",
+        "n": 2,
+        "title": "Phase 2 - The Professional Stack",
+        "blurb": "The libraries real data scientists use every day: NumPy, pandas and matplotlib. One-time install, then offline for good.",
+        "chapters": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "id": "science",
+        "n": 3,
+        "title": "Phase 3 - Science and Machine Learning",
+        "blurb": "Deciding whether differences are real, and teaching machines to predict, honestly.",
+        "chapters": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "id": "career",
+        "n": 4,
+        "title": "Phase 4 - The Final Case",
+        "blurb": "Ship it, test it, serve it, and prove you can do the job.",
+        "chapters": [
+          14
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "n": 1,
+        "id": "ch01_first_clues",
+        "title": "First Clues",
+        "codename": "The Rao Mart Robbery",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "The absolute basics: how a computer stores a fact, makes a decision, repeats work, and how you find a bug.",
+        "topics": [
+          "Variables and the four core types",
+          "Arithmetic, and how operators depend on type",
+          "f-strings",
+          "if / elif / else and comparisons",
+          "for loops and the accumulator pattern",
+          "Your first functions and return",
+          "Debugging by tracing"
+        ],
+        "skills": [
+          "Reading code and predicting what it does",
+          "Finding a bug without panicking"
+        ],
+        "project": "Solve the Rao Mart robbery using code only.",
+        "briefing": {
+          "plain": "Programming is giving a very literal assistant exact instructions. This chapter covers the five things every program is made of: remembering facts (variables), knowing what kind of fact each one is (types), doing sums, making decisions (if) and repeating work (loops).",
+          "picture": "A recipe is a program. The ingredients are variables, 'if the sauce is too thick, add water' is a decision, and 'stir for each of 5 minutes' is a loop.",
+          "why": "Every line of data science, from a one-line pandas filter to a neural network, is built from exactly these pieces. People who are shaky here stay shaky everywhere.",
+          "after": "Read short programs and predict what they print, write small functions, and find a bug by tracing values instead of guessing.",
+          "words": [
+            "variable",
+            "type",
+            "f-string",
+            "if statement",
+            "loop",
+            "accumulator",
+            "function",
+            "return",
+            "debugging"
+          ]
+        },
+        "built_missions": 5,
+        "solved_missions": 2,
+        "percent": 40,
+        "missions": [
+          {
+            "id": "01_crime_scene",
+            "n": 1,
+            "title": "The Crime Scene Notes",
+            "chapter": 1,
+            "kind": "case",
+            "concepts": [
+              "variables",
+              "types",
+              "str",
+              "int",
+              "float",
+              "bool"
+            ],
+            "xp_earned": 15,
+            "methods_total": 0,
+            "methods_mastered": 0
+          },
+          {
+            "id": "02_the_report",
+            "n": 2,
+            "title": "The Loss Report",
+            "chapter": 1,
+            "kind": "case",
+            "concepts": [
+              "arithmetic",
+              "f-strings",
+              "string formatting"
+            ],
+            "xp_earned": 20,
+            "methods_total": 2,
+            "methods_mastered": 1
+          },
+          {
+            "id": "03_alibi",
+            "n": 3,
+            "title": "The Alibi Check",
+            "chapter": 1,
+            "kind": "case",
+            "concepts": [
+              "if",
+              "elif",
+              "else",
+              "comparison",
+              "functions",
+              "return"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "04_receipts",
+            "n": 4,
+            "title": "The Receipt Pile",
+            "chapter": 1,
+            "kind": "case",
+            "concepts": [
+              "for loops",
+              "accumulator",
+              "counting",
+              "lists"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "05_bug_hunt",
+            "n": 5,
+            "title": "Bug Hunt: The Sloppy Intern",
+            "chapter": 1,
+            "kind": "bughunt",
+            "concepts": [
+              "debugging",
+              "off-by-one",
+              "indexing",
+              "tracing"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "id": "ch02_evidence_locker",
+        "title": "The Evidence Locker",
+        "codename": "Sorting the Evidence",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "How to hold many facts at once. These four containers do most of the day-to-day work in data.",
+        "topics": [
+          "Lists: index, slice, append, sort",
+          "Dictionaries: lookup, .get, counting",
+          "Sets: uniqueness, & and -",
+          "Tuples, unpacking, zip, enumerate",
+          "List and dict comprehensions"
+        ],
+        "skills": [
+          "Choosing the right container",
+          "Counting and grouping by hand"
+        ],
+        "project": "An evidence index that answers questions instantly.",
+        "briefing": {
+          "plain": "One fact goes in a variable. Many facts need a container. There are four, and each answers a different kind of question: lists (what is in position 3?), dictionaries (what is filed under 'Rao'?), sets (is this one of them?) and tuples (a sealed record).",
+          "picture": "A shelf of numbered bags (list), a filing cabinet with named folders (dictionary), a guest list at a door (set), a sealed, stamped evidence label (tuple).",
+          "why": "Counting things with a dictionary is the same idea as SQL's GROUP BY and pandas' groupby. Comprehensions are the filter-and-transform moves you will make on every dataset.",
+          "after": "Pick the right container for a job, count anything, and write a filtering, transforming comprehension in one line.",
+          "words": [
+            "list",
+            "slicing",
+            "dictionary",
+            "counting",
+            "set",
+            "tuple",
+            "zip",
+            "comprehension",
+            "mutation"
+          ]
+        },
+        "built_missions": 5,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "06_evidence_bags",
+            "n": 6,
+            "title": "The Evidence Bags",
+            "chapter": 2,
+            "kind": "case",
+            "concepts": [
+              "lists",
+              "indexing",
+              "slicing",
+              "sorting",
+              "mutation"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "07_suspect_files",
+            "n": 7,
+            "title": "The Suspect Files",
+            "chapter": 2,
+            "kind": "case",
+            "concepts": [
+              "dictionaries",
+              "key lookup",
+              "counting",
+              "grouping"
+            ],
+            "xp_earned": 0,
+            "methods_total": 3,
+            "methods_mastered": 0
+          },
+          {
+            "id": "08_fingerprints",
+            "n": 8,
+            "title": "The Fingerprint Match",
+            "chapter": 2,
+            "kind": "case",
+            "concepts": [
+              "sets",
+              "uniqueness",
+              "intersection",
+              "difference"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "09_witness_pairs",
+            "n": 9,
+            "title": "The Witness Timeline",
+            "chapter": 2,
+            "kind": "case",
+            "concepts": [
+              "tuples",
+              "unpacking",
+              "zip",
+              "enumerate"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "10_the_shortlist",
+            "n": 10,
+            "title": "The Shortlist",
+            "chapter": 2,
+            "kind": "case",
+            "concepts": [
+              "list comprehensions",
+              "dict comprehensions",
+              "filtering",
+              "transforming"
+            ],
+            "xp_earned": 0,
+            "methods_total": 3,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "id": "ch03_toolkit",
+        "title": "The Detective's Toolkit",
+        "codename": "Tools of the Trade",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "Writing code that other code can use. This is where logic becomes reusable.",
+        "topics": [
+          "Defaults, keyword arguments, returning several values",
+          "The mutable-default trap",
+          "sorted / min / max with key, and lambda",
+          "Boolean logic, any, all, truthiness",
+          "Boss Case: a data pipeline from small functions"
+        ],
+        "skills": [
+          "Breaking a big problem into small functions",
+          "Thinking in transformations"
+        ],
+        "project": "BOSS CASE: a case-file analyser built from small, tested functions.",
+        "briefing": {
+          "plain": "A good function is a reliable tool: one job, done the same way every time, usable without knowing its insides. This chapter makes your functions flexible, shows how to sort anything by anything, and how to combine conditions without fooling yourself.",
+          "picture": "A detective's kit: each tool does one thing well, and the cases are solved by combining them.",
+          "why": "Real analysis code is many small functions composed into a pipeline. Get the habit now and big projects stay understandable.",
+          "after": "Build a small load, clean, aggregate and report pipeline, and avoid two famous Python traps (mutable defaults and truthiness).",
+          "words": [
+            "parameter",
+            "mutable default",
+            "lambda",
+            "key function",
+            "boolean logic",
+            "truthiness",
+            "none",
+            "type conversion",
+            "group by",
+            "data pipeline"
+          ]
+        },
+        "built_missions": 4,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "11_interview_room",
+            "n": 11,
+            "title": "The Interview Room",
+            "chapter": 3,
+            "kind": "case",
+            "concepts": [
+              "functions",
+              "default arguments",
+              "keyword arguments",
+              "returning tuples",
+              "mutable defaults"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "12_ranking_suspects",
+            "n": 12,
+            "title": "Ranking the Suspects",
+            "chapter": 3,
+            "kind": "case",
+            "concepts": [
+              "sorted",
+              "key functions",
+              "lambda",
+              "multi-key sort",
+              "max with key"
+            ],
+            "xp_earned": 0,
+            "methods_total": 3,
+            "methods_mastered": 0
+          },
+          {
+            "id": "13_the_verdict",
+            "n": 13,
+            "title": "The Verdict",
+            "chapter": 3,
+            "kind": "case",
+            "concepts": [
+              "boolean logic",
+              "and/or/not",
+              "any",
+              "all",
+              "truthiness",
+              "None"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "14_boss_case_file",
+            "n": 14,
+            "title": "BOSS CASE: The Case File Analyser",
+            "chapter": 3,
+            "kind": "boss",
+            "concepts": [
+              "data pipeline",
+              "parsing",
+              "type conversion",
+              "group by",
+              "aggregation",
+              "edge cases",
+              "function composition"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "id": "ch04_archive",
+        "title": "The Archive",
+        "codename": "Files, Formats and Failures",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "Real data lives in files, and real files are messy. Also: how Python files connect to each other.",
+        "topics": [
+          "Reading and writing text files with `with`",
+          "The csv module",
+          "The json module and nested data",
+          "Exceptions: try/except, raise, the quarantine pattern",
+          "Modules, imports and __name__ == '__main__'"
+        ],
+        "skills": [
+          "Loading messy data safely",
+          "Structuring a project across several files"
+        ],
+        "project": "A multi-file department: cleaning in one file, statistics in another, wired together.",
+        "briefing": {
+          "plain": "Until now everything vanished when the program ended. Files make data last. You will read and write text, CSV and JSON, deal with the errors real data throws at you without crashing, and split a program across several files that import each other.",
+          "picture": "An archive room: boxes of records (files), forms in different layouts (CSV, JSON), damaged pages set aside rather than thrown away (exceptions), and departments that send each other work (modules).",
+          "why": "Every job starts with 'the data is in this file'. And every real project has many files: being able to follow an import to the right file is how you read other people's code.",
+          "after": "Load messy files safely, quarantine bad records instead of crashing, and organise and navigate a multi-file project.",
+          "words": [
+            "file",
+            "with",
+            "csv",
+            "json",
+            "exception",
+            "raise",
+            "quarantine pattern",
+            "module",
+            "__name__"
+          ]
+        },
+        "built_missions": 5,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "15_the_ledger",
+            "n": 15,
+            "title": "The Ledger",
+            "chapter": 4,
+            "kind": "case",
+            "concepts": [
+              "files",
+              "open",
+              "with",
+              "read",
+              "write",
+              "append",
+              "file modes"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "16_csv_evidence",
+            "n": 16,
+            "title": "The CSV Evidence",
+            "chapter": 4,
+            "kind": "case",
+            "concepts": [
+              "csv",
+              "DictReader",
+              "csv.writer",
+              "quoted fields",
+              "columns",
+              "first real dataset"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "17_json_dossier",
+            "n": 17,
+            "title": "The JSON Dossier",
+            "chapter": 4,
+            "kind": "case",
+            "concepts": [
+              "json",
+              "nested data",
+              "serialisation",
+              "safe navigation"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "18_when_things_break",
+            "n": 18,
+            "title": "When Things Break",
+            "chapter": 4,
+            "kind": "case",
+            "concepts": [
+              "exceptions",
+              "try/except",
+              "raise",
+              "validation",
+              "quarantine pattern"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "19_the_department",
+            "n": 19,
+            "title": "The Department (How Files Connect)",
+            "chapter": 4,
+            "kind": "case",
+            "concepts": [
+              "modules",
+              "import",
+              "from ... import",
+              "__name__",
+              "__main__",
+              "multi-file projects"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "id": "ch05_blueprints",
+        "title": "Blueprints",
+        "codename": "Objects and Order",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "Classes bundle data with the actions that belong to it. You need them to read professional code.",
+        "topics": [
+          "class, __init__, self, attributes and methods",
+          "Inheritance, super() and polymorphism",
+          "__repr__, __eq__, __hash__, __lt__",
+          "Composition and invariants",
+          "Boss Case: a system with rules that must always hold"
+        ],
+        "skills": [
+          "Reading library source code",
+          "Designing a small system"
+        ],
+        "project": "BOSS CASE: an object-oriented case-management board with fair auto-assignment.",
+        "briefing": {
+          "plain": "A class is a blueprint for a kind of thing: a Case has an id, a status and evidence, and knows how to close itself. Each case you build from it is an object with its own data. Families of classes share behaviour and change only what differs.",
+          "picture": "An architect's blueprint (the class) and the many houses built from it (objects), each with its own furniture.",
+          "why": "A pandas DataFrame is an object. A scikit-learn model is an object with fit and predict methods. Once classes click, library documentation stops looking like magic.",
+          "after": "Write classes with sensible printing and comparison, use inheritance only where it belongs, and build a small system that protects its own rules.",
+          "words": [
+            "class",
+            "object",
+            "method",
+            "self",
+            "__init__",
+            "inheritance",
+            "polymorphism",
+            "dunder method",
+            "composition",
+            "invariant"
+          ]
+        },
+        "built_missions": 3,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "20_the_case_class",
+            "n": 20,
+            "title": "The Case Class",
+            "chapter": 5,
+            "kind": "case",
+            "concepts": [
+              "classes",
+              "__init__",
+              "self",
+              "attributes",
+              "methods",
+              "instance state"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "21_family_of_cases",
+            "n": 21,
+            "title": "A Family of Cases",
+            "chapter": 5,
+            "kind": "case",
+            "concepts": [
+              "inheritance",
+              "super()",
+              "overriding",
+              "polymorphism",
+              "__repr__",
+              "__eq__",
+              "__hash__",
+              "__lt__"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "22_boss_case_board",
+            "n": 22,
+            "title": "BOSS CASE: The Case Board",
+            "chapter": 5,
+            "kind": "boss",
+            "concepts": [
+              "composition",
+              "objects holding objects",
+              "validation",
+              "invariants",
+              "greedy algorithm",
+              "system design"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "id": "ch06_patterns",
+        "title": "Patterns in Data",
+        "codename": "Statistics, From Scratch",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "Every statistic you will ever call in one line, built by hand first. This chapter turns a coder into an analyst.",
+        "topics": [
+          "Mean, median, mode, trimmed mean, skew",
+          "Variance, standard deviation, sample vs population",
+          "Quartiles, IQR, outliers, z-scores",
+          "Covariance, Pearson and Spearman correlation",
+          "Probability by simulation and the chi-square statistic",
+          "Linear regression, R squared, RMSE, gradient descent",
+          "Boss Case: outliers and Simpson's paradox"
+        ],
+        "skills": [
+          "Explaining a number to a non-technical person",
+          "Spotting a misleading average or correlation"
+        ],
+        "project": "BOSS CASE: overturn a pooled correlation that would have cut patrol hours.",
+        "briefing": {
+          "plain": "Statistics is a handful of honest ways to summarise data: where is the middle, how spread out is it, which values are strange, and do two things move together? You will build each one yourself, then predict with your first model: a straight line.",
+          "picture": "A detective's summary of a case file: the typical incident, the unusual ones, and the patterns that connect them, with a warning about patterns that only look like clues.",
+          "why": "Choosing the right average, spotting an outlier and refusing to confuse correlation with cause are what separate an analyst from someone who makes charts.",
+          "after": "Compute and explain the core statistics, spot when an average or a correlation misleads, and fit and judge a simple predictive model.",
+          "words": [
+            "mean",
+            "median",
+            "standard deviation",
+            "outlier",
+            "z-score",
+            "correlation",
+            "correlation vs causation",
+            "linear regression",
+            "r squared",
+            "simpson's paradox"
+          ]
+        },
+        "built_missions": 6,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "23_the_average_lie",
+            "n": 23,
+            "title": "The Average Lie",
+            "chapter": 6,
+            "kind": "case",
+            "concepts": [
+              "mean",
+              "median",
+              "mode",
+              "trimmed mean",
+              "skew",
+              "outliers"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "24_spread_of_crime",
+            "n": 24,
+            "title": "The Spread of Crime",
+            "chapter": 6,
+            "kind": "case",
+            "concepts": [
+              "variance",
+              "standard deviation",
+              "sample vs population",
+              "quartiles",
+              "IQR",
+              "outliers",
+              "z-scores"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "25_correlation_clues",
+            "n": 25,
+            "title": "Correlation Clues",
+            "chapter": 6,
+            "kind": "case",
+            "concepts": [
+              "covariance",
+              "Pearson correlation",
+              "Spearman correlation",
+              "ranks",
+              "correlation vs causation"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          },
+          {
+            "id": "26_the_dice_den",
+            "n": 26,
+            "title": "The Dice Den",
+            "chapter": 6,
+            "kind": "case",
+            "concepts": [
+              "probability",
+              "simulation",
+              "random seeds",
+              "reproducibility",
+              "law of large numbers",
+              "chi-square"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "27_the_trend_line",
+            "n": 27,
+            "title": "The Trend Line",
+            "chapter": 6,
+            "kind": "case",
+            "concepts": [
+              "linear regression",
+              "least squares",
+              "residuals",
+              "R squared",
+              "RMSE",
+              "prediction",
+              "gradient descent"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "28_boss_analysts_report",
+            "n": 28,
+            "title": "BOSS CASE: The Analyst's Report",
+            "chapter": 6,
+            "kind": "boss",
+            "concepts": [
+              "group by",
+              "summary statistics",
+              "outlier detection",
+              "correlation",
+              "Simpson's paradox",
+              "analysis pipeline"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "id": "ch07_vault",
+        "title": "The Database Vault",
+        "codename": "SQL Without Leaving Python",
+        "phase": "foundations",
+        "status": "built",
+        "needs": [],
+        "summary": "SQL is asked in nearly every data interview. sqlite3 ships inside Python, so you learn it offline.",
+        "topics": [
+          "sqlite3: connect, CREATE, INSERT, commit",
+          "Placeholders and SQL injection",
+          "SELECT, WHERE, ORDER BY, LIMIT, aggregates",
+          "GROUP BY, HAVING, conditional aggregation",
+          "INNER and LEFT JOINs, NULL, anti-joins, orphans",
+          "CTEs and window functions (ROW_NUMBER, RANK, LAG)"
+        ],
+        "skills": [
+          "Answering business questions in SQL",
+          "Passing a SQL interview screen"
+        ],
+        "project": "BOSS CASE: seven business questions answered with CTEs and window functions.",
+        "briefing": {
+          "plain": "A database is a safe store of tables that many people use at once. SQL is the language you use to ask it questions: which rows, how many, how much per group, and how tables connect.",
+          "picture": "A records vault with a clerk who only understands very precise request forms, and who will happily follow a forged one, which is why you never let users write on the form.",
+          "why": "Most company data lives in databases, and SQL questions appear in nearly every data interview. Window functions are the step that separates basic SQL from analyst-level SQL.",
+          "after": "Build and query a database safely, join tables without losing or duplicating rows, and answer ranking, running-total and month-over-month questions.",
+          "words": [
+            "sql",
+            "database",
+            "sql injection",
+            "aggregate",
+            "group by sql",
+            "join",
+            "null",
+            "anti-join",
+            "cte",
+            "window function"
+          ]
+        },
+        "built_missions": 4,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "29_the_vault_opens",
+            "n": 29,
+            "title": "The Vault Opens",
+            "chapter": 7,
+            "kind": "case",
+            "concepts": [
+              "sqlite3",
+              "CREATE TABLE",
+              "INSERT",
+              "SELECT",
+              "parameters",
+              "SQL injection",
+              "commit",
+              "constraints"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "30_narrowing_suspects",
+            "n": 30,
+            "title": "Narrowing the Suspects",
+            "chapter": 7,
+            "kind": "case",
+            "concepts": [
+              "WHERE",
+              "ORDER BY",
+              "LIMIT",
+              "COUNT",
+              "SUM",
+              "AVG",
+              "GROUP BY",
+              "HAVING",
+              "conditional aggregation"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "31_connecting_records",
+            "n": 31,
+            "title": "Connecting the Records",
+            "chapter": 7,
+            "kind": "case",
+            "concepts": [
+              "JOIN",
+              "INNER JOIN",
+              "LEFT JOIN",
+              "NULL",
+              "anti-join",
+              "COUNT(*) vs COUNT(col)",
+              "COALESCE",
+              "orphaned records"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "32_boss_business_questions",
+            "n": 32,
+            "title": "BOSS CASE: The Business Questions",
+            "chapter": 7,
+            "kind": "boss",
+            "concepts": [
+              "CTEs (WITH)",
+              "window functions",
+              "running totals",
+              "LAG",
+              "ROW_NUMBER",
+              "RANK",
+              "PARTITION BY",
+              "COUNT(DISTINCT)",
+              "share of total"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "id": "ch08_array_engine",
+        "title": "The Array Engine",
+        "codename": "NumPy",
+        "phase": "stack",
+        "status": "built",
+        "needs": [
+          "numpy"
+        ],
+        "summary": "Fast maths on whole arrays at once: the foundation under pandas, scikit-learn and PyTorch.",
+        "topics": [
+          "Arrays, dtype, vectorisation",
+          "Shapes, axes, broadcasting, reshape",
+          "Boolean masks, np.where, np.clip",
+          "NaN, missing data and sentinel values",
+          "argsort, percentile, corrcoef, polyfit, random generators",
+          "Boss Case: Chapter 6 rebuilt with no loops"
+        ],
+        "skills": [
+          "Replacing loops with array operations",
+          "Reasoning about shapes"
+        ],
+        "project": "BOSS CASE: rebuild your statistics toolkit in NumPy, with loops banned.",
+        "briefing": {
+          "plain": "NumPy does maths on a whole column of numbers in one step instead of one at a time. This chapter bans loops, so you learn to think in whole arrays: shapes, axes, and masks that pick out the values you want.",
+          "picture": "A spreadsheet column: type one formula and it fills all the way down, instantly.",
+          "why": "pandas, scikit-learn and every deep-learning library are built on NumPy. Vectorised code is 50 to 100 times faster, and it is how professional data code is written.",
+          "after": "Replace loops with array operations, reason about shapes and axes, and handle missing values deliberately rather than by accident.",
+          "words": [
+            "numpy",
+            "vectorisation",
+            "dtype",
+            "shape",
+            "axis",
+            "broadcasting",
+            "boolean mask",
+            "nan",
+            "missing data"
+          ]
+        },
+        "built_missions": 4,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "33_first_arrays",
+            "n": 33,
+            "title": "The Sensor Log",
+            "chapter": 8,
+            "kind": "case",
+            "concepts": [
+              "numpy",
+              "array",
+              "vectorisation",
+              "dtype",
+              "boolean mask"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "34_shapes_and_axes",
+            "n": 34,
+            "title": "Rows, Columns and Axes",
+            "chapter": 8,
+            "kind": "case",
+            "concepts": [
+              "2D array",
+              "shape",
+              "axis",
+              "broadcasting",
+              "reshape",
+              "argmax"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "35_masks_and_missing",
+            "n": 35,
+            "title": "The Broken Sensors",
+            "chapter": 8,
+            "kind": "case",
+            "concepts": [
+              "NaN",
+              "missing data",
+              "sentinel values",
+              "np.where",
+              "np.clip",
+              "argsort"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "36_boss_speed_rebuild",
+            "n": 36,
+            "title": "BOSS CASE: The Speed Rebuild",
+            "chapter": 8,
+            "kind": "boss",
+            "concepts": [
+              "vectorisation",
+              "percentile",
+              "corrcoef",
+              "polyfit",
+              "random generator",
+              "bincount",
+              "ddof"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "id": "ch09_spreadsheet_killer",
+        "title": "The Spreadsheet Killer",
+        "codename": "pandas",
+        "phase": "stack",
+        "status": "built",
+        "needs": [
+          "pandas"
+        ],
+        "summary": "The single most-used tool in a data scientist's day: load, clean, reshape and summarise real tables.",
+        "topics": [
+          "DataFrame, Series, columns, assign",
+          "Filtering, loc vs iloc, sort_values, nlargest, isin",
+          "Cleaning: .str, to_numeric, duplicates, fillna, Copy-on-Write",
+          "groupby, named aggregation, transform",
+          "merge with validate, anti-joins, pivot_table and melt",
+          "Dates: to_datetime, .dt, resample, rolling, shift",
+          "Boss Case: a messy grocery export with a data quality report"
+        ],
+        "skills": [
+          "Cleaning a genuinely messy dataset",
+          "Answering questions fast without a spreadsheet"
+        ],
+        "project": "BOSS CASE: clean a broken grocery-orders export and report exactly what you fixed.",
+        "briefing": {
+          "plain": "pandas gives Python a spreadsheet that thinks in columns: filter rows, add columns, group and summarise, join tables, and handle dates, each in a line. Most of this chapter is about cleaning, because most real data arrives broken.",
+          "picture": "A spreadsheet with superpowers, and with a memory of where every row came from (the index).",
+          "why": "pandas is in nearly every data job description. Cleaning and reshaping are where most of a data scientist's week actually goes.",
+          "after": "Turn a messy export into a trustworthy table with a report of what changed, and answer per-group, per-month and joined-table questions quickly.",
+          "words": [
+            "dataframe",
+            "series",
+            "pandas index",
+            "data cleaning",
+            "copy-on-write",
+            "groupby",
+            "transform",
+            "merge",
+            "wide vs long",
+            "datetime"
+          ]
+        },
+        "built_missions": 7,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "37_first_dataframe",
+            "n": 37,
+            "title": "The Spreadsheet Killer",
+            "chapter": 9,
+            "kind": "case",
+            "concepts": [
+              "pandas",
+              "DataFrame",
+              "Series",
+              "columns",
+              "shape",
+              "assign"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "38_selecting_rows",
+            "n": 38,
+            "title": "Narrowing the Rows",
+            "chapter": 9,
+            "kind": "case",
+            "concepts": [
+              "boolean filtering",
+              "loc",
+              "iloc",
+              "index",
+              "sort_values",
+              "nlargest",
+              "isin"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "39_messy_spreadsheet",
+            "n": 39,
+            "title": "The Messy Spreadsheet",
+            "chapter": 9,
+            "kind": "case",
+            "concepts": [
+              "data cleaning",
+              "missing data",
+              "str accessor",
+              "to_numeric",
+              "drop_duplicates",
+              "fillna",
+              "Copy-on-Write"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "40_group_detectives",
+            "n": 40,
+            "title": "The Group Detectives",
+            "chapter": 9,
+            "kind": "case",
+            "concepts": [
+              "groupby",
+              "split-apply-combine",
+              "agg",
+              "named aggregation",
+              "transform",
+              "share of total"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "41_joining_tables",
+            "n": 41,
+            "title": "Joining the Tables",
+            "chapter": 9,
+            "kind": "case",
+            "concepts": [
+              "merge",
+              "left join",
+              "anti-join",
+              "validate",
+              "pivot_table",
+              "melt",
+              "wide vs long"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "42_time_detectives",
+            "n": 42,
+            "title": "The Time Detectives",
+            "chapter": 9,
+            "kind": "case",
+            "concepts": [
+              "datetime",
+              "to_datetime",
+              "dt accessor",
+              "resample",
+              "rolling window",
+              "shift",
+              "seasonality"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "43_boss_grocery_cleanup",
+            "n": 43,
+            "title": "BOSS CASE: The Grocery Clean-up",
+            "chapter": 9,
+            "kind": "boss",
+            "concepts": [
+              "read_csv",
+              "data cleaning",
+              "data quality report",
+              "merge",
+              "groupby",
+              "datetime",
+              "analysis pipeline"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "id": "ch10_storyteller",
+        "title": "The Storyteller",
+        "codename": "Visualisation and Communication",
+        "phase": "stack",
+        "status": "built",
+        "needs": [
+          "matplotlib",
+          "pandas"
+        ],
+        "summary": "A finding nobody understands is worth nothing. Charts are an argument, not decoration.",
+        "topics": [
+          "Figure and axes, line charts, legends, savefig",
+          "Choosing the chart: bar, histogram, scatter",
+          "Honest charts: zero baselines, units, data labels, highlighting, annotation",
+          "Boss Case: a four-panel report with a computed headline"
+        ],
+        "skills": [
+          "Making a chart a manager understands in five seconds",
+          "Honest visualisation"
+        ],
+        "project": "BOSS CASE: one figure that explains why sales dropped.",
+        "briefing": {
+          "plain": "A chart answers one question at a glance. You will draw the four essential chart types, pick the right one for each question, and design them so they are honest and impossible to misread.",
+          "picture": "A detective's evidence board: the right photo, pinned in the right place, with an arrow pointing at the clue.",
+          "why": "Decisions are made by people looking at your charts for ten seconds. If the point is not obvious, the analysis did not happen.",
+          "after": "Produce clean, labelled, honest charts and a multi-panel report whose headline states the finding.",
+          "words": [
+            "matplotlib",
+            "figure",
+            "axes",
+            "chart choice",
+            "histogram",
+            "scatter plot",
+            "truncated axis",
+            "highlighting",
+            "storytelling"
+          ]
+        },
+        "built_missions": 4,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "44_first_chart",
+            "n": 44,
+            "title": "The First Chart",
+            "chapter": 10,
+            "kind": "case",
+            "concepts": [
+              "matplotlib",
+              "figure",
+              "axes",
+              "line chart",
+              "labels",
+              "legend",
+              "savefig"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "45_right_chart",
+            "n": 45,
+            "title": "The Right Chart for the Question",
+            "chapter": 10,
+            "kind": "case",
+            "concepts": [
+              "chart choice",
+              "bar chart",
+              "histogram",
+              "scatter plot",
+              "distribution",
+              "relationship"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "46_honest_charts",
+            "n": 46,
+            "title": "Honest Charts",
+            "chapter": 10,
+            "kind": "case",
+            "concepts": [
+              "misleading charts",
+              "truncated axis",
+              "data labels",
+              "highlighting",
+              "annotation",
+              "units"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "47_boss_visual_report",
+            "n": 47,
+            "title": "BOSS CASE: Why Did Sales Drop?",
+            "chapter": 10,
+            "kind": "boss",
+            "concepts": [
+              "subplots",
+              "dashboard",
+              "storytelling",
+              "findings",
+              "decomposing a change",
+              "communication"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "id": "ch11_scientist",
+        "title": "The Scientist",
+        "codename": "Inference and Experiments",
+        "phase": "science",
+        "status": "built",
+        "needs": [
+          "numpy",
+          "scipy",
+          "pandas"
+        ],
+        "summary": "Deciding whether a difference is real or just noise. This is what separates a data scientist from a chart-maker.",
+        "topics": [
+          "Sampling distributions, standard error, the Central Limit Theorem",
+          "Confidence intervals: t-based, for proportions, by bootstrap",
+          "Hypothesis tests, p-values, Welch's t-test",
+          "Permutation tests and effect size",
+          "A/B tests: lift, two-proportion z-test, power and sample size",
+          "Boss Case: SRM checks, guardrails, Bonferroni and the cost of peeking"
+        ],
+        "skills": [
+          "Designing a valid experiment",
+          "Saying 'we cannot conclude that', with evidence"
+        ],
+        "project": "BOSS CASE: the experiment memo that decides whether B ships.",
+        "briefing": {
+          "plain": "Any two numbers differ a little by luck. This chapter is about telling luck from a real effect: how sure you can be (intervals), how surprising a difference is (p-values), how big it is (effect size), and how to run a fair experiment.",
+          "picture": "A coin lands heads 9 times out of 10. Is it rigged, or was that just luck? Statistics turns that hunch into a number.",
+          "why": "Companies run experiments constantly. Knowing when NOT to believe a result saves real money, and it comes up in almost every interview.",
+          "after": "Quote results with honest uncertainty, test whether differences are real, size an A/B test before it starts, and avoid peeking and multiple-testing traps.",
+          "words": [
+            "standard error",
+            "confidence interval",
+            "bootstrap",
+            "hypothesis test",
+            "p-value",
+            "effect size",
+            "a/b test",
+            "statistical power",
+            "multiple comparisons",
+            "peeking"
+          ]
+        },
+        "built_missions": 5,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "48_sampling_machine",
+            "n": 48,
+            "title": "The Sampling Machine",
+            "chapter": 11,
+            "kind": "case",
+            "concepts": [
+              "population",
+              "sample",
+              "sampling distribution",
+              "standard error",
+              "central limit theorem"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "49_how_sure",
+            "n": 49,
+            "title": "How Sure Are We?",
+            "chapter": 11,
+            "kind": "case",
+            "concepts": [
+              "confidence interval",
+              "t distribution",
+              "margin of error",
+              "bootstrap",
+              "sample size"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "50_is_it_real",
+            "n": 50,
+            "title": "Is It Real, or Just Luck?",
+            "chapter": 11,
+            "kind": "case",
+            "concepts": [
+              "hypothesis test",
+              "null hypothesis",
+              "p-value",
+              "t-test",
+              "permutation test",
+              "effect size",
+              "significance"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "51_ab_test",
+            "n": 51,
+            "title": "The A/B Test",
+            "chapter": 11,
+            "kind": "case",
+            "concepts": [
+              "A/B testing",
+              "conversion rate",
+              "lift",
+              "two-proportion z-test",
+              "statistical power",
+              "sample size"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "52_boss_experiment_memo",
+            "n": 52,
+            "title": "BOSS CASE: The Experiment Memo",
+            "chapter": 11,
+            "kind": "boss",
+            "concepts": [
+              "experiment analysis",
+              "sample ratio mismatch",
+              "guardrail metric",
+              "multiple comparisons",
+              "Bonferroni",
+              "peeking",
+              "decision memo"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "id": "ch12_predictor",
+        "title": "The Predictor",
+        "codename": "Supervised Machine Learning",
+        "phase": "science",
+        "status": "built",
+        "needs": [
+          "sklearn",
+          "pandas",
+          "numpy"
+        ],
+        "summary": "Teaching a machine to predict, and judging it honestly on data it has never seen.",
+        "topics": [
+          "train/test split, baselines, LinearRegression, MAE/RMSE/R squared",
+          "Classification: logistic regression, confusion matrix, precision, recall, thresholds",
+          "Decision trees, overfitting, random forests, feature importance",
+          "Cross-validation, GridSearchCV, and data leakage",
+          "Pipelines, ColumnTransformer, one-hot encoding",
+          "Imbalanced data, class weights, ROC AUC, cost-based thresholds",
+          "Boss Case: demand forecasting with lag features and a 'perfect' leaky model"
+        ],
+        "skills": [
+          "Building a model that works on unseen data",
+          "Picking the metric that matches the business goal"
+        ],
+        "project": "BOSS CASE: forecast weekly grocery demand, beat 'same as last week', and catch a leak.",
+        "briefing": {
+          "plain": "Machine learning means learning a rule from examples where you know the answer, then applying it to new examples. The hard part is not fitting a model; it is proving it will work on data it has never seen.",
+          "picture": "A student who memorises past papers looks brilliant until the real exam. A train/test split is the real exam.",
+          "why": "This is the core of most data science job descriptions: predicting churn, demand, fraud and risk, honestly evaluated and safely deployable.",
+          "after": "Build scikit-learn pipelines, choose metrics that match the business, cross-validate, tune, and recognise leakage and overfitting before they reach production.",
+          "words": [
+            "machine learning",
+            "train/test split",
+            "baseline",
+            "overfitting",
+            "confusion matrix",
+            "precision",
+            "recall",
+            "roc auc",
+            "cross-validation",
+            "data leakage",
+            "pipeline",
+            "one-hot encoding"
+          ]
+        },
+        "built_missions": 7,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "53_first_model",
+            "n": 53,
+            "title": "The First Model",
+            "chapter": 12,
+            "kind": "case",
+            "concepts": [
+              "machine learning",
+              "features",
+              "target",
+              "train/test split",
+              "baseline",
+              "LinearRegression",
+              "MAE",
+              "RMSE",
+              "R squared"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "54_yes_or_no",
+            "n": 54,
+            "title": "Yes or No: Classification",
+            "chapter": 12,
+            "kind": "case",
+            "concepts": [
+              "classification",
+              "LogisticRegression",
+              "Pipeline",
+              "StandardScaler",
+              "confusion matrix",
+              "precision",
+              "recall",
+              "F1",
+              "threshold"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "55_trees_and_forests",
+            "n": 55,
+            "title": "Trees, Forests and Overfitting",
+            "chapter": 12,
+            "kind": "case",
+            "concepts": [
+              "decision tree",
+              "overfitting",
+              "underfitting",
+              "max_depth",
+              "random forest",
+              "ensemble",
+              "feature importance"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "56_the_leak",
+            "n": 56,
+            "title": "Cross-Validation and the Leak",
+            "chapter": 12,
+            "kind": "case",
+            "concepts": [
+              "cross-validation",
+              "KFold",
+              "GridSearchCV",
+              "hyperparameter tuning",
+              "data leakage",
+              "pipelines"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "57_features_pipelines",
+            "n": 57,
+            "title": "Features and Pipelines",
+            "chapter": 12,
+            "kind": "case",
+            "concepts": [
+              "feature engineering",
+              "categorical features",
+              "one-hot encoding",
+              "ColumnTransformer",
+              "Pipeline",
+              "unseen categories"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "58_accuracy_lies",
+            "n": 58,
+            "title": "When Accuracy Lies",
+            "chapter": 12,
+            "kind": "case",
+            "concepts": [
+              "imbalanced data",
+              "class_weight",
+              "recall",
+              "ROC AUC",
+              "decision threshold",
+              "cost-sensitive decisions"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "59_boss_demand_forecast",
+            "n": 59,
+            "title": "BOSS CASE: The Demand Forecast",
+            "chapter": 12,
+            "kind": "boss",
+            "concepts": [
+              "forecasting",
+              "lag features",
+              "time-based split",
+              "naive baseline",
+              "random forest",
+              "target leakage",
+              "error analysis"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 13,
+        "id": "ch13_explorer",
+        "title": "The Explorer",
+        "codename": "Unsupervised Learning and Time",
+        "phase": "science",
+        "status": "built",
+        "needs": [
+          "sklearn",
+          "numpy",
+          "pandas"
+        ],
+        "summary": "Finding structure when nobody gave you labels, and forecasting things that move through time.",
+        "topics": [
+          "k-means, built by hand, and the elbow",
+          "Scaling, silhouette scores, segment profiles",
+          "PCA, explained variance, reconstruction, SVD",
+          "Naive, seasonal naive, moving average, exponential smoothing, backtesting",
+          "Boss Case: segment by behaviour, then forecast each segment"
+        ],
+        "skills": [
+          "Customer segmentation",
+          "Forecasting without fooling yourself"
+        ],
+        "project": "BOSS CASE: find the growing, steady and fading customers and forecast each group.",
+        "briefing": {
+          "plain": "Sometimes there is no answer key. Clustering finds natural groups, PCA finds the few directions that matter in wide data, and time-series methods forecast what comes next, judged only on the future.",
+          "picture": "Sorting a pile of unlabelled photos into piles that 'look alike', then noticing that one pile keeps growing.",
+          "why": "Customer segmentation and demand forecasting are two of the most common real projects in retail, and both start without labels.",
+          "after": "Segment customers sensibly and describe the segments in plain words, reduce dimensions knowing what you lose, and pick forecasting methods by honest backtests.",
+          "words": [
+            "unsupervised learning",
+            "k-means",
+            "silhouette score",
+            "scaling",
+            "segmentation",
+            "pca",
+            "time series",
+            "naive forecast",
+            "exponential smoothing",
+            "backtesting"
+          ]
+        },
+        "built_missions": 5,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "60_kmeans_by_hand",
+            "n": 60,
+            "title": "K-Means, By Hand",
+            "chapter": 13,
+            "kind": "case",
+            "concepts": [
+              "unsupervised learning",
+              "clustering",
+              "k-means",
+              "centroid",
+              "inertia",
+              "elbow method"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "61_customer_segments",
+            "n": 61,
+            "title": "The Customer Segments",
+            "chapter": 13,
+            "kind": "case",
+            "concepts": [
+              "segmentation",
+              "feature scaling",
+              "silhouette score",
+              "choosing k",
+              "cluster profiles"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          },
+          {
+            "id": "62_squeezing_dimensions",
+            "n": 62,
+            "title": "Squeezing the Dimensions (PCA)",
+            "chapter": 13,
+            "kind": "case",
+            "concepts": [
+              "PCA",
+              "dimensionality reduction",
+              "explained variance",
+              "projection",
+              "reconstruction",
+              "SVD"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          },
+          {
+            "id": "63_forecasting_basics",
+            "n": 63,
+            "title": "Forecasting Without Fooling Yourself",
+            "chapter": 13,
+            "kind": "case",
+            "concepts": [
+              "time series",
+              "naive forecast",
+              "seasonal naive",
+              "moving average",
+              "exponential smoothing",
+              "backtesting"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          },
+          {
+            "id": "64_boss_segment_forecast",
+            "n": 64,
+            "title": "BOSS CASE: Segment, Then Forecast",
+            "chapter": 13,
+            "kind": "boss",
+            "concepts": [
+              "behavioural features",
+              "segmentation",
+              "scale-free features",
+              "per-segment forecasting",
+              "model selection by backtest"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          }
+        ]
+      },
+      {
+        "n": 14,
+        "id": "ch14_final_case",
+        "title": "The Final Case",
+        "codename": "Ship It and Get Hired",
+        "phase": "career",
+        "status": "built",
+        "needs": [
+          "sklearn",
+          "pandas",
+          "joblib"
+        ],
+        "summary": "A model in a notebook helps nobody. Save it, version it, serve it, test it, and defend it in an interview.",
+        "topics": [
+          "Saving models with joblib, model cards, versioning, schema checks",
+          "A JSON prediction service: validation, status codes, batches, logging",
+          "Writing tests that catch real bugs (mutation testing)",
+          "Interview drills: Big-O, hash maps, sliding windows, recursion",
+          "The Capstone: an end-to-end churn project"
+        ],
+        "skills": [
+          "Shipping",
+          "Interviewing"
+        ],
+        "project": "THE CAPSTONE: clean, model, evaluate, save, serve and report, end to end.",
+        "briefing": {
+          "plain": "The last mile: making your work usable by other people and other programs. Save models so they can be trusted later, wrap them in a service that survives bad input, prove your code with tests, and practise explaining all of it under interview pressure.",
+          "picture": "Not just solving the case, but writing it up so a court, and the next detective, can rely on it.",
+          "why": "Hiring managers look for people who can finish: a public project with a clear README, a saved model, tests and a working API is worth more than any certificate.",
+          "after": "Ship a versioned model with a card, serve predictions safely, write tests that genuinely catch bugs, and walk an interviewer through an end-to-end project.",
+          "words": [
+            "model persistence",
+            "model card",
+            "versioning",
+            "api",
+            "input validation",
+            "status codes",
+            "testing",
+            "mutation testing",
+            "big-o",
+            "recursion"
+          ]
+        },
+        "built_missions": 5,
+        "solved_missions": 0,
+        "percent": 0,
+        "missions": [
+          {
+            "id": "65_save_and_ship",
+            "n": 65,
+            "title": "Save It, Version It, Ship It",
+            "chapter": 14,
+            "kind": "case",
+            "concepts": [
+              "model persistence",
+              "joblib",
+              "model card",
+              "versioning",
+              "reproducibility",
+              "schema checks"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          },
+          {
+            "id": "66_prediction_service",
+            "n": 66,
+            "title": "The Prediction Service",
+            "chapter": 14,
+            "kind": "case",
+            "concepts": [
+              "APIs",
+              "JSON",
+              "input validation",
+              "status codes",
+              "batch prediction",
+              "error handling",
+              "logging"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          },
+          {
+            "id": "67_test_your_code",
+            "n": 67,
+            "title": "Test Your Code (Mutation Testing)",
+            "chapter": 14,
+            "kind": "case",
+            "concepts": [
+              "testing",
+              "unit tests",
+              "assertions",
+              "edge cases",
+              "mutation testing",
+              "regression"
+            ],
+            "xp_earned": 0,
+            "methods_total": 2,
+            "methods_mastered": 0
+          },
+          {
+            "id": "68_interview_drills",
+            "n": 68,
+            "title": "The Interview Drills",
+            "chapter": 14,
+            "kind": "case",
+            "concepts": [
+              "coding interviews",
+              "Big-O",
+              "hash maps",
+              "sliding window",
+              "sorting",
+              "recursion",
+              "edge cases"
+            ],
+            "xp_earned": 0,
+            "methods_total": 3,
+            "methods_mastered": 0
+          },
+          {
+            "id": "69_boss_capstone",
+            "n": 69,
+            "title": "THE FINAL CASE: The Capstone",
+            "chapter": 14,
+            "kind": "boss",
+            "concepts": [
+              "end-to-end project",
+              "data cleaning",
+              "pipelines",
+              "cross-validation",
+              "baselines",
+              "model card",
+              "serving",
+              "reproducibility"
+            ],
+            "xp_earned": 0,
+            "methods_total": 1,
+            "methods_mastered": 0
+          }
+        ]
+      }
+    ]
+  },
+  "GET /api/case/does_not_exist  (HTTP 404)": {
+    "error": "no such case"
+  }
+}

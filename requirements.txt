@@ -1,0 +1,12 @@
+# Chapters 1-7 need NOTHING from this file: they run on plain Python 3.10+.
+# Chapters 8-14 need these. Install them once into the project's environment:
+#
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install -r requirements.txt
+#
+# After that, `python3 play.py` uses .venv automatically.
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.4

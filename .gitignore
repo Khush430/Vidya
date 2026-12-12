@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# The project's private environment (recreate it with the steps in README.md)
+.venv/
+
+# Your personal progress (XP, streaks, badges).
+# Delete this line if you want your progress saved in git as well.
+progress.json
+
+# Temporary files the content checker may create
+missions/*/_selftest_tmp.py
+
+# Frontend build tooling, if you build one into web/
+node_modules/
+
+# OS noise
+.DS_Store

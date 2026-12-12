@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+    :root {
+      /* Dark Ink Theme (Default) */
+      --bg-950: #090e15;
+      --bg-900: #0d1520;
+      --bg-850: #121b27;
+      --bg-800: #182433;
+      --bg-700: #233449;
+      --bg-600: #344b66;
+      --bg-paper: #16202c;
+
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
+
+      --accent-amber: #f59e0b;
+      --accent-amber-fg: #fbbf24;
+      --accent-amber-soft: rgba(245, 158, 11, 0.14);
+      --accent-amber-border: rgba(245, 158, 11, 0.35);
+
+      --accent-emerald: #10b981;
+      --accent-emerald-fg: #34d399;
+      --accent-emerald-soft: rgba(16, 185, 129, 0.14);
+      --accent-emerald-border: rgba(16, 185, 129, 0.35);
+
+      --accent-rose: #f43f5e;
+      --accent-rose-fg: #fb7185;
+      --accent-rose-soft: rgba(244, 63, 94, 0.14);
+      --accent-rose-border: rgba(244, 63, 94, 0.35);
+
+      --accent-purple: #a855f7;
+      --accent-purple-fg: #c084fc;
+      --accent-purple-soft: rgba(168, 85, 247, 0.15);
+      --accent-purple-border: rgba(168, 85, 247, 0.35);
+
+      --accent-blue: #3b82f6;
+      --accent-blue-fg: #60a5fa;
+      --accent-blue-soft: rgba(59, 130, 246, 0.15);
+      --accent-blue-border: rgba(59, 130, 246, 0.35);
+    }
+
+    html.light {
+      /* Warm Evidence Paper / Classic Detective Dossier Theme (Day Mode) */
+      --bg-950: #f3efe6;
+      --bg-900: #fdfbf7;
+      --bg-850: #f5f0e4;
+      --bg-800: #eae2d2;
+      --bg-700: #d5cbb8;
+      --bg-600: #b8ac96;
+      --bg-paper: #fffdf8;
+
+      --text-primary: #141c26;
+      --text-secondary: #334155;
+      --text-muted: #526277;
+      --text-subtle: #64748b;
+
+      --accent-amber: #d97706;
+      --accent-amber-fg: #92400e;
+      --accent-amber-soft: rgba(217, 119, 6, 0.12);
+      --accent-amber-border: rgba(180, 83, 9, 0.35);
+
+      --accent-emerald: #059669;
+      --accent-emerald-fg: #065f46;
+      --accent-emerald-soft: rgba(5, 150, 105, 0.12);
+      --accent-emerald-border: rgba(5, 150, 105, 0.35);
+
+      --accent-rose: #dc2626;
+      --accent-rose-fg: #991b1b;
+      --accent-rose-soft: rgba(220, 38, 38, 0.10);
+      --accent-rose-border: rgba(220, 38, 38, 0.35);
+
+      --accent-purple: #7e22ce;
+      --accent-purple-fg: #581c87;
+      --accent-purple-soft: rgba(126, 34, 206, 0.10);
+      --accent-purple-border: rgba(126, 34, 206, 0.30);
+
+      --accent-blue: #2563eb;
+      --accent-blue-fg: #1e40af;
+      --accent-blue-soft: rgba(37, 99, 235, 0.10);
+      --accent-blue-border: rgba(37, 99, 235, 0.30);
+    }
+
+    /* Custom scrollbars & smooth transitions */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(100, 116, 139, 0.4);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(100, 116, 139, 0.7);
+    }
+    .stamp-rotate {
+      transform: rotate(-6deg);
+    }
+  

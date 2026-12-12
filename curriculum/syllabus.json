@@ -1,0 +1,644 @@
+{
+  "title": "Vidya: The Data Detective Agency",
+  "subtitle": "Zero to job-ready Data Scientist, in Python, offline and free.",
+  "phases": [
+    {
+      "id": "foundations",
+      "n": 1,
+      "title": "Phase 1 - Pure Python Foundations",
+      "blurb": "Plain Python with ZERO installs. You build every idea by hand first, so you understand it before a library hides it from you.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "stack",
+      "n": 2,
+      "title": "Phase 2 - The Professional Stack",
+      "blurb": "The libraries real data scientists use every day: NumPy, pandas and matplotlib. One-time install, then offline for good.",
+      "chapters": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "science",
+      "n": 3,
+      "title": "Phase 3 - Science and Machine Learning",
+      "blurb": "Deciding whether differences are real, and teaching machines to predict, honestly.",
+      "chapters": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "career",
+      "n": 4,
+      "title": "Phase 4 - The Final Case",
+      "blurb": "Ship it, test it, serve it, and prove you can do the job.",
+      "chapters": [
+        14
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "id": "ch01_first_clues",
+      "title": "First Clues",
+      "codename": "The Rao Mart Robbery",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "The absolute basics: how a computer stores a fact, makes a decision, repeats work, and how you find a bug.",
+      "topics": [
+        "Variables and the four core types",
+        "Arithmetic, and how operators depend on type",
+        "f-strings",
+        "if / elif / else and comparisons",
+        "for loops and the accumulator pattern",
+        "Your first functions and return",
+        "Debugging by tracing"
+      ],
+      "skills": [
+        "Reading code and predicting what it does",
+        "Finding a bug without panicking"
+      ],
+      "project": "Solve the Rao Mart robbery using code only.",
+      "briefing": {
+        "plain": "Programming is giving a very literal assistant exact instructions. This chapter covers the five things every program is made of: remembering facts (variables), knowing what kind of fact each one is (types), doing sums, making decisions (if) and repeating work (loops).",
+        "picture": "A recipe is a program. The ingredients are variables, 'if the sauce is too thick, add water' is a decision, and 'stir for each of 5 minutes' is a loop.",
+        "why": "Every line of data science, from a one-line pandas filter to a neural network, is built from exactly these pieces. People who are shaky here stay shaky everywhere.",
+        "after": "Read short programs and predict what they print, write small functions, and find a bug by tracing values instead of guessing.",
+        "words": [
+          "variable",
+          "type",
+          "f-string",
+          "if statement",
+          "loop",
+          "accumulator",
+          "function",
+          "return",
+          "debugging"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "id": "ch02_evidence_locker",
+      "title": "The Evidence Locker",
+      "codename": "Sorting the Evidence",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "How to hold many facts at once. These four containers do most of the day-to-day work in data.",
+      "topics": [
+        "Lists: index, slice, append, sort",
+        "Dictionaries: lookup, .get, counting",
+        "Sets: uniqueness, & and -",
+        "Tuples, unpacking, zip, enumerate",
+        "List and dict comprehensions"
+      ],
+      "skills": [
+        "Choosing the right container",
+        "Counting and grouping by hand"
+      ],
+      "project": "An evidence index that answers questions instantly.",
+      "briefing": {
+        "plain": "One fact goes in a variable. Many facts need a container. There are four, and each answers a different kind of question: lists (what is in position 3?), dictionaries (what is filed under 'Rao'?), sets (is this one of them?) and tuples (a sealed record).",
+        "picture": "A shelf of numbered bags (list), a filing cabinet with named folders (dictionary), a guest list at a door (set), a sealed, stamped evidence label (tuple).",
+        "why": "Counting things with a dictionary is the same idea as SQL's GROUP BY and pandas' groupby. Comprehensions are the filter-and-transform moves you will make on every dataset.",
+        "after": "Pick the right container for a job, count anything, and write a filtering, transforming comprehension in one line.",
+        "words": [
+          "list",
+          "slicing",
+          "dictionary",
+          "counting",
+          "set",
+          "tuple",
+          "zip",
+          "comprehension",
+          "mutation"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "id": "ch03_toolkit",
+      "title": "The Detective's Toolkit",
+      "codename": "Tools of the Trade",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "Writing code that other code can use. This is where logic becomes reusable.",
+      "topics": [
+        "Defaults, keyword arguments, returning several values",
+        "The mutable-default trap",
+        "sorted / min / max with key, and lambda",
+        "Boolean logic, any, all, truthiness",
+        "Boss Case: a data pipeline from small functions"
+      ],
+      "skills": [
+        "Breaking a big problem into small functions",
+        "Thinking in transformations"
+      ],
+      "project": "BOSS CASE: a case-file analyser built from small, tested functions.",
+      "briefing": {
+        "plain": "A good function is a reliable tool: one job, done the same way every time, usable without knowing its insides. This chapter makes your functions flexible, shows how to sort anything by anything, and how to combine conditions without fooling yourself.",
+        "picture": "A detective's kit: each tool does one thing well, and the cases are solved by combining them.",
+        "why": "Real analysis code is many small functions composed into a pipeline. Get the habit now and big projects stay understandable.",
+        "after": "Build a small load, clean, aggregate and report pipeline, and avoid two famous Python traps (mutable defaults and truthiness).",
+        "words": [
+          "parameter",
+          "mutable default",
+          "lambda",
+          "key function",
+          "boolean logic",
+          "truthiness",
+          "none",
+          "type conversion",
+          "group by",
+          "data pipeline"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "id": "ch04_archive",
+      "title": "The Archive",
+      "codename": "Files, Formats and Failures",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "Real data lives in files, and real files are messy. Also: how Python files connect to each other.",
+      "topics": [
+        "Reading and writing text files with `with`",
+        "The csv module",
+        "The json module and nested data",
+        "Exceptions: try/except, raise, the quarantine pattern",
+        "Modules, imports and __name__ == '__main__'"
+      ],
+      "skills": [
+        "Loading messy data safely",
+        "Structuring a project across several files"
+      ],
+      "project": "A multi-file department: cleaning in one file, statistics in another, wired together.",
+      "briefing": {
+        "plain": "Until now everything vanished when the program ended. Files make data last. You will read and write text, CSV and JSON, deal with the errors real data throws at you without crashing, and split a program across several files that import each other.",
+        "picture": "An archive room: boxes of records (files), forms in different layouts (CSV, JSON), damaged pages set aside rather than thrown away (exceptions), and departments that send each other work (modules).",
+        "why": "Every job starts with 'the data is in this file'. And every real project has many files: being able to follow an import to the right file is how you read other people's code.",
+        "after": "Load messy files safely, quarantine bad records instead of crashing, and organise and navigate a multi-file project.",
+        "words": [
+          "file",
+          "with",
+          "csv",
+          "json",
+          "exception",
+          "raise",
+          "quarantine pattern",
+          "module",
+          "__name__"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "id": "ch05_blueprints",
+      "title": "Blueprints",
+      "codename": "Objects and Order",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "Classes bundle data with the actions that belong to it. You need them to read professional code.",
+      "topics": [
+        "class, __init__, self, attributes and methods",
+        "Inheritance, super() and polymorphism",
+        "__repr__, __eq__, __hash__, __lt__",
+        "Composition and invariants",
+        "Boss Case: a system with rules that must always hold"
+      ],
+      "skills": [
+        "Reading library source code",
+        "Designing a small system"
+      ],
+      "project": "BOSS CASE: an object-oriented case-management board with fair auto-assignment.",
+      "briefing": {
+        "plain": "A class is a blueprint for a kind of thing: a Case has an id, a status and evidence, and knows how to close itself. Each case you build from it is an object with its own data. Families of classes share behaviour and change only what differs.",
+        "picture": "An architect's blueprint (the class) and the many houses built from it (objects), each with its own furniture.",
+        "why": "A pandas DataFrame is an object. A scikit-learn model is an object with fit and predict methods. Once classes click, library documentation stops looking like magic.",
+        "after": "Write classes with sensible printing and comparison, use inheritance only where it belongs, and build a small system that protects its own rules.",
+        "words": [
+          "class",
+          "object",
+          "method",
+          "self",
+          "__init__",
+          "inheritance",
+          "polymorphism",
+          "dunder method",
+          "composition",
+          "invariant"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "id": "ch06_patterns",
+      "title": "Patterns in Data",
+      "codename": "Statistics, From Scratch",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "Every statistic you will ever call in one line, built by hand first. This chapter turns a coder into an analyst.",
+      "topics": [
+        "Mean, median, mode, trimmed mean, skew",
+        "Variance, standard deviation, sample vs population",
+        "Quartiles, IQR, outliers, z-scores",
+        "Covariance, Pearson and Spearman correlation",
+        "Probability by simulation and the chi-square statistic",
+        "Linear regression, R squared, RMSE, gradient descent",
+        "Boss Case: outliers and Simpson's paradox"
+      ],
+      "skills": [
+        "Explaining a number to a non-technical person",
+        "Spotting a misleading average or correlation"
+      ],
+      "project": "BOSS CASE: overturn a pooled correlation that would have cut patrol hours.",
+      "briefing": {
+        "plain": "Statistics is a handful of honest ways to summarise data: where is the middle, how spread out is it, which values are strange, and do two things move together? You will build each one yourself, then predict with your first model: a straight line.",
+        "picture": "A detective's summary of a case file: the typical incident, the unusual ones, and the patterns that connect them, with a warning about patterns that only look like clues.",
+        "why": "Choosing the right average, spotting an outlier and refusing to confuse correlation with cause are what separate an analyst from someone who makes charts.",
+        "after": "Compute and explain the core statistics, spot when an average or a correlation misleads, and fit and judge a simple predictive model.",
+        "words": [
+          "mean",
+          "median",
+          "standard deviation",
+          "outlier",
+          "z-score",
+          "correlation",
+          "correlation vs causation",
+          "linear regression",
+          "r squared",
+          "simpson's paradox"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "id": "ch07_vault",
+      "title": "The Database Vault",
+      "codename": "SQL Without Leaving Python",
+      "phase": "foundations",
+      "status": "built",
+      "needs": [],
+      "summary": "SQL is asked in nearly every data interview. sqlite3 ships inside Python, so you learn it offline.",
+      "topics": [
+        "sqlite3: connect, CREATE, INSERT, commit",
+        "Placeholders and SQL injection",
+        "SELECT, WHERE, ORDER BY, LIMIT, aggregates",
+        "GROUP BY, HAVING, conditional aggregation",
+        "INNER and LEFT JOINs, NULL, anti-joins, orphans",
+        "CTEs and window functions (ROW_NUMBER, RANK, LAG)"
+      ],
+      "skills": [
+        "Answering business questions in SQL",
+        "Passing a SQL interview screen"
+      ],
+      "project": "BOSS CASE: seven business questions answered with CTEs and window functions.",
+      "briefing": {
+        "plain": "A database is a safe store of tables that many people use at once. SQL is the language you use to ask it questions: which rows, how many, how much per group, and how tables connect.",
+        "picture": "A records vault with a clerk who only understands very precise request forms, and who will happily follow a forged one, which is why you never let users write on the form.",
+        "why": "Most company data lives in databases, and SQL questions appear in nearly every data interview. Window functions are the step that separates basic SQL from analyst-level SQL.",
+        "after": "Build and query a database safely, join tables without losing or duplicating rows, and answer ranking, running-total and month-over-month questions.",
+        "words": [
+          "sql",
+          "database",
+          "sql injection",
+          "aggregate",
+          "group by sql",
+          "join",
+          "null",
+          "anti-join",
+          "cte",
+          "window function"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "id": "ch08_array_engine",
+      "title": "The Array Engine",
+      "codename": "NumPy",
+      "phase": "stack",
+      "status": "built",
+      "needs": [
+        "numpy"
+      ],
+      "summary": "Fast maths on whole arrays at once: the foundation under pandas, scikit-learn and PyTorch.",
+      "topics": [
+        "Arrays, dtype, vectorisation",
+        "Shapes, axes, broadcasting, reshape",
+        "Boolean masks, np.where, np.clip",
+        "NaN, missing data and sentinel values",
+        "argsort, percentile, corrcoef, polyfit, random generators",
+        "Boss Case: Chapter 6 rebuilt with no loops"
+      ],
+      "skills": [
+        "Replacing loops with array operations",
+        "Reasoning about shapes"
+      ],
+      "project": "BOSS CASE: rebuild your statistics toolkit in NumPy, with loops banned.",
+      "briefing": {
+        "plain": "NumPy does maths on a whole column of numbers in one step instead of one at a time. This chapter bans loops, so you learn to think in whole arrays: shapes, axes, and masks that pick out the values you want.",
+        "picture": "A spreadsheet column: type one formula and it fills all the way down, instantly.",
+        "why": "pandas, scikit-learn and every deep-learning library are built on NumPy. Vectorised code is 50 to 100 times faster, and it is how professional data code is written.",
+        "after": "Replace loops with array operations, reason about shapes and axes, and handle missing values deliberately rather than by accident.",
+        "words": [
+          "numpy",
+          "vectorisation",
+          "dtype",
+          "shape",
+          "axis",
+          "broadcasting",
+          "boolean mask",
+          "nan",
+          "missing data"
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "id": "ch09_spreadsheet_killer",
+      "title": "The Spreadsheet Killer",
+      "codename": "pandas",
+      "phase": "stack",
+      "status": "built",
+      "needs": [
+        "pandas"
+      ],
+      "summary": "The single most-used tool in a data scientist's day: load, clean, reshape and summarise real tables.",
+      "topics": [
+        "DataFrame, Series, columns, assign",
+        "Filtering, loc vs iloc, sort_values, nlargest, isin",
+        "Cleaning: .str, to_numeric, duplicates, fillna, Copy-on-Write",
+        "groupby, named aggregation, transform",
+        "merge with validate, anti-joins, pivot_table and melt",
+        "Dates: to_datetime, .dt, resample, rolling, shift",
+        "Boss Case: a messy grocery export with a data quality report"
+      ],
+      "skills": [
+        "Cleaning a genuinely messy dataset",
+        "Answering questions fast without a spreadsheet"
+      ],
+      "project": "BOSS CASE: clean a broken grocery-orders export and report exactly what you fixed.",
+      "briefing": {
+        "plain": "pandas gives Python a spreadsheet that thinks in columns: filter rows, add columns, group and summarise, join tables, and handle dates, each in a line. Most of this chapter is about cleaning, because most real data arrives broken.",
+        "picture": "A spreadsheet with superpowers, and with a memory of where every row came from (the index).",
+        "why": "pandas is in nearly every data job description. Cleaning and reshaping are where most of a data scientist's week actually goes.",
+        "after": "Turn a messy export into a trustworthy table with a report of what changed, and answer per-group, per-month and joined-table questions quickly.",
+        "words": [
+          "dataframe",
+          "series",
+          "pandas index",
+          "data cleaning",
+          "copy-on-write",
+          "groupby",
+          "transform",
+          "merge",
+          "wide vs long",
+          "datetime"
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "id": "ch10_storyteller",
+      "title": "The Storyteller",
+      "codename": "Visualisation and Communication",
+      "phase": "stack",
+      "status": "built",
+      "needs": [
+        "matplotlib",
+        "pandas"
+      ],
+      "summary": "A finding nobody understands is worth nothing. Charts are an argument, not decoration.",
+      "topics": [
+        "Figure and axes, line charts, legends, savefig",
+        "Choosing the chart: bar, histogram, scatter",
+        "Honest charts: zero baselines, units, data labels, highlighting, annotation",
+        "Boss Case: a four-panel report with a computed headline"
+      ],
+      "skills": [
+        "Making a chart a manager understands in five seconds",
+        "Honest visualisation"
+      ],
+      "project": "BOSS CASE: one figure that explains why sales dropped.",
+      "briefing": {
+        "plain": "A chart answers one question at a glance. You will draw the four essential chart types, pick the right one for each question, and design them so they are honest and impossible to misread.",
+        "picture": "A detective's evidence board: the right photo, pinned in the right place, with an arrow pointing at the clue.",
+        "why": "Decisions are made by people looking at your charts for ten seconds. If the point is not obvious, the analysis did not happen.",
+        "after": "Produce clean, labelled, honest charts and a multi-panel report whose headline states the finding.",
+        "words": [
+          "matplotlib",
+          "figure",
+          "axes",
+          "chart choice",
+          "histogram",
+          "scatter plot",
+          "truncated axis",
+          "highlighting",
+          "storytelling"
+        ]
+      }
+    },
+    {
+      "n": 11,
+      "id": "ch11_scientist",
+      "title": "The Scientist",
+      "codename": "Inference and Experiments",
+      "phase": "science",
+      "status": "built",
+      "needs": [
+        "numpy",
+        "scipy",
+        "pandas"
+      ],
+      "summary": "Deciding whether a difference is real or just noise. This is what separates a data scientist from a chart-maker.",
+      "topics": [
+        "Sampling distributions, standard error, the Central Limit Theorem",
+        "Confidence intervals: t-based, for proportions, by bootstrap",
+        "Hypothesis tests, p-values, Welch's t-test",
+        "Permutation tests and effect size",
+        "A/B tests: lift, two-proportion z-test, power and sample size",
+        "Boss Case: SRM checks, guardrails, Bonferroni and the cost of peeking"
+      ],
+      "skills": [
+        "Designing a valid experiment",
+        "Saying 'we cannot conclude that', with evidence"
+      ],
+      "project": "BOSS CASE: the experiment memo that decides whether B ships.",
+      "briefing": {
+        "plain": "Any two numbers differ a little by luck. This chapter is about telling luck from a real effect: how sure you can be (intervals), how surprising a difference is (p-values), how big it is (effect size), and how to run a fair experiment.",
+        "picture": "A coin lands heads 9 times out of 10. Is it rigged, or was that just luck? Statistics turns that hunch into a number.",
+        "why": "Companies run experiments constantly. Knowing when NOT to believe a result saves real money, and it comes up in almost every interview.",
+        "after": "Quote results with honest uncertainty, test whether differences are real, size an A/B test before it starts, and avoid peeking and multiple-testing traps.",
+        "words": [
+          "standard error",
+          "confidence interval",
+          "bootstrap",
+          "hypothesis test",
+          "p-value",
+          "effect size",
+          "a/b test",
+          "statistical power",
+          "multiple comparisons",
+          "peeking"
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "id": "ch12_predictor",
+      "title": "The Predictor",
+      "codename": "Supervised Machine Learning",
+      "phase": "science",
+      "status": "built",
+      "needs": [
+        "sklearn",
+        "pandas",
+        "numpy"
+      ],
+      "summary": "Teaching a machine to predict, and judging it honestly on data it has never seen.",
+      "topics": [
+        "train/test split, baselines, LinearRegression, MAE/RMSE/R squared",
+        "Classification: logistic regression, confusion matrix, precision, recall, thresholds",
+        "Decision trees, overfitting, random forests, feature importance",
+        "Cross-validation, GridSearchCV, and data leakage",
+        "Pipelines, ColumnTransformer, one-hot encoding",
+        "Imbalanced data, class weights, ROC AUC, cost-based thresholds",
+        "Boss Case: demand forecasting with lag features and a 'perfect' leaky model"
+      ],
+      "skills": [
+        "Building a model that works on unseen data",
+        "Picking the metric that matches the business goal"
+      ],
+      "project": "BOSS CASE: forecast weekly grocery demand, beat 'same as last week', and catch a leak.",
+      "briefing": {
+        "plain": "Machine learning means learning a rule from examples where you know the answer, then applying it to new examples. The hard part is not fitting a model; it is proving it will work on data it has never seen.",
+        "picture": "A student who memorises past papers looks brilliant until the real exam. A train/test split is the real exam.",
+        "why": "This is the core of most data science job descriptions: predicting churn, demand, fraud and risk, honestly evaluated and safely deployable.",
+        "after": "Build scikit-learn pipelines, choose metrics that match the business, cross-validate, tune, and recognise leakage and overfitting before they reach production.",
+        "words": [
+          "machine learning",
+          "train/test split",
+          "baseline",
+          "overfitting",
+          "confusion matrix",
+          "precision",
+          "recall",
+          "roc auc",
+          "cross-validation",
+          "data leakage",
+          "pipeline",
+          "one-hot encoding"
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "id": "ch13_explorer",
+      "title": "The Explorer",
+      "codename": "Unsupervised Learning and Time",
+      "phase": "science",
+      "status": "built",
+      "needs": [
+        "sklearn",
+        "numpy",
+        "pandas"
+      ],
+      "summary": "Finding structure when nobody gave you labels, and forecasting things that move through time.",
+      "topics": [
+        "k-means, built by hand, and the elbow",
+        "Scaling, silhouette scores, segment profiles",
+        "PCA, explained variance, reconstruction, SVD",
+        "Naive, seasonal naive, moving average, exponential smoothing, backtesting",
+        "Boss Case: segment by behaviour, then forecast each segment"
+      ],
+      "skills": [
+        "Customer segmentation",
+        "Forecasting without fooling yourself"
+      ],
+      "project": "BOSS CASE: find the growing, steady and fading customers and forecast each group.",
+      "briefing": {
+        "plain": "Sometimes there is no answer key. Clustering finds natural groups, PCA finds the few directions that matter in wide data, and time-series methods forecast what comes next, judged only on the future.",
+        "picture": "Sorting a pile of unlabelled photos into piles that 'look alike', then noticing that one pile keeps growing.",
+        "why": "Customer segmentation and demand forecasting are two of the most common real projects in retail, and both start without labels.",
+        "after": "Segment customers sensibly and describe the segments in plain words, reduce dimensions knowing what you lose, and pick forecasting methods by honest backtests.",
+        "words": [
+          "unsupervised learning",
+          "k-means",
+          "silhouette score",
+          "scaling",
+          "segmentation",
+          "pca",
+          "time series",
+          "naive forecast",
+          "exponential smoothing",
+          "backtesting"
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "id": "ch14_final_case",
+      "title": "The Final Case",
+      "codename": "Ship It and Get Hired",
+      "phase": "career",
+      "status": "built",
+      "needs": [
+        "sklearn",
+        "pandas",
+        "joblib"
+      ],
+      "summary": "A model in a notebook helps nobody. Save it, version it, serve it, test it, and defend it in an interview.",
+      "topics": [
+        "Saving models with joblib, model cards, versioning, schema checks",
+        "A JSON prediction service: validation, status codes, batches, logging",
+        "Writing tests that catch real bugs (mutation testing)",
+        "Interview drills: Big-O, hash maps, sliding windows, recursion",
+        "The Capstone: an end-to-end churn project"
+      ],
+      "skills": [
+        "Shipping",
+        "Interviewing"
+      ],
+      "project": "THE CAPSTONE: clean, model, evaluate, save, serve and report, end to end.",
+      "briefing": {
+        "plain": "The last mile: making your work usable by other people and other programs. Save models so they can be trusted later, wrap them in a service that survives bad input, prove your code with tests, and practise explaining all of it under interview pressure.",
+        "picture": "Not just solving the case, but writing it up so a court, and the next detective, can rely on it.",
+        "why": "Hiring managers look for people who can finish: a public project with a clear README, a saved model, tests and a working API is worth more than any certificate.",
+        "after": "Ship a versioned model with a card, serve predictions safely, write tests that genuinely catch bugs, and walk an interviewer through an end-to-end project.",
+        "words": [
+          "model persistence",
+          "model card",
+          "versioning",
+          "api",
+          "input validation",
+          "status codes",
+          "testing",
+          "mutation testing",
+          "big-o",
+          "recursion"
+        ]
+      }
+    }
+  ]
+}
