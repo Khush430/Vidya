@@ -6,6 +6,7 @@ import { ToastContainer, ToastMessage } from './components/Toast';
 import { DashboardView } from './views/DashboardView';
 import { SyllabusView } from './views/SyllabusView';
 import { CaseView } from './views/CaseView';
+import { PlayView } from './views/PlayView';
 import { ReviewsView } from './views/ReviewsView';
 import { StatsView } from './views/StatsView';
 import { BadgesView } from './views/BadgesView';
@@ -112,6 +113,12 @@ export default function App() {
     caseMatchId = route.replace('#/case/', '');
   }
 
+  // Game mode: #/play/54_yes_or_no
+  let playMatchId: string | null = null;
+  if (route.startsWith('#/play/')) {
+    playMatchId = route.replace('#/play/', '');
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-agency-950 text-ink-primary transition-colors duration-200">
       {/* Top Header */}
@@ -127,7 +134,14 @@ export default function App() {
 
       {/* Main View Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
-        {caseMatchId ? (
+        {playMatchId ? (
+          <PlayView
+            caseId={playMatchId}
+            onRefreshState={refreshState}
+            onNavigate={navigate}
+            onShowToast={showToast}
+          />
+        ) : caseMatchId ? (
           <CaseView
             caseId={caseMatchId}
             onRefreshState={refreshState}

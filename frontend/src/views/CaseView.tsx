@@ -275,6 +275,13 @@ export const CaseView: React.FC<CaseViewProps> = ({
         {/* Action Controls */}
         <div className="flex items-center gap-2">
           <button
+            onClick={() => onNavigate(`#/play/${caseData.id}`)}
+            className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold transition-colors shadow-md active:scale-95"
+            title="Play this case in game mode"
+          >
+            <span>▶ Play mode</span>
+          </button>
+          <button
             onClick={handleRequestHint}
             disabled={hintLoading}
             className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-agency-850 hover:bg-agency-800 text-amber-700 dark:text-amber-300 border border-agency-700 text-xs font-mono font-bold transition-colors shadow-sm"

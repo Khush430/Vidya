@@ -87,13 +87,21 @@ export const DashboardView: React.FC<DashboardViewProps> = ({ state, onNavigate 
               </p>
             </div>
 
-            <button
-              onClick={() => onNavigate(`#/case/${state.current_id}`)}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm tracking-wide shadow-md active:scale-95 transition-all duration-150 whitespace-nowrap"
-            >
-              <span>Inspect Crime Scene</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
+            <div className="flex flex-col gap-2">
+              <button
+                onClick={() => onNavigate(`#/play/${state.current_id}`)}
+                className="vdy-glow inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-base tracking-wide shadow-lg active:scale-95 transition-all duration-150 whitespace-nowrap"
+              >
+                <span>▶ Play mission</span>
+              </button>
+              <button
+                onClick={() => onNavigate(`#/case/${state.current_id}`)}
+                className="inline-flex items-center justify-center gap-2 px-6 py-2 rounded-xl bg-agency-800 hover:bg-agency-700 text-ink-secondary font-semibold text-xs tracking-wide border border-agency-700 active:scale-95 transition-all whitespace-nowrap"
+              >
+                <span>Classic case file</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </button>
+            </div>
           </div>
         </div>
       ) : (

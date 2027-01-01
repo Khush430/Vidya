@@ -174,20 +174,26 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
         </div>
       </div>
 
-      {/* Editor Body with line numbers */}
-      <div className="relative flex-1 flex overflow-hidden font-mono text-sm leading-6 bg-agency-paper">
+      {/* Editor Body with line numbers.
+          One shared scroller: the gutter and the textarea scroll together, so the
+          numbers always line up. The textarea is sized to its content (24px per
+          line, matching leading-6) instead of `h-full` — `height:100%` cannot
+          resolve against a min-height parent, which used to collapse the editor
+          to a ~64px window showing only three lines of a 34-line mission. */}
+      <div className="relative flex-1 flex overflow-auto min-h-[340px] max-h-[62vh] font-mono text-sm leading-6 bg-agency-paper">
         {/* Line Numbers */}
         <div
           aria-hidden="true"
-          className="w-12 py-3 pr-3 text-right bg-agency-850/70 text-ink-subtle select-none border-r border-agency-700 font-mono text-xs"
+          className="sticky left-0 z-10 w-12 shrink-0 py-3 pr-3 text-right bg-agency-850/70 text-ink-subtle select-none border-r border-agency-700 font-mono text-xs"
+          style={{ height: `${lineCount * 24 + 24}px` }}
         >
           {Array.from({ length: lineCount }).map((_, i) => (
-            <div key={i}>{i + 1}</div>
+            <div key={i} className="h-6 leading-6">{i + 1}</div>
           ))}
         </div>
 
         {/* Text Area */}
-        <div className="relative flex-1 h-full">
+        <div className="relative flex-1">
           <textarea
             value={editorContent}
             onChange={handleChange}
@@ -200,7 +206,8 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
             placeholder={
               isCurrentReadonly ? '# Read-only evidence file' : '# Write your solution here...'
             }
-            className={`w-full h-full p-3 font-mono text-xs sm:text-sm bg-transparent resize-none focus:outline-none text-ink-primary selection:bg-amber-500/25 ${
+            style={{ height: `${lineCount * 24 + 24}px` }}
+            className={`block w-full overflow-hidden p-3 font-mono text-xs sm:text-sm leading-6 bg-transparent resize-none focus:outline-none text-ink-primary selection:bg-amber-500/25 ${
               isCurrentReadonly ? 'opacity-80 text-ink-secondary cursor-default' : ''
             }`}
           />
