@@ -19,6 +19,8 @@ import { ThresholdLab } from '../components/game/ThresholdLab';
 import { DepthLab } from '../components/game/DepthLab';
 import { LeakLab } from '../components/game/LeakLab';
 import { CostLab } from '../components/game/CostLab';
+import { KMeansLab } from '../components/game/KMeansLab';
+import { PcaLab } from '../components/game/PcaLab';
 import {
   Confetti, XpBurst, Mascot, Mood, Typewriter, StageProgress, GameButton, MetricBar,
 } from '../components/game/GameKit';
@@ -329,10 +331,22 @@ const LAB_COPY = {
     sayIdle: 'A missed fraud is £500. A blocked card is £20. Find the cheapest line.',
     sayDone: 'You optimised money, not a percentage. That\u2019s the job.',
   },
+  kmeans: {
+    title: '📍 The Clustering Lab',
+    sub: 'Two rules, repeated until nothing moves. No labels, no answer key.',
+    sayIdle: 'Assign, then move. Step it and watch the inertia fall.',
+    sayDone: 'It found the three groups with nobody telling it the answer.',
+  },
+  pca: {
+    title: '🗜️ The Compression Lab',
+    sub: '64 pixels in. How few numbers can you keep and still read the digit?',
+    sayIdle: 'Drag it down until the digit dies. Then bring it back.',
+    sayDone: 'A quarter of the numbers, all of the meaning.',
+  },
 } as const;
 
 const LabStage: React.FC<{
-  kind: 'threshold' | 'depth' | 'leak' | 'cost';
+  kind: 'threshold' | 'depth' | 'leak' | 'cost' | 'kmeans' | 'pca';
   fireConfetti: () => void;
   onContinue: () => void;
 }> = ({ kind, fireConfetti, onContinue }) => {
@@ -353,6 +367,8 @@ const LabStage: React.FC<{
       {kind === 'depth' && <DepthLab solved={solved} onSolved={onSolved} onContinue={onContinue} />}
       {kind === 'leak' && <LeakLab solved={solved} onSolved={onSolved} onContinue={onContinue} />}
       {kind === 'cost' && <CostLab solved={solved} onSolved={onSolved} onContinue={onContinue} />}
+      {kind === 'kmeans' && <KMeansLab solved={solved} onSolved={onSolved} onContinue={onContinue} />}
+      {kind === 'pca' && <PcaLab solved={solved} onSolved={onSolved} onContinue={onContinue} />}
     </div>
   );
 };

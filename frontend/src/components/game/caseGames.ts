@@ -60,7 +60,7 @@ export interface PredictChip {
 
 export interface CaseGame {
   /** Which interactive lab to run, if any. */
-  lab?: 'threshold' | 'depth' | 'leak' | 'cost';
+  lab?: 'threshold' | 'depth' | 'leak' | 'cost' | 'kmeans' | 'pca';
   /** Closing line on the victory screen. Falls back to generic copy. */
   victoryLine?: string;
   /** Tappable answers for the predict round instead of a text box. */
@@ -646,6 +646,421 @@ const CASE_59: CaseGame = {
   },
 };
 
+/* ===================================== Case 60 — k-means by hand (chapter 13)
+ * Measured by tools/export_ch13_labs.py on the case's own make_blobs(300,
+ * centers=3, cluster_std=0.6, random_state=4):
+ *   inertia by k: 1→7373.7  2→815.1  3→203.7  4→174.6  5→150.0  6→126.5
+ *                 7→111.0   8→97.4      (elbow at k=3; drop 611.4 then 29.1)
+ *   hand-written Lloyd at k=3 → inertia 203.7, identical to sklearn's
+ *   ARI against the true blob labels at k=3 → 1.0 (exact recovery)
+ *   4 of 12 random starts converged to a local optimum at 792.3 instead
+ */
+const CASE_60: CaseGame = {
+  lab: 'kmeans',
+  victoryLine:
+    'You ran the whole algorithm by hand — assign, move, repeat — and it recovered all three groups with nobody supplying an answer key (ARI 1.0). You also saw it fail: 4 of 12 random starts settled at inertia 792.3 instead of 203.7. That single fact is why n_init exists.',
+  compare: {
+    heading: 'Same algorithm, four ways to get it wrong',
+    sub: '300 incident locations, three real hotspots, and no labels anywhere. Inertia always falls as k rises, so the lowest score can never be the answer.',
+    contenders: [
+      {
+        id: 'k2',
+        name: 'k = 2',
+        emoji: '✌️',
+        blurb: 'Before the elbow. Two patrol bases for three hotspots.',
+        metrics: [
+          { label: 'Inertia', display: '815.1', pct: 100, tone: 'rose' },
+          { label: 'Recovers the real groups', display: 'No', pct: 0, tone: 'rose' },
+          { label: 'Stable across restarts', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: false,
+        verdict:
+          'Two labels cannot describe three groups, so it has to fuse two real hotspots into one. The giveaway is the inertia curve: going from k=2 to k=3 saves 611.4, far more than any later step. Structure is still being left on the table.',
+      },
+      {
+        id: 'k3',
+        name: 'k = 3, several starts',
+        emoji: '📍',
+        blurb: 'The elbow, run n_init times and keeping the best.',
+        metrics: [
+          { label: 'Inertia', display: '203.7', pct: 25, tone: 'emerald' },
+          { label: 'Recovers the real groups', display: 'Exactly (ARI 1.0)', pct: 100, tone: 'emerald' },
+          { label: 'Stable across restarts', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: true,
+        verdict:
+          'The bend in the curve, and the one that matches reality perfectly. Your hand-written loop reaches exactly the same inertia as sklearn — because it is the same two rules. Keeping the best of several starts is what makes it reliable rather than lucky.',
+      },
+      {
+        id: 'k8',
+        name: 'k = 8 (lowest inertia)',
+        emoji: '🔢',
+        blurb: 'Chasing the best score on the metric you were given.',
+        badge: 'LOWEST INERTIA OF ALL',
+        metrics: [
+          { label: 'Inertia', display: '97.4', pct: 12, tone: 'rose' },
+          { label: 'Recovers the real groups', display: 'No', pct: 0, tone: 'rose' },
+          { label: 'Stable across restarts', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: false,
+        verdict:
+          'It wins on inertia and it is wrong, which is the entire trap. Inertia falls monotonically with k and hits exactly 0 when every point is its own cluster, so "lowest inertia" is not a choice, it is a countdown. k=8 has to slice the three real hotspots into arbitrary fragments to get there.',
+      },
+      {
+        id: 'single',
+        name: 'k = 3, one random start',
+        emoji: '🎲',
+        blurb: 'Right k, right code, n_init=1. Roll the dice.',
+        metrics: [
+          { label: 'Inertia', display: '203.7 or 792.3', pct: 97, tone: 'rose' },
+          { label: 'Recovers the real groups', display: 'Sometimes', pct: 33, tone: 'rose' },
+          { label: 'Stable across restarts', display: 'No — 4 of 12 stuck', pct: 0, tone: 'rose' },
+        ],
+        ship: false,
+        verdict:
+          'Correct k, correct algorithm, and it still failed 4 times out of 12 — landing at 792.3 by splitting one hotspot and merging the other two. k-means only ever guarantees a LOCAL optimum. Run it several times (n_init) or start it cleverly (k-means++); never trust a single run.',
+      },
+    ],
+    lesson:
+      'Unsupervised means nobody checks your work. Inertia cannot pick k for you because it always prefers more clusters, and a single run cannot be trusted because the answer depends on where you happened to start.',
+    ctaLabel: 'Now build it →',
+  },
+};
+
+/* =============================== Case 61 — customer segments (chapter 13)
+ * Measured by tools/export_ch13_labs.py on the case's own shoppers:
+ *   feature ranges: visits 0.9–21.1, basket £10.0–£124.1, fresh 0.161–0.894
+ *   unscaled k=4 → ARI 0.607, silhouette 0.711
+ *   scaled   k=4 → ARI 0.972, silhouette 0.727
+ *   silhouette by k (scaled): 2→0.531  3→0.655  4→0.727  5→0.660  6→0.573
+ *   scaled k=2 → ARI 0.332
+ */
+const CASE_61: CaseGame = {
+  victoryLine:
+    'Scaling moved ARI from 0.607 to 0.972 — the same algorithm on the same shoppers, simply given a fair fight between pounds and proportions. And the silhouette score picked k=4 on its own, without ever being shown the answer.',
+  // "With no scaling, which feature will dominate the clusters? (basket / fresh)"
+  predictChips: [
+    { value: 'basket', label: 'Basket size (£)' },
+    { value: 'fresh', label: 'Fresh share (0–1)' },
+  ],
+  compare: {
+    heading: 'Four segmentations of the same shoppers',
+    sub: 'Three features on wildly different scales: visits 0.9–21.1, basket £10–£124, fresh share 0.16–0.89. k-means measures straight-line distance and does not know that one of those is money.',
+    contenders: [
+      {
+        id: 'unscaled',
+        name: 'Straight into k-means',
+        emoji: '🥴',
+        blurb: 'Raw numbers, k=4, no preprocessing at all.',
+        metrics: [
+          { label: 'Matches the real segments (ARI)', display: '0.607', pct: 61, tone: 'rose' },
+          { label: 'Silhouette', display: '0.711', pct: 71, tone: 'amber' },
+          { label: 'Treats features fairly', display: 'No', pct: 0, tone: 'rose' },
+        ],
+        ship: false,
+        verdict:
+          'A £50 gap in basket size swamps a 0.5 gap in fresh share, so distance is very nearly "how much did they spend" and the fresh-food lovers dissolve into other groups. Note the silhouette is still 0.711 — the clusters look tidy, they are just tidy around the wrong thing.',
+      },
+      {
+        id: 'scaled',
+        name: 'StandardScaler → k-means, k=4',
+        emoji: '⚖️',
+        blurb: 'A pipeline, so the scaler is fitted inside the fold.',
+        metrics: [
+          { label: 'Matches the real segments (ARI)', display: '0.972', pct: 97, tone: 'emerald' },
+          { label: 'Silhouette', display: '0.727', pct: 73, tone: 'emerald' },
+          { label: 'Treats features fairly', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: true,
+        verdict:
+          'ARI 0.972 — nearly the true segments, recovered with no labels whatsoever. One line of preprocessing moved it from 0.607 to 0.972 while barely touching the silhouette, which tells you the problem was never that the clusters were messy. It was that they were about the wrong feature.',
+      },
+      {
+        id: 'k2',
+        name: 'Scaled, but k = 2',
+        emoji: '🪓',
+        blurb: 'Right preprocessing, k picked by instinct.',
+        metrics: [
+          { label: 'Matches the real segments (ARI)', display: '0.332', pct: 33, tone: 'rose' },
+          { label: 'Silhouette', display: '0.531', pct: 53, tone: 'rose' },
+          { label: 'Treats features fairly', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: false,
+        verdict:
+          'Worse than not scaling at all (0.332 vs 0.607) — the right preprocessing cannot rescue the wrong k. And the silhouette says so in advance: 0.531 at k=2 against 0.727 at k=4. You did not need the labels to know this was wrong.',
+      },
+      {
+        id: 'silhouette',
+        name: 'Scaled, k chosen by silhouette',
+        emoji: '📐',
+        blurb: 'Sweep k=2…6, keep the highest silhouette.',
+        metrics: [
+          { label: 'Matches the real segments (ARI)', display: '0.972', pct: 97, tone: 'emerald' },
+          { label: 'Silhouette', display: '0.727 (best of the sweep)', pct: 73, tone: 'emerald' },
+          { label: 'Treats features fairly', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: false,
+        acceptable: true,
+        verdict:
+          'Identical result, arrived at honestly: the sweep gives 0.531, 0.655, 0.727, 0.660, 0.573 for k=2…6 and lands on 4 by itself. This is what you should actually do in production, where nobody hands you the number. It is not marked as the answer only because the mission asks for k=4 directly.',
+      },
+    ],
+    lesson:
+      'Any method that measures distance — k-means, k-nearest-neighbours — is really measuring whatever feature has the biggest numbers until you scale. And unlike inertia, the silhouette score can genuinely choose k for you, because it does not automatically improve as k grows.',
+    ctaLabel: 'Now build it →',
+  },
+};
+
+/* ============================== Case 62 — squeezing dimensions (chapter 13)
+ * Measured by tools/export_ch13_labs.py on sklearn's 8x8 digits (64 pixels):
+ *   first five explained-variance ratios: 0.149, 0.136, 0.118, 0.084, 0.058
+ *   17 components reach 85% of the variance; 29 reach 95%
+ *   reconstruction MSE: 1→15.978  2→13.421  4→9.628  8→6.122
+ *                      16→2.827  21→1.817  32→0.632  64→0.0
+ */
+const CASE_62: CaseGame = {
+  lab: 'pca',
+  victoryLine:
+    'You watched two digits dissolve into grey at one component and come back sharp at sixteen. 17 of 64 numbers hold 85% of everything these images contain — PCA did not choose better pixels, it built better axes.',
+  compare: {
+    heading: 'How many of the 64 do you keep?',
+    sub: 'Every image is 64 pixels. The first component alone carries 14.9% of the variance; the last few carry almost nothing. Where do you cut?',
+    contenders: [
+      {
+        id: 'two',
+        name: 'Keep 2 (for the plot)',
+        emoji: '🖼️',
+        blurb: 'The two components you can draw on a scatter plot.',
+        metrics: [
+          { label: 'Variance kept', display: '28.5%', pct: 29, tone: 'rose' },
+          { label: 'Reconstruction error', display: '13.421', pct: 84, tone: 'rose' },
+          { label: 'Numbers per image', display: '2 of 64', pct: 3, tone: 'emerald' },
+        ],
+        ship: false,
+        acceptable: true,
+        verdict:
+          'Perfect for a picture, useless as a representation — the digits come back as indistinguishable smudges. Two components is a visualisation choice, not a compression choice, and it is completely legitimate as long as you never pretend the other 71.5% was noise.',
+      },
+      {
+        id: 'n85',
+        name: 'Keep 17 (85% of variance)',
+        emoji: '🗜️',
+        blurb: 'Cut where the curve flattens out.',
+        metrics: [
+          { label: 'Variance kept', display: '85%', pct: 85, tone: 'emerald' },
+          { label: 'Reconstruction error', display: '2.83 at 16 comp', pct: 18, tone: 'emerald' },
+          { label: 'Numbers per image', display: '17 of 64', pct: 27, tone: 'emerald' },
+        ],
+        ship: true,
+        verdict:
+          'A 73% cut in storage, and the digits are still plainly readable. This is the honest sweet spot: enough components that the thing you care about survives, few enough that the long tail of near-empty directions is gone.',
+      },
+      {
+        id: 'all',
+        name: 'Keep all 64',
+        emoji: '📦',
+        blurb: 'No compression. Why throw anything away?',
+        metrics: [
+          { label: 'Variance kept', display: '100%', pct: 100, tone: 'emerald' },
+          { label: 'Reconstruction error', display: '0.0', pct: 0, tone: 'emerald' },
+          { label: 'Numbers per image', display: '64 of 64', pct: 100, tone: 'rose' },
+        ],
+        ship: false,
+        verdict:
+          'Zero error, zero benefit — a rotation of the original data and nothing more. The reason to drop components is not that error is good; it is that the trailing directions are mostly sensor noise, and models fed fewer, denser features train faster and overfit less.',
+      },
+      {
+        id: 'unscaled',
+        name: 'PCA on unscaled mixed units',
+        emoji: '⚠️',
+        blurb: 'Run it on features measured in pounds, years and shares.',
+        metrics: [
+          { label: 'Variance kept', display: 'Meaningless', pct: 0, tone: 'rose' },
+          { label: 'Reconstruction error', display: '—', pct: 0, tone: 'rose' },
+          { label: 'Numbers per image', display: '—', pct: 0, tone: 'rose' },
+        ],
+        ship: false,
+        verdict:
+          'Not a problem here — all 64 pixels share one 0–16 scale — but the trap that ruins PCA everywhere else. PCA maximises variance, and variance has units, so a column in pounds will claim the first component purely for being numerically large. On mixed units, always scale first. Same lesson as case 61, different algorithm.',
+      },
+    ],
+    lesson:
+      'PCA answers "which directions does this data actually vary in?" — not "which columns matter?". You keep components until the variance curve flattens, and the number you keep is a decision about the job, not a number the algorithm hands you.',
+    ctaLabel: 'Now build it →',
+  },
+};
+
+/* ============================= Case 63 — forecasting basics (chapter 13)
+ * Measured by tools/export_ch13_labs.py on the case's own series:
+ *   140 days, mean 230.1, weekly pattern [0, -10, -5, 0, +15, +40, +30]
+ *   rolling backtest, horizon 7, 4 folds, MAE:
+ *     seasonal naive 6.8 | moving average 15.5 | exp. smoothing 18.0 | naive 23.4
+ */
+const CASE_63: CaseGame = {
+  victoryLine:
+    'The simplest method won outright: seasonal naive, MAE 6.8, against 15.5 for a moving average and 23.4 for plain naive. Copying last Saturday beat every kind of averaging, because averaging is exactly what destroys a weekly rhythm.',
+  // "'Seasonal naive' forecasts next Saturday using... (yesterday / last Saturday)"
+  predictChips: [
+    { value: 'yesterday', label: 'Yesterday' },
+    { value: 'last Saturday', label: 'Last Saturday' },
+  ],
+  compare: {
+    heading: 'Four forecasts, backtested properly',
+    sub: '140 days averaging 230 units, with a strong weekly rhythm — weekends run about +40 and +30, Mondays about −10. Scored by rolling backtest: 4 folds, each forecasting 7 unseen days.',
+    contenders: [
+      {
+        id: 'naive',
+        name: 'Naive (copy yesterday)',
+        emoji: '📋',
+        blurb: 'Tomorrow will be the same as today.',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '23.4', pct: 100, tone: 'rose' },
+          { label: 'Respects the weekly rhythm', display: 'No', pct: 0, tone: 'rose' },
+          { label: 'Complexity', display: 'None', pct: 5, tone: 'emerald' },
+        ],
+        ship: false,
+        verdict:
+          'The right baseline for a series with no pattern, and the wrong one here. It predicts Saturday from Friday, so it is wrong by the whole size of the weekend bump every single week — which is most of its 23.4.',
+      },
+      {
+        id: 'seasonal',
+        name: 'Seasonal naive (copy last week)',
+        emoji: '📅',
+        blurb: 'Next Saturday = last Saturday.',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '6.8', pct: 29, tone: 'emerald' },
+          { label: 'Respects the weekly rhythm', display: 'Yes', pct: 100, tone: 'emerald' },
+          { label: 'Complexity', display: 'None', pct: 5, tone: 'emerald' },
+        ],
+        ship: true,
+        verdict:
+          'Less than a third of the error of the next best method, with no parameters and no fitting. When a series has a strong, stable season, this is the bar every fancy model has to clear — and most never do. If you only remember one forecasting method, remember this one.',
+      },
+      {
+        id: 'ma',
+        name: 'Moving average',
+        emoji: '〰️',
+        blurb: 'Predict the mean of the last few days.',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '15.5', pct: 66, tone: 'amber' },
+          { label: 'Respects the weekly rhythm', display: 'No — it erases it', pct: 0, tone: 'rose' },
+          { label: 'Complexity', display: 'One window', pct: 20, tone: 'emerald' },
+        ],
+        ship: false,
+        verdict:
+          'Better than naive because it ignores day-to-day noise, but it predicts roughly the same number every day — so it is low on weekends and high on Mondays, forever. Smoothing is the opposite of what a seasonal series needs.',
+      },
+      {
+        id: 'ses',
+        name: 'Exponential smoothing',
+        emoji: '📉',
+        blurb: 'A weighted average, recent days counting most.',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '18.0', pct: 77, tone: 'rose' },
+          { label: 'Respects the weekly rhythm', display: 'No', pct: 0, tone: 'rose' },
+          { label: 'Complexity', display: 'A tuned alpha', pct: 40, tone: 'amber' },
+        ],
+        ship: false,
+        verdict:
+          'The most sophisticated method here and the second worst — worse than a plain moving average. Weighting recent days more heavily makes it chase the weekend up and then carry that high level into Monday. Sophistication aimed at the wrong structure costs you accuracy.',
+      },
+    ],
+    lesson:
+      'Match the method to the structure, not to its reputation. Everything that averages is fighting the weekly pattern; the one method that copies it wins by a factor of two. And none of this is visible without a rolling backtest — you must score on days the method has never seen.',
+    ctaLabel: 'Now build it →',
+  },
+};
+
+/* ========================= Case 64 — BOSS: segment, then forecast (ch. 13)
+ * Measured by tools/export_ch13_labs.py on the case's own 300 x 26 spend table
+ * (100 steady, 100 growing, 100 fading):
+ *   forecasting ALL 300 blended:   naive 489.1 | moving average 483.3
+ *   per-segment MA(4), summed:     483.3   <- IDENTICAL to blended MA(4),
+ *     and it must be: a moving average is LINEAR, so MA(a+b+c) = MA(a)+MA(b)+MA(c).
+ *     Splitting alone buys exactly nothing. Do not repeat the premise that it does.
+ *   blended linear trend:          424.0
+ *   per-segment, method CHOSEN per segment: 408.6
+ *   segmenting on SCALE-FREE shape: purity 0.997, sizes [99, 101, 100]
+ *   segmenting on RAW spend:        purity 0.773, sizes [120, 128, 52]
+ */
+const CASE_64: CaseGame = {
+  victoryLine:
+    'You found something the brief got wrong: splitting the customers up changed nothing on its own (483.3 either way, because a moving average is linear). The gain came from letting each segment pick its own method — 408.6 — and most of that was simply using a trend model at all.',
+  // "Should a 'behaviour' segmentation put them in the SAME segment? (yes / no)"
+  predictChips: [
+    { value: 'yes', label: 'Yes — same behaviour' },
+    { value: 'no', label: 'No — different size' },
+  ],
+  compare: {
+    heading: 'Segment, then forecast — but which part actually pays?',
+    sub: '300 customers over 26 weeks: 100 steady, 100 growing, 100 fading. The brief says blending them produces a meaningless average. Let us check that.',
+    contenders: [
+      {
+        id: 'blended-ma',
+        name: 'Blend everyone, moving average',
+        emoji: '🥣',
+        blurb: 'Sum all 300, forecast the total with MA(4).',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '483.3', pct: 100, tone: 'amber' },
+          { label: 'Per-segment answers', display: 'No', pct: 0, tone: 'rose' },
+          { label: 'Segments on behaviour', display: 'n/a', pct: 0, tone: 'amber' },
+        ],
+        ship: false,
+        acceptable: true,
+        verdict:
+          'The "naive" approach the brief warns about — and it is not as naive as advertised. It already beats copying last week (489.1). Hold on to 483.3: it is the number the next contender has to beat.',
+      },
+      {
+        id: 'segment-same',
+        name: 'Segment, then same method everywhere',
+        emoji: '🪞',
+        blurb: 'Split into three, MA(4) each, add the forecasts up.',
+        badge: 'IDENTICAL TO BLENDING — 483.3',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '483.3', pct: 100, tone: 'rose' },
+          { label: 'Per-segment answers', display: 'Yes', pct: 100, tone: 'emerald' },
+          { label: 'Segments on behaviour', display: 'Yes', pct: 100, tone: 'emerald' },
+        ],
+        ship: false,
+        verdict:
+          'Exactly the same error, to the decimal — and it could not have been otherwise. A moving average is a LINEAR operation, so MA(a+b+c) = MA(a)+MA(b)+MA(c). Splitting the data and re-adding the forecasts is arithmetic you already did. Segmentation by itself buys nothing for the total; it only buys you per-segment answers, which may well be what marketing wanted.',
+      },
+      {
+        id: 'blended-trend',
+        name: 'Blend everyone, linear trend',
+        emoji: '📈',
+        blurb: 'No segmentation. Just use a method that handles drift.',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '424.0', pct: 88, tone: 'emerald' },
+          { label: 'Per-segment answers', display: 'No', pct: 0, tone: 'rose' },
+          { label: 'Segments on behaviour', display: 'n/a', pct: 0, tone: 'amber' },
+        ],
+        ship: false,
+        acceptable: true,
+        verdict:
+          'The uncomfortable result: changing the METHOD and skipping segmentation entirely gets you from 483.3 to 424.0 — most of the total gain available, for a fraction of the work. Always run this check. A pipeline is only worth building if it beats the lazy version of itself.',
+      },
+      {
+        id: 'segment-choose',
+        name: 'Scale-free segments, method chosen per segment',
+        emoji: '🧭',
+        blurb: 'Segment on shape, then backtest three methods inside each.',
+        metrics: [
+          { label: 'Backtest error (MAE)', display: '408.6', pct: 85, tone: 'emerald' },
+          { label: 'Per-segment answers', display: 'Yes', pct: 100, tone: 'emerald' },
+          { label: 'Segments on behaviour', display: 'Yes — purity 0.997', pct: 100, tone: 'emerald' },
+        ],
+        ship: true,
+        verdict:
+          'The best number, 15% better than the blended moving average — but be honest about where it came from. Roughly 424 of that came from using a trend model at all; segmentation added the rest. What segmentation definitely delivers is the thing the blend cannot: three named groups (sizes 99 / 101 / 100, purity 0.997) that each get their own forecast and their own marketing plan.',
+      },
+    ],
+    lesson:
+      'Segmenting before forecasting is not automatically better — with a linear method it is provably identical. It pays when each segment can use a DIFFERENT model, or when the business needs per-segment answers. And segment on scale-free shape: on raw pounds the groups come out at purity 0.773 and sizes 120/128/52, splitting customers by how MUCH they spend instead of how their spending is moving.',
+    ctaLabel: 'Now build it →',
+  },
+};
+
 export const CASE_GAMES: Record<number, CaseGame> = {
   53: CASE_53,
   54: CASE_54,
@@ -654,6 +1069,11 @@ export const CASE_GAMES: Record<number, CaseGame> = {
   57: CASE_57,
   58: CASE_58,
   59: CASE_59,
+  60: CASE_60,
+  61: CASE_61,
+  62: CASE_62,
+  63: CASE_63,
+  64: CASE_64,
 };
 
 export const gameFor = (caseNumber: number): CaseGame | undefined => CASE_GAMES[caseNumber];
